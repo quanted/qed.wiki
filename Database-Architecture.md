@@ -18,7 +18,7 @@ Example with MySQL:
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.mysql',
-            'NAME': 'dev_qed_dave',
+            'NAME': 'dev_qed',
             'USER': 'app_hem',
             'PASSWORD': 'somepassword',
             'HOST': 'amad5.rtpnc.epa.gov',
@@ -26,7 +26,7 @@ Example with MySQL:
         },
         'hem_db': {
             'ENGINE': 'django.db.backends.mysql',
-            'NAME': 'dev_hem_dave',
+            'NAME': 'dev_hem',
             'USER': 'app_hem',
             'PASSWORD': 'somepassword',
             'HOST': 'amad5.rtpnc.epa.gov',
