@@ -9,7 +9,7 @@
 ## Example
 
 **As a** State of California EPA Regulator  
-**I want** a http endpoint in JSON that I can GET with a lat/long in XX.XXXX/-XX.XXXXX format and will return the most recent 12 weeks of data back for that lat/long. The below example shows how each day of the would be formatted and would expect to have 12 of these.    
+**I want** a http endpoint in JSON that I can GET with a lat/long in XX.XXXX/-XX.XXXXX format and will return the most recent 12 weeks of data back for that lat/long. The below example shows how each week of the would be formatted and would expect to have 12 of these.    
 ``` 
 {  
 	"name": "Unknown Location",  
@@ -36,5 +36,5 @@
 In some scrum teams, a definition of done is also listed. For our purposes, the definition of done includes items such as 
 * no known bugs
 * all tests pass
-* appropriate documentation updated
+* appropriate documentation updated  
 These items need not be listed in the user story but are expected and checked in code review.
