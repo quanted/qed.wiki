@@ -1,1 +1,1 @@
-Welcome to the ubertool_src wiki!
+The older taiga wiki is located [here](https://tree.taiga.io/project/puruckertom-qed/wiki/home).
