@@ -40,5 +40,5 @@ In some scrum teams, a definition of done is also listed. For our purposes, the 
 These items need not be listed in the user story but are expected and checked in code review.  
 
 _References:_  
-[10 TIPS FOR WRITING GOOD USER STORIES](http://www.romanpichler.com/blog/10-tips-writing-good-user-stories/)
-[Scrum Guide](http://www.scrumguides.org/scrum-guide.html)
+* [10 TIPS FOR WRITING GOOD USER STORIES](http://www.romanpichler.com/blog/10-tips-writing-good-user-stories/)
+* [Scrum Guide](http://www.scrumguides.org/scrum-guide.html)
