@@ -1,21 +1,23 @@
 # end of sprint deploy procedure
 ## local testing of dev branch changes across submodules
 1 within qed_project repo
+
     git checkout dev
     git submodule foreach --recursive git checkout dev
     git submodule foreach --recursive git pull origin dev
+    nosetests
     pycharm testing
-    automated unittesting
 
-2 pull requests for all dev-master different branches
+## pull requests for all dev-master different branches
+
 ## merge approvals by a qed admin
 
-3 local testing of master branches
+## local testing of master branches from qed project
     git checkout master
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
 
-4 cgi deploy from /www/var/qed
+## cgi deploy from /www/var/qed
     git checkout master
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
