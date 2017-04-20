@@ -1,6 +1,7 @@
 # end of sprint deploy procedure
 ## local testing of dev branch changes across submodules
 within qed_project repo
+
     git checkout dev
     git submodule foreach --recursive git checkout dev
     git submodule foreach --recursive git pull origin dev
@@ -15,6 +16,7 @@ within qed_project repo
 
 ## local testing of master branches
 within qed project
+
     git checkout master
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
@@ -24,6 +26,7 @@ within qed project
     #any fixes need to be pushed to dev or other branch and then reintegrated
 
 ## cgi deploy from /www/var/qed
+
     git checkout master
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
