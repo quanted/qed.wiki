@@ -6,7 +6,8 @@ within qed_project repo
     git submodule foreach --recursive git checkout dev
     git submodule foreach --recursive git pull origin dev
     nosetests
-    pycharm testing
+    #pycharm Code -Inspect Code - Whole Project
+    #pycharm testing
 
 ## pull requests for all dev-master different branches
 
@@ -19,7 +20,8 @@ within qed project
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
     nosetests
-    pycharm testing
+    #pycharm Code -Inspect Code - Whole Project
+    #pycharm testing
 
 ## cgi deploy from /www/var/qed
 
