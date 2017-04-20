@@ -1,5 +1,3 @@
-## [ad hoc SOPs](https://docs.google.com/document/d/1LyJTGXG-O5aVYLLtz9A0KoGHitUbZifTHnRVgdIEq0U/edit)
-
 ## end of sprint deploy procedure
 ### local testing of dev branch changes across submodules
 * git submodule foreach --recursive git checkout dev
