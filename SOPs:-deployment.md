@@ -4,7 +4,8 @@
     git checkout dev
     git submodule foreach --recursive git checkout dev
     git submodule foreach --recursive git pull origin dev
-    pycharm testing (needs to be automated)
+    pycharm testing
+    automated unittesting
 
 2 pull requests for all dev-master different branches
 ## merge approvals by a qed admin
