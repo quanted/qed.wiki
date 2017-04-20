@@ -6,6 +6,7 @@ within qed_project repo
     git submodule foreach --recursive git checkout dev
     git submodule foreach --recursive git pull origin dev
     nosetests
+    #any necessary changes to the qed_project repo need to be manually moved to branch of qed repo
     #pycharm Code - Inspect Code - Whole Project
     #pycharm Code - Code Cleanup
     #pycharm testing
