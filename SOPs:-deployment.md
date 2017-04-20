@@ -1,6 +1,6 @@
 # end of sprint deploy procedure
-1 local testing of dev branch changes across submodules
-## within qed_project repo
+## local testing of dev branch changes across submodules
+1 within qed_project repo
     git checkout dev
     git submodule foreach --recursive git checkout dev
     git submodule foreach --recursive git pull origin dev
