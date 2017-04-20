@@ -29,7 +29,10 @@ within qed project
 ## cgi deploy from /www/var/qed
 
     git checkout master
+    git pull
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
+    sudo docker-compose down
+    sudo docker-compose up -d
     nosetests
     #https://qedinternal.epa.gov
