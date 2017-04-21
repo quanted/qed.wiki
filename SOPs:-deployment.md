@@ -17,6 +17,8 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
 
 ## local testing of master branches
 within qed project
+    #The first time after cloning repo
+    git submodule update --init --recursive
 
     git checkout master
     git submodule foreach --recursive git checkout master
