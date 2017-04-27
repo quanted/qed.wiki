@@ -12,6 +12,8 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
     #pycharm Code - Code Cleanup
     #pycharm testing
 
+## requirements.txt updates, etc. as needed for qed host project and docker python build
+
 ## pull requests for all dev-master different branches
 
 ## merge approvals by a qed admin
