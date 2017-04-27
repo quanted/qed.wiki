@@ -10,7 +10,7 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
     #pycharm Code- Optimize Imports while viewing requirements.txt
     #pycharm Code - Inspect Code - Whole Project
     #pycharm Code - Code Cleanup
-    #pycharm testing
+    #pycharm testing- using settings_local.py
 
 ## requirements.txt updates, etc. as needed for qed host project and docker python build
 
