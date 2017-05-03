@@ -1,6 +1,13 @@
 ## Can I use python 3?
 
-# install 
+# generate a requirements.txt file
+
+    pip freeze > requirements_generated.txt
+
+paste the contents to 
+https://caniusepython3.com/
+
+# alternatively, install  caniusepython3
 https://pypi.python.org/pypi/caniusepython3
 
     pip install caniusepython3
