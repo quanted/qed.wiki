@@ -3,6 +3,7 @@
 within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, uber)
 
     git checkout dev
+    git pull
     git submodule foreach --recursive git checkout dev
     git submodule foreach --recursive git pull origin dev
     nosetests
