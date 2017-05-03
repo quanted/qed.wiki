@@ -45,3 +45,7 @@ within qed project
     sudo docker-compose up -d
     nosetests
     #https://qedinternal.epa.gov
+
+## check the docker log to see what is going on
+
+    sudo docker-compose logs
