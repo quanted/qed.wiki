@@ -34,8 +34,9 @@ within qed project
     #pycharm testing
     #any fixes need to be pushed to dev or other branch and then reintegrated
 
-## cgi deploy from /www/var/qed
+## cgi deploy from /var/www/qed
 
+    cd /var/www/qed
     git checkout master
     git pull
     git submodule foreach --recursive git checkout master
