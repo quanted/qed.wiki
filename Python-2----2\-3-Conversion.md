@@ -1,3 +1,5 @@
+https://docs.python.org/3/howto/pyporting.html
+
 ## Can I use python 3?
 
 # generate a requirements.txt file
