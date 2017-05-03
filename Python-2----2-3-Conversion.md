@@ -1,6 +1,7 @@
 
 ## Can I use python 3?
-# install https://pypi.python.org/pypi/caniusepython3
+# install 
+https://pypi.python.org/pypi/caniusepython3
 
     pip install caniusepython3
     
