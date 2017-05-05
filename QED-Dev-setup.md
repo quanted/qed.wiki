@@ -1,7 +1,7 @@
-> Currently requires python 2.7
-> install python 2.7.x via anaconda at https://www.continuum.io/downloads
-> default location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda
-> default location on mac @ ~/anaconda/bin/python
+Currently requires python 2.7  
+install python 2.7.x via anaconda at https://www.continuum.io/downloads  
+default location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda  
+default location on mac @ ~/anaconda/bin/python
 
 > windows command line git commands install git-scm
 > <https://git-scm.com/downloads/>
