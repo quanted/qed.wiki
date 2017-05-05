@@ -9,6 +9,7 @@
 > clone from git from parent of where you want to have source
 > you may want to use your elevated privileges to create a git directory on
 > the root drive of your machine, for example c:\git
+
     git clone https://github.com/quanted/qed.git
     git checkout current_dev_branch
 
@@ -30,9 +31,11 @@
 > if you need to run a configuration addition for conda env
 > for a conda env you may have to use the command line and
 > activate the virtual environment from the repo directory
+
      ./env/Scripts/activate
 
 > and then
+
     pip install whatever_package_conda_didnt_install
 
 > you may already have a django run configuration in the upper right
@@ -42,6 +45,7 @@
 > and associating python with manage.py
 
 > run from the command line
+
      python manage.py
 
 > you can then visit your browser in (for example):
