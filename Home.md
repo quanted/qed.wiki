@@ -1,1 +1,1 @@
-The older taiga wiki is located [here](https://tree.taiga.io/project/puruckertom-qed/wiki/home).
+The older taiga wiki is located [here](https://tree.taiga.io/project/puruckertom-qed/wiki/home). Original compilation of google doc sops is located [here](https://docs.google.com/document/d/1LyJTGXG-O5aVYLLtz9A0KoGHitUbZifTHnRVgdIEq0U/edit).
