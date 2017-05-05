@@ -3,7 +3,10 @@
 within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, uber)
 
     git checkout dev
-    git pull
+    git pull    
+    #the first time after cloning repo or whenever a new submod is added
+    git submodule update --init --recursive
+    #everytime
     git submodule foreach --recursive git checkout dev
     git submodule foreach --recursive git pull origin dev
     git submodule foreach --recursive git pull origin status
@@ -22,11 +25,12 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
 
 ## local testing of master branches
 within qed project
-    
-    #The first time after cloning repo
-    git submodule update --init --recursive
 
     git checkout master
+    git pull    
+    #the first time after cloning repo or whenever a new submod is added
+    git submodule update --init --recursive
+    #everytime
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
     git submodule foreach --recursive git pull origin status
@@ -40,7 +44,10 @@ within qed project
 
     cd /var/www/qed
     git checkout master
-    git pull
+    git pull    
+    #the first time after cloning repo or whenever a new submod is added
+    git submodule update --init --recursive
+    #everytime
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
     git submodule foreach --recursive git pull origin status
