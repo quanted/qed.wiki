@@ -1,1 +1,0 @@
-## [ad hoc SOPs](https://docs.google.com/document/d/1LyJTGXG-O5aVYLLtz9A0KoGHitUbZifTHnRVgdIEq0U/edit)
