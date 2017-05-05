@@ -1,1 +1,0 @@
-[qed: front to back](https://docs.google.com/presentation/d/1HtzFLKSkr_8VrVtGICuLT33TOh1zSOcEv7HBYv2-sKM/edit#slide=id.p)
