@@ -6,6 +6,7 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
     git pull
     git submodule foreach --recursive git checkout dev
     git submodule foreach --recursive git pull origin dev
+    git submodule foreach --recursive git pull origin status
     nosetests
     #any necessary changes to the qed_project repo need to be manually moved to branch of qed repo
     #pycharm Code- Optimize Imports while viewing requirements.txt
@@ -28,6 +29,7 @@ within qed project
     git checkout master
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
+    git submodule foreach --recursive git pull origin status
     nosetests
     #pycharm Code- Optimize Imports while viewing requirements.txt
     #pycharm Code -Inspect Code - Whole Project
@@ -41,6 +43,7 @@ within qed project
     git pull
     git submodule foreach --recursive git checkout master
     git submodule foreach --recursive git pull origin master
+    git submodule foreach --recursive git pull origin status
     sudo docker-compose down
     sudo docker-compose up -d
     nosetests
