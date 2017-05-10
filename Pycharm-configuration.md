@@ -4,3 +4,7 @@
     git config --global core.autocrlf input
     #windows command line
     git config --global core.autocrlf true
+
+[Managing PyCharm Plugins](https://plugins.jetbrains.com/pycharm)
+
+    #File -> Settings -> Plugins
