@@ -8,6 +8,7 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
     git submodule update --init --recursive
     #everytime
     git submodule foreach --recursive git checkout dev
+    git submodule foreach --recursive git fetch
     git submodule foreach --recursive git pull origin dev
     git submodule foreach --recursive git status
     nosetests
@@ -32,6 +33,7 @@ within qed project
     git submodule update --init --recursive
     #everytime
     git submodule foreach --recursive git checkout master
+    git submodule foreach --recursive git fetch
     git submodule foreach --recursive git pull origin master
     git submodule foreach --recursive git status
     nosetests
@@ -49,6 +51,7 @@ within qed project
     git submodule update --init --recursive
     #everytime
     git submodule foreach --recursive git checkout master
+    git submodule foreach --recursive git fetch
     git submodule foreach --recursive git pull origin master
     git submodule foreach --recursive git status
     sudo docker-compose down
