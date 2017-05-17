@@ -11,12 +11,14 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
     git submodule foreach --recursive git fetch
     git submodule foreach --recursive git pull origin dev
     git submodule foreach --recursive git status
-    nosetests
     #any necessary changes to the qed_project repo need to be manually moved to branch of qed repo
     #pycharm Code- Optimize Imports while viewing requirements.txt
     #pycharm Code - Inspect Code - Whole Project
     #pycharm Code - Code Cleanup
     #pycharm testing- using settings_local.py
+    #pycharm - stand up flask in configurations
+    #pycharm- run django via configurations
+    nosetests
 
 ## requirements.txt updates, etc. as needed for qed host project and docker python build
 
@@ -36,11 +38,13 @@ within qed project
     git submodule foreach --recursive git fetch
     git submodule foreach --recursive git pull origin master
     git submodule foreach --recursive git status
-    nosetests
     #pycharm Code- Optimize Imports while viewing requirements.txt
     #pycharm Code -Inspect Code - Whole Project
     #pycharm testing
     #any fixes need to be pushed to dev or other branch and then reintegrated
+    #pycharm - stand up flask in configurations
+    #pycharm- run django via configurations
+    nosetests
 
 ## cgi deploy from /var/www/qed
 
