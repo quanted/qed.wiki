@@ -82,6 +82,16 @@ within qed project
     nosetests
     <https://qedinternal.epa.gov>
 
+## checking docker configuration
+
+    #we just want to restart front end django
+    sudo docker ps #list containers
+    sudo docker restart qed_qed_django_1 #(or whatever container)
+    #manage images
+    sudo docker images
+    sudo docker rmi qed_somename #qed_py27, qed_ecorest
+    #then rebuild to force new image
+
 ## check the docker log to see what is going on
 
     sudo docker-compose logs
