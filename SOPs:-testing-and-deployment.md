@@ -1,4 +1,17 @@
 # end of sprint deploy procedure
+## all needed pull requests resolved - dev/master branch status
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
+
 ## local testing of dev branch changes across submodules
 within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, uber)
 
