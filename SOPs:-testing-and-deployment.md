@@ -107,3 +107,18 @@ within qed project
 
     ## check the docker log to see what is going on
     sudo docker-compose logs
+
+    ## check disk space
+
+    $ df -h #disk free in human readable format
+    [cleanup](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
+
+    #List images
+    sudo docker images -a
+    #remove specific images
+    sudo docker rmi Image Image
+
+    #list dangling images
+    sudo docker images -f dangling=true
+    #remove dangling images
+    sudo docker rmi $(sudo docker images -f dangling=true -q)
