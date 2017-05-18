@@ -1,0 +1,1 @@
+[cygwin installation](https://cygwin.com/faq.html#faq.setup.setup)
