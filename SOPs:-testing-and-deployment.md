@@ -90,8 +90,20 @@ within qed project
     #manage images
     sudo docker images
     sudo docker rmi qed_somename #qed_py27, qed_ecorest
+    
     #then rebuild to force new image
+    #to remove all the containers at once
+    sudo docker rm -f $(sudo docker ps -qa)
 
-## check the docker log to see what is going on
+    #to rebuild
+    sudo docker-compose up --build -d
+    --build to build/rebuild
+    -d to run in detached mode
 
+    #check to see if everything is ok
+    sudo docker-compose ps
+    sudo docker exec -it qed_qed_django_1 /bin/bash
+    python manage.py runserver #look for errors
+
+    ## check the docker log to see what is going on
     sudo docker-compose logs
