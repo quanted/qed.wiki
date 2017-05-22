@@ -3,7 +3,7 @@
 
 ## modify prompt 
 
-    export PS1="\A \w \\$\[$(tput sgr0)\]"
+    export PS1="\A \w \\$ \[$(tput sgr0)\]"
 
 ## colors
 * [minnty](https://github.com/mintty/mintty/wiki/Tips)
