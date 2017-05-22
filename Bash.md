@@ -9,6 +9,6 @@
 * [solarized colors](https://github.com/seebi/dircolors-solarized)
 * [dircolors](http://randomartifacts.blogspot.com/2012/10/a-proper-cygwin-environment.html)
 
-    eval 'dircolors ~/.dir_colors'
+    eval "dircolors ~/.dir_colors"
     #...
     alias ls="ls --color"
