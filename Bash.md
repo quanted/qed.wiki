@@ -1,5 +1,6 @@
 ## modify .bashrc in home directory
 * [bashrc generator](http://bashrcgenerator.com/)
 
-    # prompt
+# modify prompt 
+
     export PS1="\A \w \\$\[$(tput sgr0)\]"
