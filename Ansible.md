@@ -25,6 +25,11 @@ Only machines added to the Ansible hosts file can be controlled with Ansible
 ## executing playbooks
 [private config doc](https://docs.google.com/spreadsheets/d/1S8RlKD-18UcGL2VLuVytPhsthyA5fFHLuua_nVpw00g/edit#gid=0)
 
+    ansible-playbook -k -K qed-pull-code.yml --extra-vars="host=cgi1"    
+    ansible-playbook -k -K qed-pull-code.yml --extra-vars="host=cgi3"
+    Enter in SSH password
+
+
 
 
 
