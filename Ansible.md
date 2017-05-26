@@ -23,7 +23,7 @@ Only machines added to the Ansible hosts file can be controlled with Ansible
     #-k => prompt for user’s login password (since we do not currently use SSH keys)
 
 ## executing playbooks
-(private config doc)[https://docs.google.com/spreadsheets/d/1S8RlKD-18UcGL2VLuVytPhsthyA5fFHLuua_nVpw00g/edit#gid=0]
+[private config doc](https://docs.google.com/spreadsheets/d/1S8RlKD-18UcGL2VLuVytPhsthyA5fFHLuua_nVpw00g/edit#gid=0)
 
 
 
