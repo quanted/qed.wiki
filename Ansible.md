@@ -15,6 +15,14 @@ Must add the “hosts” you want to control with Ansible, e.g.
 etc..
 Only machines added to the Ansible hosts file can be controlled with Ansible
 
+## testing connection
+
+    ansible all -m ping # only if keys set up
+    ansible cgi3 -k -u cgifadmin -m ping
+    #-u => username to SSH into server with (cgifadmin)
+    #-k => prompt for user’s login password (since we do not currently use SSH keys)
+
+
 
 
 
