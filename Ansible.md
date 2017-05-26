@@ -27,7 +27,9 @@ Only machines added to the Ansible hosts file can be controlled with Ansible
 
     ansible-playbook -k -K qed-pull-code.yml --extra-vars="host=cgi1"    
     ansible-playbook -k -K qed-pull-code.yml --extra-vars="host=cgi3"
-    Enter in SSH password
+    Enter in SSH password for server 1
+    enter in sudo password = blank
+    enter in git credentials for private repos
 
 
 
