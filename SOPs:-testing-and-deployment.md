@@ -12,11 +12,12 @@
 * [pisces_app](https://github.com/quanted/pisces_app/branches)
 * [pop_app](https://github.com/quanted/pop_app/branches)
 * [sam_app](https://github.com/quanted/sam_app/branches)
-* [pop_app](https://github.com/quanted/pop_app/branches)
+* [sam](https://github.com/quanted/sam/branches)
 * [ubertool_app](https://github.com/quanted/ubertool_app/branches)
 * [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)
 * [ubertool](https://github.com/quanted/ubertool/branches)
-* [sam](https://github.com/quanted/sam/branches)
+* [wqt_app](https://github.com/quanted/wqt_app/branches)
+
 
 ## local testing of dev branch changes across submodules
 within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, uber)
