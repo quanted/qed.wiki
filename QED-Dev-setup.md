@@ -51,7 +51,7 @@ with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpr
 ### django configuration
 you should already have a django run configuration icon in the upper right  
 select Edit Configurations from the dj drop-down list
-under Environment: Environment Variables add django settings file (...)
+under Environment: Environment Variables add django settings file (..., then +)
 name:DJANGO_SETTINGS_MODULE, value:settings_local
 
 run from pycharm by clicking the green arrow in the title bar nest  
