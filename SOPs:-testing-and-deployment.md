@@ -1,5 +1,5 @@
 # end of sprint deploy procedure
-## all needed pull requests resolved - dev/master branch status
+## check that all needed pull requests resolved - resolve dev/master branch status
 * [qed](https://github.com/quanted/qed/branches)
 * [templates_qed](https://github.com/quanted/templates_qed/branches)
 * [static_qed](https://github.com/quanted/static_qed/branches)
