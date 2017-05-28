@@ -1,3 +1,4 @@
+# Creating a local development environment
 QED currently requires python 2.7, we are working on making it compatible with both 2.7 and 3.5+
 
 ## Install python
@@ -19,20 +20,10 @@ the root drive of your machine, for example c:\git
     git clone https://github.com/quanted/qed.git
     git checkout current_dev_branch
 
-## Pycharm configuration
-### open git directory as a project in github
-
-### set python interpreter
-select python 2.7 in pycharm (cygwin python interpreters not supported)  
-setup requires pip and sone_env? which are preinstalled with python 2.7+  
-interpreter to see pycharm choices  
-with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor  
-
-
 ## Create virtual environment (optional)
 create virtualenv if you do not have one (optional with anaconda)  
 also can be done from pycharm  
-with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor  
+with Project:qed_*** selected; Files-> (Default) Settings ->Project Interpretor  
 click gear and then create conda env or virtualenv  
 name: env; dir ~/git/qed/ubetool_eco (where you cloned the repo)  
 python version 2.7  
@@ -48,10 +39,23 @@ and then
 
     pip install whatever_package_conda_didnt_install
 
-## Django setup
-you may already have a django run configuration in the upper right  
+## Pycharm configuration
+### open git directory as a project in github
+
+### set python interpreter
+select python 2.7 in pycharm (cygwin python interpreters not supported)  
+setup requires pip and sone_env? which are preinstalled with python 2.7+  
+interpreter to see pycharm choices  
+with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor  
+
+### django configuration
+you should already have a django run configuration icon in the upper right  
+select Edit Configurations from the dj drop-down list
+under Environment: Environment Variables add django settings file (...)
+name:DJANGO_SETTINGS_MODULE, value:settings_local
+
 run from pycharm by clicking the green arrow in the title bar nest  
-to the ubertool_eco icon  
+to the qed_*** icon  
 or you may have to configure by selecting Edit Configurations in the title bar  
 and associating python with manage.py
 
