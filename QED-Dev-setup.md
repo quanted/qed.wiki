@@ -1,17 +1,17 @@
 QED currently requires python 2.7, we are working on making it compatible with both 2.7 and 3.5+
 
-### Install python
+## Install python
 install python 2.7.x via anaconda at https://www.continuum.io/downloads  
 default location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda  
 default location on mac @ ~/anaconda/bin/python
 
-### Install git
+## Install git
 windows command line git commands install git-scm  
 <https://git-scm.com/downloads/>
 
-###Install pycharm
+##Install pycharm
 
-### Clone qed project from git
+## Clone qed project from git
 clone from git from parent of where you want to have source  
 you may want to use your elevated privileges to create a git directory on  
 the root drive of your machine, for example c:\git
@@ -19,13 +19,17 @@ the root drive of your machine, for example c:\git
     git clone https://github.com/quanted/qed.git
     git checkout current_dev_branch
 
-### Open project in pycharm and configure
+## Pycharm configuration
+### open git directory as a project in github
+
+### set python interpreter
 select python 2.7 in pycharm (cygwin python interpreters not supported)  
 setup requires pip and sone_env? which are preinstalled with python 2.7+  
 interpreter to see pycharm choices  
 with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor  
 
-### Create virtual environment (optional)
+
+## Create virtual environment (optional)
 create virtualenv if you do not have one (optional with anaconda)  
 also can be done from pycharm  
 with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor  
@@ -44,7 +48,7 @@ and then
 
     pip install whatever_package_conda_didnt_install
 
-### Django setup
+## Django setup
 you may already have a django run configuration in the upper right  
 run from pycharm by clicking the green arrow in the title bar nest  
 to the ubertool_eco icon  
@@ -58,6 +62,6 @@ run from the command line
 you can then visit your browser in (for example):  
 <http://127.0.0.1:5000/>
 
-### Master branch
+## Master branch
 master is now a protected branch, you must commit to a dev/sprint/feature branch  
 then make a pull request to someone else for review
