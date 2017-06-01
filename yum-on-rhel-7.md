@@ -2,6 +2,7 @@
 
 ## installing R and shinyR
 
+    sudo cat yum.log
     yum list installed
     sudo yum install -y epel-release
     sudo yum update -y 
