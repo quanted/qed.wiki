@@ -28,7 +28,7 @@ We can test the ansible hosts by pinging them with the following commands. We do
 
     ansible-playbook -k -K qed-cgi-environ.yml --extra-vars="host=cgiX"
 
-
+## Executing QED Django Server Pull Code playbook
     ansible-playbook -k -K qed-pull-code.yml --extra-vars="host=cgiX"    
     Enter in SSH password for server 1
     enter in sudo password = blank
