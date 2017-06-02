@@ -86,7 +86,7 @@ within qed project
 ## checking docker configuration
 
     #we just want to restart front end django
-    sudo docker ps #list containers
+    sudo docker ps -a #list containers
     sudo docker restart qed_qed_django_1 #(or whatever container)
     #manage images
     sudo docker images
