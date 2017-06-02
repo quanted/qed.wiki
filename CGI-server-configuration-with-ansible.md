@@ -23,11 +23,13 @@ We can test the ansible hosts by pinging them with the following commands. We do
     #-u => username to SSH into server with (cgifadmin)
     #-k => prompt for user’s login password (since we do not currently use SSH keys)
 
-## executing playbooks
+## Executing QED Environment Configuration playbook
 [private config doc](https://docs.google.com/spreadsheets/d/1S8RlKD-18UcGL2VLuVytPhsthyA5fFHLuua_nVpw00g/edit#gid=0)
 
-    ansible-playbook -k -K qed-pull-code.yml --extra-vars="host=cgi1"    
-    ansible-playbook -k -K qed-pull-code.yml --extra-vars="host=cgi3"
+    ansible-playbook -k -K qed-cgi-environ.yml --extra-vars="host=cgiX"
+
+
+    ansible-playbook -k -K qed-pull-code.yml --extra-vars="host=cgiX"    
     Enter in SSH password for server 1
     enter in sudo password = blank
     enter in git credentials for private repos
