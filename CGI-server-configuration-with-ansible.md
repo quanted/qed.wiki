@@ -5,6 +5,7 @@ We manage CGI servers through the use of ansible, we have a private repository t
 We are using 7 as an ansible server within cgi. There is a shell script [cgi_server_setup.sh](https://github.com/puruckertom/qed_ansible/blob/master/cgi_server_setup.sh) that registers with red hat, updates yum, installs epel and installs ansible so that the ansible tools are available. This repo is currently kept in ~/git/qed_anisible directory.
 
     #confirm installation
+    cat /etc/redhat-release
     ansible --version
 
 ## Hosts file
