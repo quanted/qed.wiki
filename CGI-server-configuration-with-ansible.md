@@ -15,7 +15,8 @@ Ansible uses a [hosts](http://docs.ansible.com/ansible/intro_inventory.html) fil
 
 Only machines added to the Ansible hosts file can be controlled with Ansible
 
-## testing connection
+## Testing connectivity
+We can test the ansible hosts by pinging them with the following commands. We do not have keys set up on cgi yet so this needs to be done one at a time.
 
     ansible all -m ping # only if keys set up
     ansible cgi3 -k -u cgifadmin -m ping
