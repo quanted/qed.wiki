@@ -1,11 +1,12 @@
-#Ansible
+# Ansible
 We manage CGI servers through the use of ansible, we have a private repository that contains our [ansible configuration scripts](https://github.com/puruckertom/qed_ansible). These scripts are deployed on server 7 and can also be used from a machine with the appropriate firewall rules exemptions.
 
-##Ansible server setup 
-We are using 7 as an ansible server within cgi. There is a shell script [cgi_server_setup.sh](https://github.com/puruckertom/qed_ansible/blob/master/cgi_server_setup.sh) that registers with red hat, updates yum, installs epel and installs ansible so that the ansible tools are available. You can also pip install ansible locally.
+## Ansible server setup 
+We are using 7 as an ansible server within cgi. There is a shell script [cgi_server_setup.sh](https://github.com/puruckertom/qed_ansible/blob/master/cgi_server_setup.sh) that registers with red hat, updates yum, installs epel and installs ansible so that the ansible tools are available. This repo is currently kept in ~/git/qed_anisible directory.
 
+You can also pip install ansible locally.
 
-##Hosts file
+## Hosts file
 [ansible hosts](http://docs.ansible.com/ansible/intro_inventory.html)
 /etc/ansible/hosts
 Must add the “hosts” you want to control with Ansible, e.g.
