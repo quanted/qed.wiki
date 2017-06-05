@@ -80,6 +80,8 @@ within qed project
     git submodule foreach --recursive git status
     sudo docker-compose down
     sudo docker-compose up -d
+    #or to rebuild
+    sudo docker-compose up --build -d
     nosetests
     <https://qedinternal.epa.gov>
 
