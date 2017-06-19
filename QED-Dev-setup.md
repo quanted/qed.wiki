@@ -2,6 +2,7 @@
 QED currently requires python 2.7, we are working on making it compatible with both 2.7 and 3.5+
 
 ## Install python
+os and 32 and 64-bit dependent installation files
 install python 2.7.x and/or 3.X via anaconda at https://www.continuum.io/downloads  
 default location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda  
 default location on mac @ ~/anaconda/bin/python
