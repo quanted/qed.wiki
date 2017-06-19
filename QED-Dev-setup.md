@@ -38,13 +38,14 @@ activate the virtual environment from the repo directory
 and then
 
     pip install whatever_package_conda_didnt_install
+    or conda install 
 
 ## Pycharm configuration
-### open git directory as a project in github
+### open git directory as a project in pycharm
 
 ### set python interpreter
-select python 2.7 in pycharm (cygwin python interpreters not supported)  
-setup requires pip and sone_env? which are preinstalled with python 2.7+  
+select python 2.7 or 3.X in pycharm (cygwin python interpreters not supported)  
+setup requires pip and some_env? which are preinstalled with python 2.7+  
 interpreter to see pycharm choices  
 with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor  
 
@@ -59,7 +60,7 @@ to the qed_*** icon
 or you may have to configure by selecting Edit Configurations in the title bar  
 and associating python with manage.py
 
-run from the command line  
+to run manually from the command line (not necessary in pycharm)
 
      python manage.py
 
