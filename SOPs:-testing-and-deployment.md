@@ -22,6 +22,7 @@
 ## local testing of dev branch changes across submodules
 within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, uber)
 
+    git clone https://github.com/quanted/qed_ubertool.git
     git checkout dev
     git pull    
     #the first time after cloning repo or whenever a new submod is added
