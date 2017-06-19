@@ -23,6 +23,7 @@
 within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, uber)
 
     git clone https://github.com/quanted/qed_ubertool.git
+    cd qed_ubertool
     git checkout dev
     git pull    
     #the first time after cloning repo or whenever a new submod is added
