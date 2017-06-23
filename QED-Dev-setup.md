@@ -61,6 +61,11 @@ to the qed_*** icon
 or you may have to configure by selecting Edit Configurations in the title bar  
 and associating python with manage.py
 
+to run flask back end create a second pycharm configuration as a python script
+and point it to qed_ubertool/ubertool_ecorest/flask_cgi.py
+
+
+### manual configuration
 to run manually from the command line (not necessary in pycharm)
 
      python manage.py
