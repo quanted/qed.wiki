@@ -45,7 +45,24 @@ and then
     pip install whatever_package_conda_didnt_install
     or conda install 
 
+## conda/pip package installation/management
+
+### general conda info and configuration
+
+    conda --version
+    conda info
+    conda info --envs
+    conda list
+    python -V
+    #conda channels are controlled in the .condarc file
+
+### managing environments and python versions
+
+    conda update python #update subversion
+    conda create -n py35 python=3.5 anaconda
+
 ## Pycharm configuration
+
 ### open git directory as a project in pycharm
 
 ### set python interpreter
