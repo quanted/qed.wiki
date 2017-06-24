@@ -13,12 +13,14 @@
 | Content Cell  | Content Cell  |
 
 #Django apps
+
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
 #Back end resources
+
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
