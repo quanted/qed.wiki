@@ -68,6 +68,20 @@ and associating python with manage.py
 to run flask back end create a second pycharm configuration as a python script
 and point it to qed_ubertool/ubertool_ecorest/flask_cgi.py
 
+### pycharm settings
+
+[LF and CRLF line endings](https://www.jetbrains.com/help/pycharm/2017.1/handling-lf-and-crlf-line-endings.html)
+
+    #linux command line
+    git config --global core.autocrlf input
+    #windows command line
+    git config --global core.autocrlf true
+
+[Managing PyCharm Plugins](https://plugins.jetbrains.com/pycharm)
+
+    #File -> Settings -> Plugins
+
+
 ### manual configuration
 to run manually from the command line (not necessary in pycharm)
 
