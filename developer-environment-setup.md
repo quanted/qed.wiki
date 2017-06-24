@@ -64,7 +64,6 @@ and associating python with manage.py
 to run flask back end create a second pycharm configuration as a python script
 and point it to qed_ubertool/ubertool_ecorest/flask_cgi.py
 
-
 ### manual configuration
 to run manually from the command line (not necessary in pycharm)
 
@@ -72,6 +71,21 @@ to run manually from the command line (not necessary in pycharm)
 
 you can then visit your browser in (for example):  
 <http://127.0.0.1:5000/>
+
+## bash configuration
+
+### modify .bashrc in home directory
+* [bashrc generator](http://bashrcgenerator.com/)
+
+### modify prompt 
+
+    export PS1="\A \w \\$ \[$(tput sgr0)\]"
+
+### colors
+* [minnty](https://github.com/mintty/mintty/wiki/Tips)
+* [minnty color scheme](http://www.rosipov.com/blog/mintty-color-scheme-cygwin/)
+* [solarized colors](https://github.com/seebi/dircolors-solarized)
+* [dircolors](http://randomartifacts.blogspot.com/2012/10/a-proper-cygwin-environment.html)
 
 ## Master branch
 master is now a protected branch, you must commit to a dev/sprint/feature branch  
