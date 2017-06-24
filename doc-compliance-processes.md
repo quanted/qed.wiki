@@ -26,3 +26,6 @@ Putting the code up to github is pretty straightforward. You can request that it
 * Can you approve our request to make the usepa/reponame repo public. Valerie Brandon will need an email stating that:
 “I approve of your request to make the proposed_repo_name GitHub repository a public repository”
 etc..
+
+## Procedure for requesting SSL certificate
+* [Certificate request (private doc)](https://docs.google.com/document/d/1DNeOeUxMWmT1Plt6vf9xowxjraIg6rKTwQdDHCSr1SQ/edit)
