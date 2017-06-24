@@ -1,3 +1,4 @@
+# Developing User Personas
 Understanding the person(s) that will use your web application is a critical step in web development. The following is a template of the minimum information to create a persona. Use the template for each customer or user for your application.    
 
 ## Name & a picture
