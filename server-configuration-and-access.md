@@ -1,4 +1,4 @@
-## cgi access
+# cgi access
 
 [provisioning virtual machines on cgi](https://docs.google.com/document/d/1qBAX_GVbmmMFwDOTTkOC3Z2wCIy11UP99qTTkxprRpo/edit#heading=h.e5czurd4vlmh)
 
@@ -9,7 +9,7 @@ email or call cloud service desk.
 1-877-505-2736 – option1
 Cloud.ServiceDesk.INFRA@cgi.com
 
-## Ansible configuration of servers
+# Ansible configuration of servers
 We manage CGI servers through the use of ansible, we have a private repository that contains our [ansible configuration scripts](https://github.com/puruckertom/qed_ansible). These scripts are deployed on server 7 and can also be used from a machine with the appropriate firewall rules exemptions if ansible is yum/pip installed locally.
 
 ## Ansible server setup 
@@ -49,7 +49,7 @@ We can test the ansible hosts by pinging them with the following commands. We do
     enter in sudo password = blank
     enter in git credentials for private repos
 
-## security resources
+# security resources
 
 [ssldecoder](https://ssldecoder.org/) - enter qed.epa.gov
 
