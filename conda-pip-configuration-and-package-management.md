@@ -1,5 +1,5 @@
 
-    conda -V
+    conda --version
     conda list
     python -V
     conda update python
