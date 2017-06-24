@@ -7,6 +7,10 @@ install python 2.7.x and/or 3.X via anaconda at https://www.continuum.io/downloa
 default location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda  
 default location on mac @ ~/anaconda/bin/python
 
+## Install cygwin (optional for windows)
+
+[cygwin installation](https://cygwin.com/faq.html#faq.setup.setup)
+
 ## Install git
 windows command line git commands install git-scm  
 <https://git-scm.com/downloads/>
