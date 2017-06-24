@@ -9,6 +9,18 @@ email or call cloud service desk.
 1-877-505-2736 – option1
 Cloud.ServiceDesk.INFRA@cgi.com
 
+## yum on red hat
+
+[yum cheat sheet](https://access.redhat.com/sites/default/files/attachments/rh_yum_cheatsheet_1214_jcs_print-1.pdf)
+
+## installing R and shinyR
+
+    sudo cat yum.log
+    yum list installed
+    sudo yum install -y epel-release
+    sudo yum update -y 
+    sudo yum install -y R
+
 # Ansible configuration of servers
 We manage CGI servers through the use of ansible, we have a private repository that contains our [ansible configuration scripts](https://github.com/puruckertom/qed_ansible). These scripts are deployed on server 7 and can also be used from a machine with the appropriate firewall rules exemptions if ansible is yum/pip installed locally.
 
