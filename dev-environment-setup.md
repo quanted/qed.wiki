@@ -66,6 +66,9 @@ and then
     # Browse to the PowerShell executable, right-click, run as administrator.
     # in powershell
     Set-ExecutionPolicy Unrestricted
+    # restart powershell
+    (Get-ItemProperty -Path 'Registry::HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\Environment' -Name PATH).Path
+
 
 ### open git directory as a project in pycharm
 
