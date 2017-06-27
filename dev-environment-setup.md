@@ -61,7 +61,11 @@ and then
     conda update python #update subversion
     conda create -n py35 python=3.5 anaconda
 
-## Pycharm configuration
+## Pycharm configuration to use windows power shell
+
+    # Browse to the PowerShell executable, right-click, run as administrator.
+    # in powershell
+    Set-ExecutionPolicy Unrestricted
 
 ### open git directory as a project in pycharm
 
