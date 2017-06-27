@@ -63,11 +63,17 @@ and then
 
 ## Pycharm configuration to use windows power shell
 
+Settings - Tools - Terminal - Application Settings Shell Path
+
+    # change your python version for powershell
     # Browse to the PowerShell executable, right-click, run as administrator.
     # in powershell
     Set-ExecutionPolicy Unrestricted
-    # restart powershell
+    # restart powershell as administrator
     (Get-ItemProperty -Path 'Registry::HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\Environment' -Name PATH).Path
+    # let powershell know which python version you want to use
+    $newPath=’C:\Users\epa_lan_id\AppData\Local\Continuum\Anaconda3\python.exe’
+    Set-ItemProperty -Path 'Registry::HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\Environment' -Name PATH –Value $newPath
 
 
 ### open git directory as a project in pycharm
