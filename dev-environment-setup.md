@@ -65,7 +65,7 @@ and then
 
 Settings - Tools - Terminal - Application Settings Shell Path
 change to:
-%SystemRoot%\system32\WindowsPowerShell\v1.0\powershell.exe
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
 
     # change your python version for powershell
     # Browse to the PowerShell executable, right-click, run as administrator.
