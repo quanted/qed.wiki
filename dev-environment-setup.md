@@ -20,6 +20,10 @@ In the Edit System Variable (or New System Variable) window, specify the value o
 windows command line git commands install git-scm  
 <https://git-scm.com/downloads/>
 
+### Caching git hub credentials on windows
+
+    git config --global credential.helper wincred
+
 ##Install pycharm
 
 ## Clone qed project from git
