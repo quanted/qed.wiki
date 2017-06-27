@@ -24,7 +24,7 @@ windows command line git commands install git-scm
 
     git config --global credential.helper wincred
 
-##Install pycharm
+## Install pycharm
 
 ## Clone qed project from git
 clone from git from parent of where you want to have source  
