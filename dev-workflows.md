@@ -19,11 +19,11 @@
 * [wqt_app](https://github.com/quanted/wqt_app/branches)
 
 
-## local testing of dev branch changes across submodules
+## recursive updating of entire django project
 within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, uber)
 
-    git clone https://github.com/quanted/qed_ubertool.git
-    cd qed_ubertool
+    git clone https://github.com/quanted/qed_project.git # e.g project = ubertool
+    cd qed_project
     git checkout dev
     git pull    
     #the first time after cloning repo or whenever a new submod is added
@@ -33,6 +33,9 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
     git submodule foreach --recursive git fetch
     git submodule foreach --recursive git pull origin dev
     git submodule foreach --recursive git status
+
+## local testing of dev branch changes across submodules
+
     #any necessary changes to the qed_project repo need to be manually moved to branch of qed repo
     #pycharm Code- Optimize Imports while viewing requirements.txt
     #pycharm Code - Inspect Code - Whole Project
