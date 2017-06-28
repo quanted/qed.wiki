@@ -24,14 +24,14 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
 
     git clone https://github.com/quanted/qed_project.git # e.g project = ubertool
     cd qed_project
-    git checkout dev
+    git checkout branch # where branch = dev, master, etc
     git pull    
     #the first time after cloning repo or whenever a new submod is added
     git submodule update --init --recursive
     #everytime
-    git submodule foreach --recursive git checkout dev
+    git submodule foreach --recursive git checkout branch
     git submodule foreach --recursive git fetch
-    git submodule foreach --recursive git pull origin dev
+    git submodule foreach --recursive git pull origin branch
     git submodule foreach --recursive git status
 
 ## local testing of dev branch changes across submodules
