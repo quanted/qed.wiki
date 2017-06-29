@@ -1,3 +1,7 @@
+## nerl clearance procedures
+
+[nerl guidance](https://docs.google.com/document/d/1bwJgixSUPCKe5-0Q7N6iYr4VuXOEukN6jhIv-jtDwi4/edit)
+
 ## DOIs for repositories
 
 github provides dois as a service for their repositories
