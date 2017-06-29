@@ -27,6 +27,7 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
     git checkout branch # where branch = dev, master, etc
     git pull    
     #the first time after cloning repo or whenever a new submod is added
+    git submodule foreach --recursive git status # make sure nothing detached, etc
     git submodule update --init --recursive
     #everytime
     git submodule foreach --recursive git checkout branch
