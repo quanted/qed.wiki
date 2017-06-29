@@ -1,6 +1,8 @@
 ## nerl clearance procedures
 
-[nerl guidance](https://docs.google.com/document/d/1bwJgixSUPCKe5-0Q7N6iYr4VuXOEukN6jhIv-jtDwi4/edit)
+[nerl general guidance](https://docs.google.com/document/d/1bwJgixSUPCKe5-0Q7N6iYr4VuXOEukN6jhIv-jtDwi4/edit)
+[infor form for bre (save as pdf)](https://docs.google.com/document/d/1w-r804DMqNOQ4me2q_cTVV9MK72OeBicXjLyC9gJKGY/edit)
+
 
 ## DOIs for repositories
 
