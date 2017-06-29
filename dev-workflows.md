@@ -10,8 +10,6 @@
 * [hms_app](https://github.com/quanted/hms_app/branches)
 * [hwbi_app](https://github.com/quanted/hwbi_app/branches)
 * [pisces_app](https://github.com/quanted/pisces_app/branches)
-* [pop_app](https://github.com/quanted/pop_app/branches)
-* [sam_app](https://github.com/quanted/sam_app/branches)
 * [sam](https://github.com/quanted/sam/branches)
 * [ubertool_app](https://github.com/quanted/ubertool_app/branches)
 * [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)
