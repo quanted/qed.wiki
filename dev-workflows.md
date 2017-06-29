@@ -130,3 +130,10 @@ within qed project
     sudo docker images -f dangling=true
     #remove dangling images
     sudo docker rmi $(sudo docker images -f dangling=true -q)
+
+## git stuff
+
+### removing git submodules
+
+    git submodule deinit <asubmodule> #no slashes
+    git rm <asubmodule>
