@@ -18,7 +18,7 @@
 
 
 ## recursive updating of entire django project
-within qed_project repo (project = blank (for everything), cts, cyan, hem, hms, hwbi, pisces, pop, sam, uber)
+within qed_project repo (where _project = _blank (for everything), _cts, _cyan, _hem, _hms, _hwbi, _pisces, or _uber)
 
     git clone https://github.com/quanted/qed_project.git # e.g project = ubertool
     cd qed_project
