@@ -79,6 +79,7 @@ within qed project
     git checkout master
     git pull    
     #the first time after cloning repo or whenever a new submod is added
+    git submodule foreach --recursive git status
     git submodule update --init --recursive
     #everytime
     git submodule foreach --recursive git checkout master
