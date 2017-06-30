@@ -29,6 +29,8 @@ within qed_project repo (project = cts, cyan, hem, hms, hwbi, pisces, pop, sam, 
     git submodule update --init --recursive
     #everytime
     git submodule foreach --recursive git checkout branch
+    #or, if you do not have the branch locally
+    #git submodule foreach --recursive git checkout branch origin/branch
     git submodule foreach --recursive git fetch
     git submodule foreach --recursive git pull origin branch
     git submodule foreach --recursive git status
