@@ -1,0 +1,1 @@
+link to requirements.txt of qed_py3 and make sure we really need everything we install
