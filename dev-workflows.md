@@ -1,21 +1,5 @@
 # end of sprint deploy procedure
 ## check that all needed pull requests resolved - resolve dev/master branch status
-* [qed](https://github.com/quanted/qed/branches)
-* [templates_qed](https://github.com/quanted/templates_qed/branches)
-* [static_qed](https://github.com/quanted/static_qed/branches)
-* [splash_app](https://github.com/quanted/splash_app/branches)
-* [cts_app](https://github.com/quanted/cts_app/branches)
-* [cyan_app](https://github.com/quanted/cyan_app/branches)
-* [hem_app](https://github.com/quanted/hem_app/branches)
-* [hms_app](https://github.com/quanted/hms_app/branches)
-* [hwbi_app](https://github.com/quanted/hwbi_app/branches)
-* [pisces_app](https://github.com/quanted/pisces_app/branches)
-* [sam](https://github.com/quanted/sam/branches)
-* [ubertool_app](https://github.com/quanted/ubertool_app/branches)
-* [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)
-* [ubertool](https://github.com/quanted/ubertool/branches)
-* [wqt_app](https://github.com/quanted/wqt_app/branches)
-
 
 ## recursive updating of entire django project
 
