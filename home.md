@@ -23,7 +23,7 @@
 
 # Django Project (Web Application) Repositories
 
-| Code  | Branches | Travis | QuantifiedCode |
+| Code  | Branches | Travis | Codacy |
 | ------------- | ------------- | ------------- | ------------- |
 | [qed](https://github.com/quanted/qed/branches)  | [qed](https://github.com/quanted/qed/branches) | Content Cell  | Content Cell  |
 | [qed_cts](https://github.com/quanted/qed_cts)  | [qed_cts](https://github.com/quanted/qed_cts/branches) | Content Cell  | Content Cell  |
@@ -33,7 +33,7 @@
 | [qed_hwbi](https://github.com/quanted/qed_hwbi/branches)  | [qed_hwbi](https://github.com/quanted/qed_hwbi/branches) | Content Cell  | Content Cell  |
 | [qed_pisces](https://github.com/quanted/qed_pisces/branches)  | [qed_pisces](https://github.com/quanted/qed_pisces/branches) | Content Cell  | Content Cell  |
 | [qed_splash](https://github.com/quanted/qed_splash/branches)  | [qed_splash](https://github.com/quanted/qed_splash/branches) | Content Cell  | Content Cell  |
-| [qed_ubertool](https://github.com/quanted/qed_ubertool/branches)  | [qed_ubertool](https://github.com/quanted/qed_ubertool/branches) | Content Cell  | Content Cell  |
+| [qed_ubertool](https://github.com/quanted/qed_ubertool/branches)  | [qed_ubertool](https://github.com/quanted/qed_ubertool/branches) | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/f5395df32f544e2098a4be630be619df)](https://www.codacy.com/app/puruckertom/qed_ubertool?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed_ubertool&amp;utm_campaign=Badge_Grade)  |
 | [qed_wqt](https://github.com/quanted/qed_wqt/branches)  | [qed_wqt](https://github.com/quanted/qed_wqt/branches) | Content Cell  | Content Cell  |
 
 # Django apps
