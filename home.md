@@ -26,15 +26,18 @@
 | Code  | Branches | Travis | QuantifiedCode |
 | ------------- | ------------- | ------------- | ------------- |
 | [qed](https://github.com/quanted/qed/branches)  | [qed](https://github.com/quanted/qed/branches) | Content Cell  | Content Cell  |
-| [qed_cts](https://github.com/quanted/qed_cts)  | [qed](https://github.com/quanted/qed_cts/branches) | Content Cell  | Content Cell  |
-| [qed](https://github.com/quanted/qed/branches)  | [qed](https://github.com/quanted/qed/branches) | Content Cell  | Content Cell  |
-| [qed](https://github.com/quanted/qed/branches)  | [qed](https://github.com/quanted/qed/branches) | Content Cell  | Content Cell  |
-| [qed](https://github.com/quanted/qed/branches)  | [qed](https://github.com/quanted/qed/branches) | Content Cell  | Content Cell  |
-| [qed](https://github.com/quanted/qed/branches)  | [qed](https://github.com/quanted/qed/branches) | Content Cell  | Content Cell  |
-| [qed](https://github.com/quanted/qed/branches)  | [qed](https://github.com/quanted/qed/branches) | Content Cell  | Content Cell  |
-| [qed](https://github.com/quanted/qed/branches)  | [qed](https://github.com/quanted/qed/branches) | Content Cell  | Content Cell  |
-| [qed](https://github.com/quanted/qed/branches)  | [qed](https://github.com/quanted/qed/branches) | Content Cell  | Content Cell  |
+| [qed_cts](https://github.com/quanted/qed_cts)  | [qed_cts](https://github.com/quanted/qed_cts/branches) | Content Cell  | Content Cell  |
+| [qed_cyan](https://github.com/quanted/qed_cyan/branches)  | [qed_cyan](https://github.com/quanted/qed_cyan/branches) | Content Cell  | Content Cell  |
+| [qed_hem](https://github.com/quanted/qed_hem/branches)  | [qed_hem](https://github.com/quanted/qed_hem/branches) | Content Cell  | Content Cell  |
+| [qed_hms](https://github.com/quanted/qed/branches)  | [qed_hms](https://github.com/quanted/qed_hms/branches) | Content Cell  | Content Cell  |
+| [qed_hwbi](https://github.com/quanted/qed_hwbi/branches)  | [qed_hwbi](https://github.com/quanted/qed_hwbi/branches) | Content Cell  | Content Cell  |
+| [qed_pisces](https://github.com/quanted/qed_pisces/branches)  | [qed_pisces](https://github.com/quanted/qed_pisces/branches) | Content Cell  | Content Cell  |
+| [qed_splash](https://github.com/quanted/qed_splash/branches)  | [qed_splash](https://github.com/quanted/qed_splash/branches) | Content Cell  | Content Cell  |
+| [qed_ubertool](https://github.com/quanted/qed_ubertool/branches)  | [qed_ubertool](https://github.com/quanted/qed_ubertool/branches) | Content Cell  | Content Cell  |
+| [qed_wqt](https://github.com/quanted/qed_wqt/branches)  | [qed_wqt](https://github.com/quanted/qed_wqt/branches) | Content Cell  | Content Cell  |
+
 # Django apps
+
 
 | Code  | Branches | Travis | QuantifiedCode |
 | ------------- | ------------- | ------------- | ------------- |
