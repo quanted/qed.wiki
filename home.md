@@ -1,10 +1,3 @@
-# Resources
-
-* The older taiga wiki is located [here](https://tree.taiga.io/project/puruckertom-qed/wiki/home). 
-* Original compilation of google doc sops is located [here](https://docs.google.com/document/d/1LyJTGXG-O5aVYLLtz9A0KoGHitUbZifTHnRVgdIEq0U/edit).
-* A robust description of the deployment environment and software repositories can be found [here](https://docs.google.com/presentation/d/1HtzFLKSkr_8VrVtGICuLT33TOh1zSOcEv7HBYv2-sKM/edit#slide=id.p).
-* Description of the ubertool call stack for a typical model run is [here](https://docs.google.com/spreadsheets/d/19RLVwnF2-OLb4zJ5_cJD9FbtA9s3_GDsIrpMt-8U8d8/edit#gid=0).
-
 # Django Project (Web Application) Repositories
 
 | Code  | Branches | Travis | Codacy | Code Climate |
@@ -19,11 +12,6 @@
 | [qed_splash](https://github.com/quanted/qed_splash/branches)  | [qed_splash](https://github.com/quanted/qed_splash/branches) | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/65afe35886a54362b0acbb0ab653742f)](https://www.codacy.com/app/puruckertom/qed_splash?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed_splash&amp;utm_campaign=Badge_Grade)  | [qed_splash](https://codeclimate.com/github/quanted/qed_splash) |
 | [qed_ubertool](https://github.com/quanted/qed_ubertool/branches) | [qed_ubertool](https://github.com/quanted/qed_ubertool/branches) | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/f5395df32f544e2098a4be630be619df)](https://www.codacy.com/app/puruckertom/qed_ubertool?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed_ubertool&amp;utm_campaign=Badge_Grade)  | [qed_ubertool](https://codeclimate.com/github/quanted/qed_ubertool) |
 | [qed_wqt](https://github.com/quanted/qed_wqt/branches)  | [qed_wqt](https://github.com/quanted/qed_wqt/branches) | Content Cell  | Content Cell  | [qed_wqt](https://codeclimate.com/github/quanted/qed_wqt) |
-
-# Infrastructure
-
-| Code  | Branches | Travis | Codacy | Code Climate |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
 | [static_qed](https://github.com/quanted/static_qed/branches)  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | [templates_qed](https://github.com/quanted/templates_qed/branches)  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
@@ -48,3 +36,10 @@
 | [sam](https://github.com/quanted/sam/branches)  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | [ubertool](https://github.com/quanted/ubertool/branches)  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+# Resources
+
+* The older taiga wiki is located [here](https://tree.taiga.io/project/puruckertom-qed/wiki/home). 
+* Original compilation of google doc sops is located [here](https://docs.google.com/document/d/1LyJTGXG-O5aVYLLtz9A0KoGHitUbZifTHnRVgdIEq0U/edit).
+* A robust description of the deployment environment and software repositories can be found [here](https://docs.google.com/presentation/d/1HtzFLKSkr_8VrVtGICuLT33TOh1zSOcEv7HBYv2-sKM/edit#slide=id.p).
+* Description of the ubertool call stack for a typical model run is [here](https://docs.google.com/spreadsheets/d/19RLVwnF2-OLb4zJ5_cJD9FbtA9s3_GDsIrpMt-8U8d8/edit#gid=0).
