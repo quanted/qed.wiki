@@ -74,8 +74,6 @@ within qed project
     sudo docker-compose up -d
     #or to rebuild
     sudo docker-compose up --build -d
-    nosetests
-    <https://qedinternal.epa.gov>
 
 ## checking docker configuration
 
