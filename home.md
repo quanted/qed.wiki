@@ -29,12 +29,23 @@
 | [ubertool_app](https://github.com/quanted/ubertool_app)  | [ubertool_app](https://github.com/quanted/ubertool_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [wqt_app](https://github.com/quanted/wqt_app)  | [wqt_app](https://github.com/quanted/wqt_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
-# Back end resources
+# Middleware and Back end resources
 
 | Repo  | Branches | Travis | Codacy | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [cts_api](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_calcs](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_celery](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_channels](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_nodejs](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_stress](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_testing](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_testing](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [hms_backend](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [hms_backend](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [qed_smoketests](https://github.com/quanted/qed_smoketests)  | [qed_smoketests](https://github.com/quanted/qed_smoketests/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [sam](https://github.com/quanted/sam)  | [sam](https://github.com/quanted/sam/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [temp_config](https://github.com/quanted/temp_config)  | [temp_config](https://github.com/quanted/temp_config/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [ubertool](https://github.com/quanted/ubertool)  | [ubertool](https://github.com/quanted/ubertool/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest)  | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
