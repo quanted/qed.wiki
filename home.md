@@ -12,22 +12,22 @@
 | [qed_splash](https://github.com/quanted/qed_splash/branches)  | [qed_splash](https://github.com/quanted/qed_splash/branches) | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/65afe35886a54362b0acbb0ab653742f)](https://www.codacy.com/app/puruckertom/qed_splash?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed_splash&amp;utm_campaign=Badge_Grade)  | [qed_splash](https://codeclimate.com/github/quanted/qed_splash) |
 | [qed_ubertool](https://github.com/quanted/qed_ubertool/branches) | [qed_ubertool](https://github.com/quanted/qed_ubertool/branches) | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/f5395df32f544e2098a4be630be619df)](https://www.codacy.com/app/puruckertom/qed_ubertool?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed_ubertool&amp;utm_campaign=Badge_Grade)  | [qed_ubertool](https://codeclimate.com/github/quanted/qed_ubertool) |
 | [qed_wqt](https://github.com/quanted/qed_wqt/branches)  | [qed_wqt](https://github.com/quanted/qed_wqt/branches) | Content Cell  | Content Cell  | [qed_wqt](https://codeclimate.com/github/quanted/qed_wqt) |
-| [static_qed](https://github.com/quanted/static_qed/branches)  | [static_qed](https://github.com/quanted/static_qed/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [templates_qed](https://github.com/quanted/templates_qed/branches)  | [templates_qed](https://github.com/quanted/templates_qed/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [static_qed](https://github.com/quanted/static_qed)  | [static_qed](https://github.com/quanted/static_qed/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [templates_qed](https://github.com/quanted/templates_qed)  | [templates_qed](https://github.com/quanted/templates_qed/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
 # Django apps
 
 | Code  | Branches | Travis | Codacy | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [cts_app](https://github.com/quanted/cts_app/branches)  | [cts_app](https://github.com/quanted/cts_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [cyan_app](https://github.com/quanted/cyan_app/branches)  | [cyan_app](https://github.com/quanted/cyan_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [hem_app](https://github.com/quanted/hem_app/branches)  | [hem_app](https://github.com/quanted/hem_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [hms_app](https://github.com/quanted/hms_app/branches)  | [hms_app](https://github.com/quanted/hms_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [hwbi_app](https://github.com/quanted/hwbi_app/branches)  | [hwbi_app](https://github.com/quanted/hwbi_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [pisces_app](https://github.com/quanted/pisces_app/branches)  | [pisces_app](https://github.com/quanted/pisces_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [splash_app](https://github.com/quanted/splash_app/branches)  | [splash_app](https://github.com/quanted/splash_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [ubertool_app](https://github.com/quanted/ubertool_app/branches)  | [ubertool_app](https://github.com/quanted/ubertool_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [wqt_app](https://github.com/quanted/wqt_app/branches)  | [wqt_app](https://github.com/quanted/wqt_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_app](https://github.com/quanted/cts_app)  | [cts_app](https://github.com/quanted/cts_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cyan_app](https://github.com/quanted/cyan_app)  | [cyan_app](https://github.com/quanted/cyan_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [hem_app](https://github.com/quanted/hem_app)  | [hem_app](https://github.com/quanted/hem_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [hms_app](https://github.com/quanted/hms_app)  | [hms_app](https://github.com/quanted/hms_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [hwbi_app](https://github.com/quanted/hwbi_app)  | [hwbi_app](https://github.com/quanted/hwbi_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [pisces_app](https://github.com/quanted/pisces_app)  | [pisces_app](https://github.com/quanted/pisces_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [splash_app](https://github.com/quanted/splash_app)  | [splash_app](https://github.com/quanted/splash_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [ubertool_app](https://github.com/quanted/ubertool_app)  | [ubertool_app](https://github.com/quanted/ubertool_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [wqt_app](https://github.com/quanted/wqt_app)  | [wqt_app](https://github.com/quanted/wqt_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
 # Back end resources
 
