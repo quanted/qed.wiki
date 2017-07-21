@@ -33,9 +33,11 @@
 
 | Code  | Branches | Travis | Codacy | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [sam](https://github.com/quanted/sam/branches)  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| [ubertool](https://github.com/quanted/ubertool/branches)  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| [hms_backend](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [sam](https://github.com/quanted/sam)  | [sam](https://github.com/quanted/sam/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [ubertool](https://github.com/quanted/ubertool)  | [ubertool](https://github.com/quanted/ubertool/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest)  | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)  | Content Cell  | Content Cell  | Content Cell  |
+
 
 # Resources
 
