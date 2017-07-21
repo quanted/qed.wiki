@@ -13,7 +13,7 @@
 | [qed_ubertool](https://github.com/quanted/qed_ubertool/branches) | [qed_ubertool](https://github.com/quanted/qed_ubertool/branches) | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/f5395df32f544e2098a4be630be619df)](https://www.codacy.com/app/puruckertom/qed_ubertool?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed_ubertool&amp;utm_campaign=Badge_Grade)  | [qed_ubertool](https://codeclimate.com/github/quanted/qed_ubertool) |
 | [qed_wqt](https://github.com/quanted/qed_wqt/branches)  | [qed_wqt](https://github.com/quanted/qed_wqt/branches) | Content Cell  | Content Cell  | [qed_wqt](https://codeclimate.com/github/quanted/qed_wqt) |
 | [static_qed](https://github.com/quanted/static_qed)  | [static_qed](https://github.com/quanted/static_qed/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [templates_qed](https://github.com/quanted/templates_qed)  | [templates_qed](https://github.com/quanted/templates_qed/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [templates_qed](https://github.com/quanted/templates_qed)  | [templates_qed](https://github.com/quanted/templates_qed/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/e1b85535cbc64d68ba04ec25f2b44f98)](https://www.codacy.com/app/puruckertom/templates_qed?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/templates_qed&amp;utm_campaign=Badge_Grade)  | Content Cell  |
 
 ## Django apps
 
