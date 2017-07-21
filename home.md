@@ -42,7 +42,7 @@
 | Repo  | Branches | Dockerfile | Image | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [qed_py27](https://github.com/quanted/qed_py27)  | [qed_py3](https://github.com/quanted/qed_py27/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [qed_py27](https://github.com/quanted/qed_py27)  | [qed_py27](https://github.com/quanted/qed_py27/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
 # Resources
 
