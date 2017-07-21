@@ -33,18 +33,16 @@
 
 | Repo  | Branches | Travis | Codacy | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [cts_api](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [cts_calcs](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [cts_celery](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [cts_channels](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [cts_nodejs](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [cts_stress](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [cts_testing](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [cts_testing](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [hms_backend](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_api](https://github.com/quanted/cts_api)  | [cts_api](https://github.com/quanted/cts_api/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_calcs](https://github.com/quanted/cts_calcs)  | [cts_calcs](https://github.com/quanted/cts_calcs/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_celery](https://github.com/quanted/cts_celery)  | [cts_celery](https://github.com/quanted/cts_celery/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_channels](https://github.com/quanted/cts_channels)  | [cts_channels](https://github.com/quanted/cts_channels/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_nodejs](https://github.com/quanted/cts_nodejs)  | [cts_nodejs](https://github.com/quanted/cts_nodejs/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_stress](https://github.com/quanted/cts_stress)  | [cts_stress](https://github.com/quanted/cts_stress/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [cts_testing](https://github.com/quanted/cts_testing)  | [cts_testing](https://github.com/quanted/cts_testing/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [hms_backend](https://github.com/quanted/hms_backend)  | [hms_backend](https://github.com/quanted/hms_backend/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [qed_smoketests](https://github.com/quanted/qed_smoketests)  | [qed_smoketests](https://github.com/quanted/qed_smoketests/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [sam](https://github.com/quanted/sam)  | [sam](https://github.com/quanted/sam/branches)  | Content Cell  | Content Cell  | Content Cell  |
+| [sam](https://github.com/quanted/sam)  | [sam](https://github.com/quanted/sam/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/92b7bb418c47453f973e26fadf29d8cd)](https://www.codacy.com/app/puruckertom/sam?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/sam&amp;utm_campaign=Badge_Grade)  | Content Cell  |
 | [temp_config](https://github.com/quanted/temp_config)  | [temp_config](https://github.com/quanted/temp_config/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [ubertool](https://github.com/quanted/ubertool)  | [ubertool](https://github.com/quanted/ubertool/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest)  | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)  | Content Cell  | Content Cell  | Content Cell  |
