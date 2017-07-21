@@ -1,4 +1,4 @@
-# Django Project (Web Application) Repositories
+## Django Project (Web Application) Repositories
 
 | Repo  | Branches | Travis | Codacy | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -15,7 +15,7 @@
 | [static_qed](https://github.com/quanted/static_qed)  | [static_qed](https://github.com/quanted/static_qed/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [templates_qed](https://github.com/quanted/templates_qed)  | [templates_qed](https://github.com/quanted/templates_qed/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
-# Django apps
+## Django apps
 
 | Repo  | Branches | Travis | Codacy | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -29,7 +29,7 @@
 | [ubertool_app](https://github.com/quanted/ubertool_app)  | [ubertool_app](https://github.com/quanted/ubertool_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [wqt_app](https://github.com/quanted/wqt_app)  | [wqt_app](https://github.com/quanted/wqt_app/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
-# Middleware and Back end resources
+## Middleware and Back end resources
 
 | Repo  | Branches | Travis | Codacy | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -49,13 +49,13 @@
 | [ubertool](https://github.com/quanted/ubertool)  | [ubertool](https://github.com/quanted/ubertool/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest)  | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
-# Containers
+## Containers
 | Repo  | Branches | Dockerfile | Image | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [qed_py27](https://github.com/quanted/qed_py27)  | [qed_py27](https://github.com/quanted/qed_py27/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
-# Resources
+## Resources
 
 * The older taiga wiki is located [here](https://tree.taiga.io/project/puruckertom-qed/wiki/home). 
 * Original compilation of google doc sops is located [here](https://docs.google.com/document/d/1LyJTGXG-O5aVYLLtz9A0KoGHitUbZifTHnRVgdIEq0U/edit).
