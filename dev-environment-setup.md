@@ -1,5 +1,9 @@
 # Creating a local development environment
-QED currently requires python 2.7, we are working on making it compatible with both 2.7 and 3.5+
+QED currently requires python 3.5+, what version of VS
+
+## Install github for desktop
+
+[github for desktop](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
 
 ## Install python
 os and 32 and 64-bit dependent installation files
