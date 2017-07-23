@@ -6,6 +6,10 @@ QED currently requires python 3.5+, what version of VS
 * [github for desktop](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
 * [install xcode (macs)](https://developer.apple.com/xcode/)
 
+## apps
+
+* anti-sleep, memory clean
+
 ## Install python
 os and 32 and 64-bit dependent installation files
 install python 2.7.x and/or 3.X via anaconda at https://www.continuum.io/downloads  
