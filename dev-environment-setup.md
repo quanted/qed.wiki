@@ -11,12 +11,12 @@ install python 2.7.x and/or 3.X via anaconda at https://www.continuum.io/downloa
 default location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (or2) (hidden on epa machines)  
 default location on mac @ ~/anaconda/bin/python
 
-## Set windows path
+### Set windows path (for Windows)
 Select Start, select Control Panel. double click System, and select the Advanced tab.
 Click Environment Variables. ...
 In the Edit System Variable (or New System Variable) window, specify the value of the PATH environment variable for pythonpath to C:\Users\lan___id\AppData\Local\Continuum\Anaconda3
 
-## Install cygwin (optional for windows)
+### Install cygwin (optional for Windows 7)
 
 [cygwin installation](https://cygwin.com/faq.html#faq.setup.setup)
 
