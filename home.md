@@ -1,3 +1,9 @@
+## Containers
+| Repo  | Branches | Dockerfile | Image | Code Climate |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | Content Cell  | Content Cell  | Content Cell  |
+
+
 ## Django Project (Web Application) Repositories
 
 | Repo  | Branches | Travis | Codacy | Code Climate | Landscape |
@@ -46,12 +52,6 @@
 | [temp_config](https://github.com/quanted/temp_config)  | [temp_config](https://github.com/quanted/temp_config/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [ubertool](https://github.com/quanted/ubertool)  | [ubertool](https://github.com/quanted/ubertool/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/45318b840e34450aaa4cbe7789ab39ed)](https://www.codacy.com/app/puruckertom/ubertool?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/ubertool&amp;utm_campaign=Badge_Grade)  | Content Cell  |
 | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest)  | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/69e17bfb2a30431c8fdc0fb120e5049f)](https://www.codacy.com/app/puruckertom/ubertool_ecorest?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/ubertool_ecorest&amp;utm_campaign=Badge_Grade)  | Content Cell  |
-
-## Containers
-| Repo  | Branches | Dockerfile | Image | Code Climate |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | Content Cell  | Content Cell  | Content Cell  |
-| [qed_py27](https://github.com/quanted/qed_py27)  | [qed_py27](https://github.com/quanted/qed_py27/branches)  | Content Cell  | Content Cell  | Content Cell  |
 
 ## Resources
 
