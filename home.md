@@ -13,6 +13,9 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 | [redis](https://redis.io/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/builds/)  |
 | [celery](http://www.celeryproject.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/builds/)  |
 
+## server requests
+Once the docker environment is created on the server, requests are handled by nginx and routed to either django or flask depending on the call. The [nginx configuration file](https://github.com/quanted/qed_nginx/blob/master/nginx.conf) specifies how this traffic is initially routed when it hits the server.
+
 ## django project (web application) repositories
 
 | repo  | branches | travis | codacy | code climate | landscape |
