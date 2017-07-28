@@ -2,7 +2,7 @@
 The [qed](https://github.com/quanted/qed) repository is the most critical repository in this deployment. It contains over 20 [git submodules](https://github.com/blog/2104-working-with-submodules) that control the networking setup, the container deployment, the front end web applications, the back end science services deployed within our virtual machine environment and connections to a number of other publicly available services. Details on how to deploy qed on the server and locally for development are provided on the [dev workflows](https://github.com/quanted/qed/wiki/dev-workflows) link.
 
 ## docker build on server
-The docker deployment is orchestrated by the [docker-compose.yml](https://github.com/quanted/qed/blob/master/docker-compose.yml) file that is located in the [qed](https://github.com/quanted/qed) repository. This file kicks off a series of docker image builds/downloads to create the different containers and the network connections on the qed server. In addition, these services can connect to other servers on the CGI, EPA and public networks. These containers comprise the major elements of the qed technology stack and are summarized in this table that has a mix of official docker images (nginx, python, node, redis) and docker images we manage.
+The docker deployment is orchestrated by the [docker-compose.yml](https://github.com/quanted/qed/blob/master/docker-compose.yml) file that is located in the [qed](https://github.com/quanted/qed) repository. This file kicks off a series of docker image builds/downloads to create the different containers and the network connections on the qed server. In addition, these services can connect to other servers on the CGI, EPA and public networks. These containers comprise the major elements of the qed technology stack and are summarized in this table that has a mix of official docker images (nginx, python, node, redis) and docker images we manage. Once the build process is complete, docker is started with the [docker_start.sh](https://github.com/quanted/qed/blob/master/docker_start.sh) shell script which utilizes the [uwsgi.ini](https://github.com/quanted/qed/blob/master/uwsgi.ini) configuration file.
 
 | purpose | repo  | branches | dockerfile | image | builds |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -24,7 +24,13 @@ The docker environment is deployed on virtual machines hosted by cgifederal. We 
 Once the docker environment is created on the server, requests are handled by nginx and routed to either django or flask depending on the call. The [nginx configuration file](https://github.com/quanted/qed_nginx/blob/master/nginx.conf) specifies how this traffic is initially routed when requests hit the server.
 
 ## django project (web application) repositories
-The qed repository contains the main django web application and a number of science-based apps.
+The qed repository contains the main django web application and a number of science-based apps. The sequence of python code and service that run in django include
+* [manage.py](https://github.com/quanted/qed/blob/master/manage.py)
+* [settings_docker.py](https://github.com/quanted/qed/blob/master/settings_docker.py) 
+* [settings.py](https://github.com/quanted/qed/blob/master/settings.py) 
+* [wsgi_docker.ini](https://github.com/quanted/qed/blob/master/wsgi_docker.py)
+* [urls.py](https://github.com/quanted/qed/blob/master/urls.py)
+
 | repo  | branches | travis | codacy | code climate | landscape |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [qed](https://github.com/quanted/qed)  | [qed](https://github.com/quanted/qed/branches) | [![Build Status](https://travis-ci.org/quanted/qed.svg?branch=dev)](https://travis-ci.org/quanted/qed)  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/8da2b7009c0b4e3db24473c813b56005)](https://www.codacy.com/app/puruckertom/qed?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed&amp;utm_campaign=Badge_Grade)  | [![qed](https://codeclimate.com/github/quanted/qed/badges/gpa.svg)](https://codeclimate.com/github/quanted/qed) | [![Code Health](https://landscape.io/github/quanted/qed/master/landscape.svg?style=flat)](https://landscape.io/github/quanted/qed/master) |
