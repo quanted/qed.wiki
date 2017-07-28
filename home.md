@@ -8,6 +8,7 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 | [django](https://www.djangoproject.com/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 | [node.js](https://nodejs.org/en/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 | [redis](https://redis.io/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
+| [celery](http://www.celeryproject.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 
 ## Django Project (Web Application) Repositories
 
