@@ -1,5 +1,7 @@
 # end of sprint deploy procedure
-## check that all needed pull requests resolved - resolve dev/master branch status
+## check that all needed pull requests resolved 
+
+Resolve dev/master branch status by checking the branches github pages for each of the deployed repos on the [main wiki page](https://github.com/quanted/qed/wiki).
 
 ## recursive updating of entire django project
 
