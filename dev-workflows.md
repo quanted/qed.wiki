@@ -33,11 +33,9 @@ Resolve dev/master branch status by checking the branches github pages for each 
     #pycharm- run django via configurations
     nosetests
 
-## requirements.txt updates, etc. as needed for qed host project and docker python build
-
 ## pull requests for all dev-master different branches
 
-## merge approvals by a qed admin
+Merge approvals by a qed admin different from whomever initiated the pull request.
 
 ## local testing of master branches
 within qed project
