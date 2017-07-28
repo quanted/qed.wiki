@@ -67,11 +67,8 @@ Once the docker environment is created on the server, requests are handled by ng
 | [cts_nodejs](https://github.com/quanted/cts_nodejs)  | [cts_nodejs](https://github.com/quanted/cts_nodejs/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/ebbe04b761be4255be04c27400e88839)](https://www.codacy.com/app/puruckertom/cts_nodejs?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/cts_nodejs&amp;utm_campaign=Badge_Grade)  | Content Cell  |
 | [cts_stress](https://github.com/quanted/cts_stress)  | [cts_stress](https://github.com/quanted/cts_stress/branches)  | Content Cell  | Content Cell  | Content Cell  |
 | [cts_testing](https://github.com/quanted/cts_testing)  | [cts_testing](https://github.com/quanted/cts_testing/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/5ec7872031564a20b8fa66125166b993)](https://www.codacy.com/app/puruckertom/cts_testing?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/cts_testing&amp;utm_campaign=Badge_Grade)  | Content Cell  |
-
 | [qed_smoketests](https://github.com/quanted/qed_smoketests)  | [qed_smoketests](https://github.com/quanted/qed_smoketests/branches)  | Content Cell  | Content Cell  | Content Cell  |
-
 | [temp_config](https://github.com/quanted/temp_config)  | [temp_config](https://github.com/quanted/temp_config/branches)  | Content Cell  | Content Cell  | Content Cell  |
-
 | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest)  | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/69e17bfb2a30431c8fdc0fb120e5049f)](https://www.codacy.com/app/puruckertom/ubertool_ecorest?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/ubertool_ecorest&amp;utm_campaign=Badge_Grade)  | Content Cell  |
 
 ## resources
