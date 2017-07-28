@@ -116,9 +116,9 @@ within qed project
     #remove dangling images
     sudo docker rmi $(sudo docker images -f dangling=true -q)
 
-## git stuff
+## check security
 
-### removing git submodules
+* get security grades
+* run gixy for nginx configuration
 
-    git submodule deinit <asubmodule> #no slashes
-    git rm <asubmodule>
+
