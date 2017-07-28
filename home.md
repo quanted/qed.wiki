@@ -1,5 +1,5 @@
 ## the qed github repo
-The [qed](https://github.com/quanted/qed) repository is the most critical repository in this deployment. It contains over 20 [git submodules](https://github.com/blog/2104-working-with-submodules) that control the networking setup, the container deployment, the front end web applications, the back end services and connections to a number of other services.
+The [qed](https://github.com/quanted/qed) repository is the most critical repository in this deployment. It contains over 20 [git submodules](https://github.com/blog/2104-working-with-submodules) that control the networking setup, the container deployment, the front end web applications, the back end services and connections to a number of other services. Details on how to deploy qed are provided in the [dev workflows](https://github.com/quanted/qed/wiki/dev-workflows) link.
 
 ## docker build on server
 The docker deployment is orchestrated by the [docker-compose.yml](https://github.com/quanted/qed/blob/master/docker-compose.yml) file that is located in the [qed](https://github.com/quanted/qed) repository. This file kicks off a series of docker image builds/downloads to create the different containers and the network connections on the qed server. In addition, these services can connect to other servers on the CGI, EPA and public networks.
