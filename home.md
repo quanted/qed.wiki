@@ -21,7 +21,7 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 | [celery](http://docs.celeryproject.org/en/latest/) | [celery_qed](https://github.com/quanted/cts_celery)  | [celery_qed](https://github.com/quanted/cts_celery/branches)  | [celery_qed](https://github.com/quanted/cts_celery/blob/master/Dockerfile)  | [celery_qed](https://hub.docker.com/r/quanted/cts_celery/)  | [celery_qed](https://hub.docker.com/r/quanted/cts_celery/builds/)  |
 
 ## booting docker
-Once the build process is complete, docker is started with the [docker_start.sh](https://github.com/quanted/qed/blob/master/docker_start.sh) shell script which utilizes the [uwsgi.ini](https://github.com/quanted/qed/blob/master/uwsgi.ini) configuration file and the [wsgi_docker.py](https://github.com/quanted/qed/blob/master/wsgi_docker.py) file.
+Once the build process is complete, docker is started with the [docker_start.sh](https://github.com/quanted/qed/blob/master/docker_start.sh) shell script which runs uwsgi with the [uwsgi.ini](https://github.com/quanted/qed/blob/master/uwsgi.ini) configuration file and the [wsgi_docker.py](https://github.com/quanted/qed/blob/master/wsgi_docker.py) file. This process starts uwsgi, which serves as the http router that binds python wsgi to our web server -- nginx.
 
 ## server requests
 Once the docker environment is created on the server, requests are handled by nginx and routed to either django or flask depending on the call. The [nginx configuration file](https://github.com/quanted/qed_nginx/blob/master/nginx.conf) specifies how this traffic is initially routed when requests hit the server.
