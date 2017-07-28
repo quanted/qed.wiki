@@ -1,9 +1,10 @@
 ## Docker build on server
 The docker deployment is orchestrated by the [docker-compose.yml](https://github.com/quanted/qed/blob/master/docker-compose.yml) file that is located in the [qed](https://github.com/quanted/qed) repository. This file kicks off a series of docker image builds/downloads to create the different containers and the network connections within QED.
 
-## Containers
+## Containers that comprise the technology stack
 | Purpose | Repo  | Branches | Dockerfile | Image | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [nginx](https://nginx.org/en/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 | [python](https://www.python.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 | [django](https://www.djangoproject.com/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 | [node.js](https://nodejs.org/en/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
