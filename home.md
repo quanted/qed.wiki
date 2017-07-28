@@ -4,8 +4,10 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 ## Containers
 | Purpose | Repo  | Branches | Dockerfile | Image | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| python | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
-
+| [python](https://www.python.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
+| [django](https://www.python.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
+| [node.js](https://www.python.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
+| [redis](https://www.python.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 
 ## Django Project (Web Application) Repositories
 
