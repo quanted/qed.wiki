@@ -1,8 +1,8 @@
-## Docker build on server
+## docker build on server
 The docker deployment is orchestrated by the [docker-compose.yml](https://github.com/quanted/qed/blob/master/docker-compose.yml) file that is located in the [qed](https://github.com/quanted/qed) repository. This file kicks off a series of docker image builds/downloads to create the different containers and the network connections within QED.
 
-## Containers that comprise the technology stack
-| Purpose | Repo  | Branches | Dockerfile | Image | Code Climate |
+## containers that comprise the technology stack
+| purpose | repo  | branches | dockerfile | image | code climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [nginx](https://nginx.org/en/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 | [python](https://www.python.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
@@ -11,9 +11,9 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 | [redis](https://redis.io/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 | [celery](http://www.celeryproject.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | Content Cell  |
 
-## Django Project (Web Application) Repositories
+## django project (web application) repositories
 
-| Repo  | Branches | Travis | Codacy | Code Climate | Landscape |
+| repo  | branches | travis | codacy | code climate | landscape |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [qed](https://github.com/quanted/qed)  | [qed](https://github.com/quanted/qed/branches) | [![Build Status](https://travis-ci.org/quanted/qed.svg?branch=dev)](https://travis-ci.org/quanted/qed)  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/8da2b7009c0b4e3db24473c813b56005)](https://www.codacy.com/app/puruckertom/qed?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed&amp;utm_campaign=Badge_Grade)  | [![qed](https://codeclimate.com/github/quanted/qed/badges/gpa.svg)](https://codeclimate.com/github/quanted/qed) | [![Code Health](https://landscape.io/github/quanted/qed/master/landscape.svg?style=flat)](https://landscape.io/github/quanted/qed/master) |
 | [qed_cts](https://github.com/quanted/qed_cts)  | [qed_cts](https://github.com/quanted/qed_cts/branches) | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/0a1fd97e96a6479a859d91f9f8eae885)](https://www.codacy.com/app/puruckertom/qed_cts?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed_cts&amp;utm_campaign=Badge_Grade)  | [![qed_cts](https://codeclimate.com/github/quanted/qed_cts/badges/gpa.svg)](https://codeclimate.com/github/quanted/qed_cts) | [![Code Health](https://landscape.io/github/quanted/qed_cts/master/landscape.svg?style=flat)](https://landscape.io/github/quanted/qed_cts/master) |
@@ -28,9 +28,9 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 | [static_qed](https://github.com/quanted/static_qed)  | [static_qed](https://github.com/quanted/static_qed/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/e7dd5a2c1f1243829fb95820910f3b26)](https://www.codacy.com/app/puruckertom/static_qed?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/static_qed&amp;utm_campaign=Badge_Grade)  | [![static_qed](https://codeclimate.com/github/quanted/static_qed/badges/gpa.svg)](https://codeclimate.com/github/quanted/static_qed)  | NA |
 | [templates_qed](https://github.com/quanted/templates_qed)  | [templates_qed](https://github.com/quanted/templates_qed/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/e1b85535cbc64d68ba04ec25f2b44f98)](https://www.codacy.com/app/puruckertom/templates_qed?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/templates_qed&amp;utm_campaign=Badge_Grade)  | [![templates_qed](https://codeclimate.com/github/quanted/templates_qed/badges/gpa.svg)](https://codeclimate.com/github/quanted/templates_qed)  | NA |
 
-## Django apps
+## django apps
 
-| Repo  | Branches | Travis | Codacy | Code Climate | Landscape |
+| repo  | branches | travis | codacy | code climate | landscape |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [cts_app](https://github.com/quanted/cts_app)  | [cts_app](https://github.com/quanted/cts_app/branches) | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/fcbbe14cf31c44e3889f0b55de0497b6)](https://www.codacy.com/app/puruckertom/cts_app?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/cts_app&amp;utm_campaign=Badge_Grade) | [![cts_app](https://codeclimate.com/github/quanted/cts_app/badges/gpa.svg)](https://codeclimate.com/github/quanted/cts_app) | [![Code Health](https://landscape.io/github/quanted/cts_app/master/landscape.svg?style=flat)](https://landscape.io/github/quanted/cts_app/master) |
 | [cyan_app](https://github.com/quanted/cyan_app)  | [cyan_app](https://github.com/quanted/cyan_app/branches) | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/cb2c06c3854d4cd3989af6e34751b54e)](https://www.codacy.com/app/puruckertom/cyan_app?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/cyan_app&amp;utm_campaign=Badge_Grade) | [![cyan_app](https://codeclimate.com/github/quanted/cyan_app/badges/gpa.svg)](https://codeclimate.com/github/quanted/cyan_app) | [![Code Health](https://landscape.io/github/quanted/cyan_app/master/landscape.svg?style=flat)](https://landscape.io/github/quanted/cyan_app/master) |
@@ -42,9 +42,9 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 | [ubertool_app](https://github.com/quanted/ubertool_app) | [ubertool_app](https://github.com/quanted/ubertool_app/branches) | Content Cell | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/2d4e6e362efd4f81919eac89887ae7ba)](https://www.codacy.com/app/puruckertom/ubertool_app?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/ubertool_app&amp;utm_campaign=Badge_Grade) | [![ubertool_app](https://codeclimate.com/github/quanted/ubertool_app/badges/gpa.svg)](https://codeclimate.com/github/quanted/ubertool_app) | [![Code Health](https://landscape.io/github/quanted/ubertool_app/master/landscape.svg?style=flat)](https://landscape.io/github/quanted/ubertool_app/master) |
 | [wqt_app](https://github.com/quanted/wqt_app) | [wqt_app](https://github.com/quanted/wqt_app/branches) | Content Cell | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/7591813dcb804ec1990b8a9ed75228e5)](https://www.codacy.com/app/puruckertom/wqt_app?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/wqt_app&amp;utm_campaign=Badge_Grade) | [![wqt_app](https://codeclimate.com/github/quanted/wqt_app/badges/gpa.svg)](https://codeclimate.com/github/quanted/wqt_app) | [![Code Health](https://landscape.io/github/quanted/wqt_app/master/landscape.svg?style=flat)](https://landscape.io/github/quanted/wqt_app/master) |
 
-## Middleware and Back end resources
+## middleware and back-end resources
 
-| Repo  | Branches | Travis | Codacy | Code Climate |
+| repo  | branches | travis | codacy | code climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [cts_api](https://github.com/quanted/cts_api)  | [cts_api](https://github.com/quanted/cts_api/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/0da0be988f4f4b6f9d9c6b256f36324b)](https://www.codacy.com/app/puruckertom/cts_api?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/cts_api&amp;utm_campaign=Badge_Grade)  | Content Cell  |
 | [cts_calcs](https://github.com/quanted/cts_calcs)  | [cts_calcs](https://github.com/quanted/cts_calcs/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/9847f8bd3c874440ba97e2e7dfc206f2)](https://www.codacy.com/app/puruckertom/cts_calcs?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/cts_calcs&amp;utm_campaign=Badge_Grade)  | Content Cell  |
@@ -60,7 +60,7 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 | [ubertool](https://github.com/quanted/ubertool)  | [ubertool](https://github.com/quanted/ubertool/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/45318b840e34450aaa4cbe7789ab39ed)](https://www.codacy.com/app/puruckertom/ubertool?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/ubertool&amp;utm_campaign=Badge_Grade)  | Content Cell  |
 | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest)  | [ubertool_ecorest](https://github.com/quanted/ubertool_ecorest/branches)  | Content Cell  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/69e17bfb2a30431c8fdc0fb120e5049f)](https://www.codacy.com/app/puruckertom/ubertool_ecorest?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/ubertool_ecorest&amp;utm_campaign=Badge_Grade)  | Content Cell  |
 
-## Resources
+## resources
 
 * The older taiga wiki is located [here](https://tree.taiga.io/project/puruckertom-qed/wiki/home). 
 * Original compilation of google doc sops is located [here](https://docs.google.com/document/d/1LyJTGXG-O5aVYLLtz9A0KoGHitUbZifTHnRVgdIEq0U/edit).
