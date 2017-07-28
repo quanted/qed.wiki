@@ -57,6 +57,12 @@ within qed project
     #pycharm- run django via configurations
     nosetests
 
+## if problems
+
+    # removing git submodules
+    git submodule deinit <asubmodule> #no slashes
+    git rm <asubmodule>
+
 ## cgi deploy from /var/www/qed
 
     cd /var/www/qed
