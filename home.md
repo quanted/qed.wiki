@@ -21,10 +21,10 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 The docker environment is deployed on virtual machines hosted by cgifederal. We are currently running 4 Red Hat Enterprise Linux 7.2 and 4 Windows Server 2012 instances. QED is deployed on 2 of the red hat servers (one [public](https://qed.epa.gov) and one limited to the [EPA intranet](https://qedinternal.epa.gov)).
 
 ## server requests
-Once the docker environment is created on the server, requests are handled by nginx and routed to either django or flask depending on the call. The [nginx configuration file](https://github.com/quanted/qed_nginx/blob/master/nginx.conf) specifies how this traffic is initially routed when it hits the server.
+Once the docker environment is created on the server, requests are handled by nginx and routed to either django or flask depending on the call. The [nginx configuration file](https://github.com/quanted/qed_nginx/blob/master/nginx.conf) specifies how this traffic is initially routed when requests hit the server.
 
 ## django project (web application) repositories
-
+The qed repository contains the main django web application and a number of science-based apps.
 | repo  | branches | travis | codacy | code climate | landscape |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [qed](https://github.com/quanted/qed)  | [qed](https://github.com/quanted/qed/branches) | [![Build Status](https://travis-ci.org/quanted/qed.svg?branch=dev)](https://travis-ci.org/quanted/qed)  | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/8da2b7009c0b4e3db24473c813b56005)](https://www.codacy.com/app/puruckertom/qed?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/qed&amp;utm_campaign=Badge_Grade)  | [![qed](https://codeclimate.com/github/quanted/qed/badges/gpa.svg)](https://codeclimate.com/github/quanted/qed) | [![Code Health](https://landscape.io/github/quanted/qed/master/landscape.svg?style=flat)](https://landscape.io/github/quanted/qed/master) |
