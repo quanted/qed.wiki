@@ -1,3 +1,6 @@
+## Docker build on server
+The docker deployment is orchestrated by the [docker-compose.yml](https://github.com/quanted/qed/blob/master/docker-compose.yml) file that is located in the [qed](https://github.com/quanted/qed) repository. This file kicks off a series of docker image builds/downloads to create the different containers and the network connections within QED.
+
 ## Containers
 | Repo  | Branches | Dockerfile | Image | Code Climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
