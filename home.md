@@ -1,8 +1,11 @@
 ## the qed github repo
 The [qed](https://github.com/quanted/qed) repository is the most critical repository in this deployment. It contains over 20 [git submodules](https://github.com/blog/2104-working-with-submodules) that control the networking setup, the container deployment, the front end web applications, the back end science services deployed within our virtual machine environment and connections to a number of other publicly available services. Details on how to deploy qed on the server and locally for development are provided on the [dev workflows](https://github.com/quanted/qed/wiki/dev-workflows) link.
 
+## virtual machine deployment
+The docker environment is deployed on virtual machines hosted by cgifederal. We are currently running 4 Red Hat Enterprise Linux 7.2 and 4 Windows Server 2012 instances. QED is deployed on 2 of the red hat servers (one [public](https://qed.epa.gov) and one limited to the [EPA intranet](https://qedinternal.epa.gov)).
+
 ## docker build on server
-The docker deployment is orchestrated by the [docker-compose.yml](https://github.com/quanted/qed/blob/master/docker-compose.yml) file that is located in the [qed](https://github.com/quanted/qed) repository. This file kicks off a series of docker image builds/downloads to create the different containers and the network connections on the qed server. In addition, these services can connect to other servers on the CGI, EPA and public networks. These containers comprise the major elements of the qed technology stack and are summarized in this table that has a mix of official docker images (nginx, python, node, redis) and docker images we manage. Once the build process is complete, docker is started with the [docker_start.sh](https://github.com/quanted/qed/blob/master/docker_start.sh) shell script which utilizes the [uwsgi.ini](https://github.com/quanted/qed/blob/master/uwsgi.ini) configuration file and the [wsgi_docker.py](https://github.com/quanted/qed/blob/master/wsgi_docker.py) file.
+The docker deployment is orchestrated by the [docker-compose.yml](https://github.com/quanted/qed/blob/master/docker-compose.yml) file that is located in the [qed](https://github.com/quanted/qed) repository. This file kicks off a series of docker image builds/downloads to create the different containers and the network connections on the qed server. In addition, these services can connect to other servers on the CGI, EPA and public networks. These containers comprise the major elements of the qed technology stack and are summarized in this table that has a mix of official docker images (nginx, python, node, redis) and docker images we manage. 
 
 | purpose | repo  | branches | dockerfile | image | builds |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -17,8 +20,8 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 | [redis official](https://redis.io/documentation) | [redis](https://github.com/antirez/redis)  | NA  | NA  | [redis](https://hub.docker.com/_/redis/)  | NA  |
 | [celery](http://docs.celeryproject.org/en/latest/) | [celery_qed](https://github.com/quanted/cts_celery)  | [celery_qed](https://github.com/quanted/cts_celery/branches)  | [celery_qed](https://github.com/quanted/cts_celery/blob/master/Dockerfile)  | [celery_qed](https://hub.docker.com/r/quanted/cts_celery/)  | [celery_qed](https://hub.docker.com/r/quanted/cts_celery/builds/)  |
 
-## virtual machine deployment
-The docker environment is deployed on virtual machines hosted by cgifederal. We are currently running 4 Red Hat Enterprise Linux 7.2 and 4 Windows Server 2012 instances. QED is deployed on 2 of the red hat servers (one [public](https://qed.epa.gov) and one limited to the [EPA intranet](https://qedinternal.epa.gov)).
+## booting docker
+Once the build process is complete, docker is started with the [docker_start.sh](https://github.com/quanted/qed/blob/master/docker_start.sh) shell script which utilizes the [uwsgi.ini](https://github.com/quanted/qed/blob/master/uwsgi.ini) configuration file and the [wsgi_docker.py](https://github.com/quanted/qed/blob/master/wsgi_docker.py) file.
 
 ## server requests
 Once the docker environment is created on the server, requests are handled by nginx and routed to either django or flask depending on the call. The [nginx configuration file](https://github.com/quanted/qed_nginx/blob/master/nginx.conf) specifies how this traffic is initially routed when requests hit the server.
