@@ -68,6 +68,7 @@ We can test the ansible hosts by pinging them with the following commands. We do
 * [mozilla on server side TLS](https://wiki.mozilla.org/Security/Server_Side_TLS)
 * [getting a security grade - enter qed.epa.gov](https://www.ssllabs.com/ssltest/ )
 * [nginx tls 1.3](https://ma.ttias.be/enable-tls-1-3-nginx/)
+* [gixy](https://github.com/yandex/gixy)
 
 
 
