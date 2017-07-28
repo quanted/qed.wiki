@@ -3,7 +3,7 @@
 
 Resolve dev/master branch status by checking the branches github pages for each of the deployed repos on the [main wiki page](https://github.com/quanted/qed/wiki).
 
-## recursive updating of entire django project
+## local recursive updating of qed
 
     # within qed_project repo (where _project = _blank (for everything), _cts, _cyan, 
     #_hem, _hms, _hwbi, _pisces, or _uber)
