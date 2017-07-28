@@ -14,7 +14,7 @@ The docker deployment is orchestrated by the [docker-compose.yml](https://github
 | [celery](http://www.celeryproject.org/) | [qed_py3](https://github.com/quanted/qed_py3)  | [qed_py3](https://github.com/quanted/qed_py3/branches)  | [qed_py3](https://github.com/quanted/qed_py3/blob/master/Dockerfile)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/)  | [qed_py3](https://hub.docker.com/r/quanted/qed_py3/builds/)  |
 
 ## virtual machine deployment
-The docker environment is deployed on virtual machines hosted by cgifederal.
+The docker environment is deployed on virtual machines hosted by cgifederal. We are currently running 4 Red Hat Enterprise Linux 7.2 and 4 Windows Server 2012 instances. QED is deployed on 2 of the red hat servers (one [public](https://qed.epa.gov) and one limited to the [EPA intranet](https://qedinternal.epa.gov).
 
 ## server requests
 Once the docker environment is created on the server, requests are handled by nginx and routed to either django or flask depending on the call. The [nginx configuration file](https://github.com/quanted/qed_nginx/blob/master/nginx.conf) specifies how this traffic is initially routed when it hits the server.
