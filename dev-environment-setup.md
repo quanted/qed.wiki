@@ -156,6 +156,7 @@ you can then visit your browser in (for example):
 ## mac extras
 * [iterm2 for mac](https://www.iterm2.com/)
 * [git clone https://github.com/mbadolato/iTerm2-Color-Schemes.git](http://iterm2colorschemes.com/)
+** preferences -> profile -> ubuntu
 
 ### colors
 * [minnty](https://github.com/mintty/mintty/wiki/Tips)
