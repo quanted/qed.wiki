@@ -181,7 +181,7 @@ ___
 
 ### mac finder setup
 * finder -> preferences -> show all filename extensions
-* finder -> configure favorites
+* finder -> configure favorites (macintosh hd, desktop, applications, downloads, user, dropbox, git)
 * finder -> view -> show path bar
 * [show hidden files](http://ianlunn.co.uk/articles/quickly-showhide-hidden-files-mac-os-x-mavericks/)
 
