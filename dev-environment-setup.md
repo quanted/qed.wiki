@@ -1,6 +1,8 @@
 # Creating a qed local development environment
 
-## Create a github account, get yourself added to the quanted group
+## github account 
+### create a github account if you do not have one
+### get yourself added to the quanted group
 
 ## Install github for desktop
 
@@ -160,8 +162,9 @@ ___
 * [git clone https://github.com/mbadolato/iTerm2-Color-Schemes.git](http://iterm2colorschemes.com/)
 * create new: preferences -> profile -> ubuntu
 * linked to iterm2 color scheme
-* full screen
-* tabs
+* preferences -> general -> native full screen
+* preferences -> appearance -> show tab even when there is only one
+* preferences -> profiles -> general -> working directory and send text at start ls -al
 
 ## windows extras
 
