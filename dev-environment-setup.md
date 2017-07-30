@@ -1,4 +1,4 @@
-# Creating a local development environment
+# Creating a qed local development environment
 QED currently requires python 3.5+, what version of VS
 
 ## Install github for desktop
@@ -149,16 +149,16 @@ you can then visit your browser in (for example):
 
     export PS1="\A \w \\$ \[$(tput sgr0)\]"
 
-### colors
-* [minnty](https://github.com/mintty/mintty/wiki/Tips)
-* [minnty color scheme](http://www.rosipov.com/blog/mintty-color-scheme-cygwin/)
-* [solarized colors](https://github.com/seebi/dircolors-solarized)
-* [dircolors](http://randomartifacts.blogspot.com/2012/10/a-proper-cygwin-environment.html)
+# Other useful installs
+
+## r and rstudio
 
 ## mac extras
 * [iterm2 for mac](https://www.iterm2.com/)
 * [git clone https://github.com/mbadolato/iTerm2-Color-Schemes.git](http://iterm2colorschemes.com/)
 
-## Master branch
-master is now a protected branch, you must commit to a dev/sprint/feature branch  
-then make a pull request to someone else for review
+### colors
+* [minnty](https://github.com/mintty/mintty/wiki/Tips)
+* [minnty color scheme](http://www.rosipov.com/blog/mintty-color-scheme-cygwin/)
+* [solarized colors](https://github.com/seebi/dircolors-solarized)
+* [dircolors](http://randomartifacts.blogspot.com/2012/10/a-proper-cygwin-environment.html)
