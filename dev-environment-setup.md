@@ -6,10 +6,6 @@ QED currently requires python 3.5+, what version of VS
 * [github for desktop](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
 * [install xcode (macs)](https://developer.apple.com/xcode/)
 
-## apps
-
-* anti-sleep, memory clean
-
 ## Install python
 os and 32 and 64-bit dependent installation files
 install python 2.7.x and/or 3.X via anaconda at https://www.continuum.io/downloads  
@@ -155,13 +151,16 @@ ___
 ## r and rstudio
 
 ## mac extras
+* antisleep (app store)
+* memory clean (app store)
 * [iterm2 for mac](https://www.iterm2.com/)
 * [git clone https://github.com/mbadolato/iTerm2-Color-Schemes.git](http://iterm2colorschemes.com/)
-1 preferences -> profile -> ubuntu
-2 full screen
-3 tabs
+### iterm2 setup
+* preferences -> profile -> ubuntu
+* full screen
+* tabs
 
-### colors
+## cygwin configuration (probably will be killed by windows 10)
 * [minnty](https://github.com/mintty/mintty/wiki/Tips)
 * [minnty color scheme](http://www.rosipov.com/blog/mintty-color-scheme-cygwin/)
 * [solarized colors](https://github.com/seebi/dircolors-solarized)
