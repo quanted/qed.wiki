@@ -153,7 +153,7 @@ ___
 
 ## r and rstudio
 * [install r](http://archive.linux.duke.edu/cran/)
-* install rstudio
+* [install rstudio](https://www.rstudio.com/products/rstudio/download/#download)
 
 ## mac extras
 * antisleep (app store)
