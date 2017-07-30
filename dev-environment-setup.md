@@ -164,10 +164,19 @@ ___
 * dropbox
 * kindle
 * microsoft office
+* docker
+* google drive
+* gitter
+* slack
+* chrome
+* skype
+* spotify
+* anaconda navigator
 
 ## mac extras
 * antisleep (app store)
 * memory clean (app store)
+* avast mac security
 
 ### mac finder setup
 * finder -> preferences -> show all filename extensions
