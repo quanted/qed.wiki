@@ -155,8 +155,9 @@ you can then visit your browser in (for example):
 * [solarized colors](https://github.com/seebi/dircolors-solarized)
 * [dircolors](http://randomartifacts.blogspot.com/2012/10/a-proper-cygwin-environment.html)
 
-## additional installations
+## mac extras
 * [iterm2 for mac](https://www.iterm2.com/)
+* [git clone https://github.com/mbadolato/iTerm2-Color-Schemes.git](http://iterm2colorschemes.com/)
 
 ## Master branch
 master is now a protected branch, you must commit to a dev/sprint/feature branch  
