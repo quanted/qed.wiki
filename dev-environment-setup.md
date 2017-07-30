@@ -1,8 +1,8 @@
 # Creating a qed local development environment
 
 ## github account 
-### create a github account if you do not have one
-### get yourself added to the quanted group
+* create a github account if you do not have one
+* get yourself added to the quanted group
 
 ## Install github for desktop
 
