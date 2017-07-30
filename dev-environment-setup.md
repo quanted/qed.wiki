@@ -172,6 +172,7 @@ ___
 ### mac finder setup
 * finder -> preferences -> show all filename extensions
 * finder -> configure favorites
+* [show hidden files](http://ianlunn.co.uk/articles/quickly-showhide-hidden-files-mac-os-x-mavericks/)
 
 ### iterm2 setup
 * [iterm2 for mac](https://www.iterm2.com/)
