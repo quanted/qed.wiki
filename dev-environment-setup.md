@@ -153,10 +153,12 @@ ___
 ## mac extras
 * antisleep (app store)
 * memory clean (app store)
+
+### iterm2 setup
 * [iterm2 for mac](https://www.iterm2.com/)
 * [git clone https://github.com/mbadolato/iTerm2-Color-Schemes.git](http://iterm2colorschemes.com/)
-### iterm2 setup
-* preferences -> profile -> ubuntu
+* create new: preferences -> profile -> ubuntu
+* linked to iterm2 color scheme
 * full screen
 * tabs
 
