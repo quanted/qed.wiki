@@ -152,6 +152,8 @@ ___
 # Other useful installs
 
 ## r and rstudio
+* [install r](http://archive.linux.duke.edu/cran/)
+* install rstudio
 
 ## mac extras
 * antisleep (app store)
