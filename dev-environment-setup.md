@@ -149,6 +149,7 @@ you can then visit your browser in (for example):
 
     export PS1="\A \w \\$ \[$(tput sgr0)\]"
 
+___
 # Other useful installs
 
 ## r and rstudio
