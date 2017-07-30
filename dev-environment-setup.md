@@ -151,13 +151,27 @@ you can then visit your browser in (for example):
 ___
 # Other useful installs
 
-## r and rstudio
+## platform-independent
+* gdal
+* google earth engine
 * [install r](http://archive.linux.duke.edu/cran/)
 * [install rstudio](https://www.rstudio.com/products/rstudio/download/#download)
+* jetbrains webstorm
+* sublime text
+* db browser for sqlite
+* postman
+* google app engine
+* dropbox
+* kindle
+* microsoft office
 
 ## mac extras
 * antisleep (app store)
 * memory clean (app store)
+
+### mac finder setup
+* finder -> preferences -> show all filename extensions
+* finder -> configure favorites
 
 ### iterm2 setup
 * [iterm2 for mac](https://www.iterm2.com/)
