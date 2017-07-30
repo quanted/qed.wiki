@@ -1,5 +1,6 @@
 # Creating a qed local development environment
-QED currently requires python 3.5+, what version of VS
+
+## Create a github account, get yourself added to the quanted group
 
 ## Install github for desktop
 
