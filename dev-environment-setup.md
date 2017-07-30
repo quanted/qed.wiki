@@ -177,6 +177,7 @@ ___
 * antisleep (app store)
 * memory clean (app store)
 * avast mac security
+* [omnidisksweeper](https://www.omnigroup.com/more)
 
 ### mac finder setup
 * finder -> preferences -> show all filename extensions
