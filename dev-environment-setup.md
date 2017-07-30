@@ -163,7 +163,9 @@ ___
 * full screen
 * tabs
 
-## cygwin configuration (probably will be killed by windows 10)
+## windows extras
+
+### cygwin configuration (probably will be killed by windows 10)
 * [minnty](https://github.com/mintty/mintty/wiki/Tips)
 * [minnty color scheme](http://www.rosipov.com/blog/mintty-color-scheme-cygwin/)
 * [solarized colors](https://github.com/seebi/dircolors-solarized)
