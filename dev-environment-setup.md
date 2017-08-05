@@ -178,6 +178,7 @@ ___
 * memory clean (app store)
 * avast mac security
 * [omnidisksweeper](https://www.omnigroup.com/more)
+* [xquartz - tcl/tck for R](https://www.xquartz.org/)
 
 ### mac finder setup
 * finder -> preferences -> show all filename extensions
