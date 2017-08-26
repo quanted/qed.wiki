@@ -20,7 +20,7 @@ Resolve dev/master branch status by checking the branches github pages for each 
     #or, if you do not have the branch locally
     #git submodule foreach --recursive git checkout dev origin/dev # or some other branch
     git submodule foreach --recursive git fetch
-    git submodule foreach --recursive git pull origin branch
+    git submodule foreach --recursive git pull origin dev # or some other branch
     git submodule foreach --recursive git status
 
 ## local testing of dev branch changes across submodules
