@@ -3,8 +3,7 @@
 
 Resolve dev/master branch status by checking the branches github pages for each of the deployed repos on the [main wiki page](https://github.com/quanted/qed/wiki).
 
-## local recursive updating of qed
-
+## cloning and setting up the qed repo
     # within qed_project repo (where _project = _blank (for everything), _cts, _cyan, 
     #_hem, _hms, _hwbi, _pisces, or _uber)
     git clone https://github.com/quanted/qed_project.git # e.g project = ubertool
@@ -14,10 +13,12 @@ Resolve dev/master branch status by checking the branches github pages for each 
     #the first time after cloning repo or whenever a new submod is added
     git submodule foreach --recursive git status # make sure nothing detached, etc
     git submodule update --init --recursive
+
+## local recursive updating of qed
     #everytime
-    git submodule foreach --recursive git checkout branch
+    git submodule foreach --recursive git checkout dev # or some other branch
     #or, if you do not have the branch locally
-    #git submodule foreach --recursive git checkout branch origin/branch
+    #git submodule foreach --recursive git checkout dev origin/dev # or some other branch
     git submodule foreach --recursive git fetch
     git submodule foreach --recursive git pull origin branch
     git submodule foreach --recursive git status
