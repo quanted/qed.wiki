@@ -85,7 +85,7 @@ within qed project
 ## checking docker configuration
 
     #log docker-compose initiation
-    sudo docker-compose up > log-docker-compose.txt
+    sudo docker-compose up > docker-compose.log
 
     #we just want to restart front end django
     sudo docker ps -a #list containers
