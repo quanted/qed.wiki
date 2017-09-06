@@ -103,6 +103,9 @@ within qed project
     #check to see if everything is ok
     sudo docker-compose ps
     sudo docker exec -it qed_qed_django_1 /bin/bash
+    sudo docker exec -it qed_cts_nodejs_1 /bin/bash
+    sudo docker exec -it qed_ecorest_1 /bin/bash
+    sudo docker exec -it qed_qed_nginx_1 /bin/bash
     python manage.py runserver #look for errors
 
     ## check the docker log to see what is going on
