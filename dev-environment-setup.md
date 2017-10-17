@@ -148,6 +148,12 @@ you can then visit your browser in (for example):
 
     export PS1="\A \w \\$ \[$(tput sgr0)\]"
 
+## install databases
+
+### install mongodb
+
+* [mongodb](https://docs.mongodb.com/manual/administration/install-community/)
+
 ___
 # Other useful installs
 
