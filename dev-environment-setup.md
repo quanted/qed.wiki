@@ -154,6 +154,11 @@ you can then visit your browser in (for example):
 
 * [mongodb](https://docs.mongodb.com/manual/administration/install-community/)
 
+### run mongo
+
+* needs write access to c:/data/db # right click directory, Properties, Security, Full Control
+* run mongod from install directory c:\\Program Files\MongoDB\Server\3.4\bin\mongod # or wherever
+
 ___
 # Other useful installs
 
