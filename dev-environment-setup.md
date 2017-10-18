@@ -154,6 +154,10 @@ you can then visit your browser in (for example):
 
 * [mongodb](https://docs.mongodb.com/manual/administration/install-community/)
 
+### install mongo pycharm plugin
+
+* [intellij mongo plugin installation](https://www.youtube.com/watch?v=2Cd8rznMOho)
+
 ### run mongo
 
 * needs write access to c:/data/db # right click directory, Properties, Security, Full Control
