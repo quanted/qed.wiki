@@ -135,5 +135,29 @@ within qed project
 
 * get security grades
 * run gixy for nginx configuration
+   
+   
+## Celery Environment Setup (SAM example):   
+   
+#### Celery Setup: (recommend installing in python env)   
+ * [install celery](http://docs.celeryproject.org/en/latest/getting-started/introduction.html)   
+	* if using redis as broker: [download redis 2.4.6](https://github.com/rgl/redis/downloads)   
+ * WINDOWS: install celery 3.1.4 (Current version 4.1.0 does not support windows)   
+	* use updated windows [requirements.txt](https://docs.google.com/document/d/1FRtBtGwng4xgTNudT0OMNyLbRhMuy9V0DRT0a-TWgpg/edit?usp=sharing)   
+   
+#### Redis Server:   
+ * Install redis for the appropriate operating system.   
+ * Execute redis-server.exe   
+    
+ #### PyCharm Setup:   
+ * Create new 'Run/Debug Configuration' using 'Python'   
+ * Set script to 'C:\PATHTO celery.exe in env'   
+	* example: 'C:\Program Files\Anaconda3\env\py36_qed\Scripts\Celery.exe'   
+ * Set Script parameters to: '-A tasks worker -Q sam -loglevel=debug -concurrency=1 -n sam_worker'   
+ * Set Working Directory to 'C:\PATHTO celery.exe in env'   
+	* example: 'C:\Program Files\Anaconda3\env\py36_qed\Scripts\Celery   
+ * Save/Apply and Run celery (trying to run in debug mode fails)   
+ 
+
 
 
