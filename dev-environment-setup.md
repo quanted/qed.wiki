@@ -163,6 +163,34 @@ you can then visit your browser in (for example):
 * needs write access to c:/data/db # right click directory, Properties, Security, Full Control
 * run mongod from install directory c:\\Program Files\MongoDB\Server\3.4\bin\mongod # or wherever
 
+### celery and redis setup   
+   
+#### celery is pip or conda installed via requirements.txt  
+ * WINDOWS: install celery 3.1.4 (Current version 4.1.0 does not support windows)  
+
+#### using redis as broker: 
+ * windows: [download redis](https://github.com/rgl/redis/downloads)   
+ * linux/mac
+ * WINDOWS: install celery 3.1.4 (Current version 4.1.0 does not support windows)   
+	* use updated windows [requirements.txt](https://docs.google.com/document/d/1FRtBtGwng4xgTNudT0OMNyLbRhMuy9V0DRT0a-TWgpg/edit?usp=sharing)   
+   
+#### Redis Server:   
+ * Install redis for the appropriate operating system.   
+ * Execute redis-server.exe   
+    
+ #### PyCharm Setup:   
+ * Create new 'Run/Debug Configuration' using 'Python'   
+ * Set script to 'C:\PATHTO celery.exe in env'   
+	* example: 'C:\Program Files\Anaconda3\env\py36_qed\Scripts\Celery.exe'   
+ * Set Script parameters to: '-A tasks worker -Q sam -loglevel=debug -concurrency=1 -n sam_worker'   
+ * Set Working Directory to 'C:\PATHTO celery.exe in env'   
+	* example: 'C:\Program Files\Anaconda3\env\py36_qed\Scripts\Celery   
+ * Save/Apply and Run celery (trying to run in debug mode fails)
+
+### Additional Info:
+* sample code can be found in quanted\qed_ubertool sam branch
+* In pycharm with run flask_cgi.py and django in debug mode, celery can be run and watched
+* [QED celery process diagram](https://docs.google.com/presentation/d/1qER3yLs58ja8SIv9sLCPR_AYyw7pCqjrUmFMEn1UEPg/edit?usp=sharing) 
 ___
 # Other useful installs
 
