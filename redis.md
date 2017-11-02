@@ -1,12 +1,12 @@
-** Run the redis-server.exe using the local configuration
+## Run the redis-server.exe using the local configuration
 
     redis-server.exe redis.windows.conf
 
-** Run redis-cli.exe to connect to your redis instance
+## Run redis-cli.exe to connect to your redis instance
 
     redis-cli.exe
 
-** Start playing with redis :)
+## Start playing with redis
 
     redis 127.0.0.1:6379> SET foo bar
     OK
