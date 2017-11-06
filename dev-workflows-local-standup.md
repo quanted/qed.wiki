@@ -67,8 +67,12 @@ within qed project
 
 ### run redis locally
 
- * Execute redis-server on linux/mac
- * windows execute redis-server windowsn-config-file
+    # linux /mac
+    cd 
+    redis-server on linux/mac
+    # windows
+    cd 
+    redis-server redis.windows.conf
        
 ### PyCharm configuration for celery
 
