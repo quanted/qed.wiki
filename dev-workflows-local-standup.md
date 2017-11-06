@@ -80,6 +80,7 @@ within qed project
  * Create new 'Run/Debug Configuration' using 'Python'   
  * Set script to 'C:\PATHTO celery.exe in env'   
 	* example: 'C:\Program Files\Anaconda3\env\py36_qed\Scripts\Celery.exe'   
+        * example2 'C:\Users\TPurucke\AppData\Local\Continuum\Anaconda3\Scripts'
  * Set Script parameters to: '-A tasks worker -Q sam -loglevel=debug -concurrency=1 -n sam_worker'   
  * Set Working Directory to 'C:\PATHTO celery.exe in env'   
 	* example: 'C:\Program Files\Anaconda3\env\py36_qed\Scripts\Celery   
