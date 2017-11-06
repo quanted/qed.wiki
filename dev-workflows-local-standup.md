@@ -76,6 +76,7 @@ within qed project
        
 ### PyCharm configuration for celery
 
+ * [so](https://stackoverflow.com/questions/37150910/how-can-i-use-pycharm-to-locally-debug-a-celery-worker)
  * Create new 'Run/Debug Configuration' using 'Python'   
  * Set script to 'C:\PATHTO celery.exe in env'   
 	* example: 'C:\Program Files\Anaconda3\env\py36_qed\Scripts\Celery.exe'   
