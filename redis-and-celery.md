@@ -1,5 +1,6 @@
 ## Run the redis-server.exe using the local configuration
 
+    # anaconda prompt
     cd '\Program Files\Redis' # epa windows install
     .\redis-server.exe redis.windows.conf
 
@@ -16,3 +17,10 @@
     redis 127.0.0.1:6379> GET foo
     "bar"
     redis 127.0.0.1:6379>
+
+## celery
+
+    # anaconda prompt
+    cd ...ubertool_ecorest
+    celery -A celery_qed.tasks worker -Q sam -c 1 --loglevel=DEBUG -n sam_worker
+    
