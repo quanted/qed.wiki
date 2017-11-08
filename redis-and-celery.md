@@ -8,7 +8,7 @@
 
     redis-cli.exe
 
-## Start playing with redis
+## Start playing with redis, command line interface
 
     redis 127.0.0.1:6379> SET foo bar
     OK
@@ -16,7 +16,7 @@
     1) "foo"
     redis 127.0.0.1:6379> GET foo
     "bar"
-    redis 127.0.0.1:6379>
+    redis 127.0.0.1:6379> QUIT
 
 ## celery
 
