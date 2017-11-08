@@ -1,6 +1,6 @@
 ## Run the redis-server.exe using the local configuration
 
-    cd '\Program Files\Redis'
+    cd '\Program Files\Redis' # epa windows install
     .\redis-server.exe redis.windows.conf
 
 ## Run redis-cli.exe to connect to your redis instance
