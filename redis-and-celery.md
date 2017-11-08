@@ -2,7 +2,8 @@
 
     # anaconda prompt
     cd '\Program Files\Redis' # epa windows install
-    .\redis-server.exe redis.windows.conf
+    redis-server --version
+    redis-server redis.windows.conf
 
 ## Run redis-cli.exe to connect to your redis instance
 
