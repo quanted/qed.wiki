@@ -1,6 +1,7 @@
 ## Run the redis-server.exe using the local configuration
 
-    redis-server.exe redis.windows.conf
+    cd '\Program Files\Redis'
+    .\redis-server.exe redis.windows.conf
 
 ## Run redis-cli.exe to connect to your redis instance
 
