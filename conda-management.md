@@ -49,6 +49,7 @@ and then
     # if conda does not natively find it, google to see if
     # another conda channel has it, for example:
     conda install -c conda-forge tabulate
+    conda install -c conda-forge flask-restful
     # only then resort to a pip install
     pip install whatever_package_conda_didnt_install
     
