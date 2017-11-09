@@ -1,4 +1,9 @@
-## conda/pip package installation/management
+# conda/pip package installation/management
+This page is designed to give some basics on managing the python environment with conda. Installation can be found on the dev setup page.
+
+## Install locations
+* default install location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (or2) (hidden on epa machines)  
+* default install location on mac @ ~/anaconda/bin/python
 
 ### general conda info and configuration
 
