@@ -33,6 +33,7 @@ and point it to qed/ubertool_ecorest/flask_cgi.py
 ### 4) Create a redis configuration
 * prerequisites: download and compile [redis](https://redis.io/download)
 * be able to run redis from the src subdirectory from where it was unzipped after compilation:
+
     redis-server #mac/linux 
 
 ### 5) Create a celery configuration
