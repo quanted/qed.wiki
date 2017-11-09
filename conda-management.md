@@ -1,6 +1,7 @@
 # conda setup
 This page is designed to give some basics on managing the python environment with conda. Installation details can be found at [anaconda](https://www.anaconda.com/download/) on the dev setup page. 
 * [Anaconda documentation](https://docs.anaconda.com/anaconda/)
+* [Anaconda cheat sheet](file:///Users/tpurucker/Downloads/Anaconda_CheatSheet.pdf)
 
 ## Install locations
 * default install location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (or2) (hidden on epa machines)  
