@@ -11,6 +11,7 @@ interpreter to see pycharm choices
 with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor  
 
 ## Create pycharm configurations
+Within the qed project, you can now create a number of configurations that simulate the services that are used on a server when deployed. These include the django front end that shows web content, the flask back end which provides model and data services, two running databases (mongo and redis) and a job queue (celery) to handle work loads as they scale.
 
 ### 1) Create a django configuration
 you should already have a django run configuration icon in the upper right  
