@@ -23,8 +23,8 @@ This page is intended to describe the basic setup process for a development mach
 ## 2) Install python via anaconda
 * get os 64-bit dependent installation files
 * install python 3.X via anaconda at [anaconda](https://www.continuum.io/downloads)  
-* default location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (or2) (hidden on epa machines)  
-* default location on mac @ ~/anaconda/bin/python
+* default install location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (or2) (hidden on epa machines)  
+* default install location on mac @ ~/anaconda/bin/python
 
 ### Set windows path (for Windows)
 Select Start, select Control Panel. double click System, and select the Advanced tab.
