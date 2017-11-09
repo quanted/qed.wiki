@@ -45,9 +45,13 @@ activate the virtual environment from the repo directory
 
 and then
 
+    conda install something
+    # if conda does not natively find it, google to see if
+    # another conda channel has it, for example:
+    conda install -c conda-forge tabulate
+    # only then resort to a pip install
     pip install whatever_package_conda_didnt_install
-    or conda install 
-
+    
 ## use windows power shell with conda (but anaconda prompt installed with anaconda is better)
 
 Settings - Tools - Terminal - Application Settings Shell Path
