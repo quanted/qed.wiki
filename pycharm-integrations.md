@@ -31,6 +31,7 @@ and point it to qed/ubertool_ecorest/flask_cgi.py
 ### 3) Create a mongo configuration
 
 ### 4) Create a redis configuration
+* download and compile [redis](https://redis.io/download)
 
 ### 5) Create a celery configuration
 
