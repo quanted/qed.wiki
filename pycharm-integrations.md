@@ -1,14 +1,18 @@
-## Pycharm configuration 
+# qed standup in pycharm
+This page documents how to run the web application server and various dependencies via Pycharm from a development machine after the qed repository has been cloned. Details on how to install pycharm are on the dev environment setup wiki.
+
+## Create qed python project
 
 ### open git directory as a project in pycharm
 
 ### set python interpreter
-select python 2.7 or 3.X in pycharm (cygwin python interpreters not supported)  
-setup requires pip and some_env? which are preinstalled with python 2.7+  
+select the anaconda python 3.X in pycharm   
 interpreter to see pycharm choices  
 with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor  
 
-### django configuration
+## Create pycharm configurations
+
+### 1) django configuration
 you should already have a django run configuration icon in the upper right  
 select Edit Configurations from the dj drop-down list
 under Environment: Environment Variables add django settings file (..., then +)
@@ -19,6 +23,7 @@ to the qed_*** icon
 or you may have to configure by selecting Edit Configurations in the title bar  
 and associating python with manage.py
 
+### Create flask configuration
 to run flask back end create a second pycharm configuration as a python script
 and point it to qed_ubertool/ubertool_ecorest/flask_cgi.py
 
