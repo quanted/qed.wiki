@@ -1,11 +1,13 @@
-# conda/pip package installation/management
+# conda setup
 This page is designed to give some basics on managing the python environment with conda. Installation can be found on the dev setup page.
 
 ## Install locations
 * default install location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (or2) (hidden on epa machines)  
 * default install location on mac @ ~/anaconda/bin/python
 
-### general conda info and configuration
+# conda management
+
+## general conda info and configuration
 
     conda --version
     conda info
@@ -14,7 +16,7 @@ This page is designed to give some basics on managing the python environment wit
     python -V
     #conda channels are controlled in the .condarc file
 
-### managing environments and python versions
+## managing environments and python versions
 
     conda update python #update subversion
     conda create -n py35 python=3.5 anaconda
@@ -38,7 +40,7 @@ and then
     pip install whatever_package_conda_didnt_install
     or conda install 
 
-### use windows power shell with conda (but anaconda prompt installed with anaconda is better)
+## use windows power shell with conda (but anaconda prompt installed with anaconda is better)
 
 Settings - Tools - Terminal - Application Settings Shell Path
 change to:
