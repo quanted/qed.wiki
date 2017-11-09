@@ -23,7 +23,7 @@ This page is designed to give some basics on managing the python environment wit
     conda update python #update subversion
     conda create -n py35 python=3.5 anaconda
 
-create virtualenv if you do not have one (optional with anaconda)  
+## create virtualenv if you do not have one (optional with anaconda)  
 also can be done from pycharm  
 with Project:qed_*** selected; Files-> (Default) Settings ->Project Interpretor  
 click gear and then create conda env or virtualenv  
@@ -31,6 +31,12 @@ name: env; dir ~/git/qed/ubertool_eco (where you cloned the repo)
 conda python version 3.6  
 this directory is already git ignored in the repo
 
+## adding packages to python in pycharm
+with Project:qed_*** selected; Files-> (Default) Settings ->Project Interpretor  
+select the + at the bottom left
+we need to find the right channels and set that up here
+
+## manual addition of packages to python
 if you need to run a configuration addition for conda env  
 for a conda env you may have to use the command line and  
 activate the virtual environment from the repo directory  
