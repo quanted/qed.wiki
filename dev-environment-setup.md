@@ -1,13 +1,23 @@
 # Creating a qed local development environment
 
-## github account 
+## github 
+
+### get a github account if you do not have one 
 * create a github account if you do not have one
 * get yourself added to the quanted group
 
-## Install github for desktop
+### Install github for desktop
 
 * [github for desktop](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
 * [install xcode (macs)](https://developer.apple.com/xcode/)
+
+### Install git for command line
+* windows command line git commands install git-scm  
+* [git-scm](https://git-scm.com/downloads/)
+
+### Caching git hub credentials on windows
+
+    git config --global credential.helper wincred
 
 ## Install python
 os and 32 and 64-bit dependent installation files
@@ -23,14 +33,6 @@ In the Edit System Variable (or New System Variable) window, specify the value o
 ### Install cygwin (optional for Windows 7)
 
 [cygwin installation](https://cygwin.com/faq.html#faq.setup.setup)
-
-## Install git
-windows command line git commands install git-scm  
-<https://git-scm.com/downloads/>
-
-### Caching git hub credentials on windows
-
-    git config --global credential.helper wincred
 
 ## Install pycharm
 
