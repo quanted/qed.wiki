@@ -30,36 +30,15 @@ Select Start, select Control Panel. double click System, and select the Advanced
 Click Environment Variables. ...
 In the Edit System Variable (or New System Variable) window, specify the value of the PATH environment variable for pythonpath to C:\Users\lan___id\AppData\Local\Continuum\Anaconda3
 
-## Install pycharm
+## 3) Install pycharm
 
-## Clone qed project from git
+## 4) Clone qed project (aor some qed_* subproject) from git
 clone from git from parent of where you want to have source  
 you may want to use your elevated privileges to create a git directory on  
 the root drive of your machine, for example c:\git
 
     git clone https://github.com/quanted/qed.git
-    git checkout current_dev_branch
-
-## Create virtual environment (optional)
-create virtualenv if you do not have one (optional with anaconda)  
-also can be done from pycharm  
-with Project:qed_*** selected; Files-> (Default) Settings ->Project Interpretor  
-click gear and then create conda env or virtualenv  
-name: env; dir ~/git/qed/ubetool_eco (where you cloned the repo)  
-python version 2.7  
-this directory is already git ignored in the repo
-
-if you need to run a configuration addition for conda env  
-for a conda env you may have to use the command line and  
-activate the virtual environment from the repo directory  
-
-     ./env/Scripts/activate
-
-and then
-
-    pip install whatever_package_conda_didnt_install
-    or conda install 
-
+    git checkout current_dev_branch # (usually dev)
 
 
 ### manual configuration
