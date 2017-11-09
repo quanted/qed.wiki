@@ -14,6 +14,25 @@
     conda update python #update subversion
     conda create -n py35 python=3.5 anaconda
 
+create virtualenv if you do not have one (optional with anaconda)  
+also can be done from pycharm  
+with Project:qed_*** selected; Files-> (Default) Settings ->Project Interpretor  
+click gear and then create conda env or virtualenv  
+name: env; dir ~/git/qed/ubertool_eco (where you cloned the repo)  
+conda python version 3.6  
+this directory is already git ignored in the repo
+
+if you need to run a configuration addition for conda env  
+for a conda env you may have to use the command line and  
+activate the virtual environment from the repo directory  
+
+     ./env/Scripts/activate
+
+and then
+
+    pip install whatever_package_conda_didnt_install
+    or conda install 
+
 ### use windows power shell with conda (but anaconda prompt installed with anaconda is better)
 
 Settings - Tools - Terminal - Application Settings Shell Path
