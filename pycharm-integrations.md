@@ -27,6 +27,12 @@ and associating python with manage.py
 to run flask back end create a second pycharm configuration as a python script
 and point it to qed/ubertool_ecorest/flask_cgi.py
 
+### 3) Create a mongo configuration
+
+### 4) Create a redis configuration
+
+### 5) Create a celery configuration
+
 ## Miscellaneous pycharm settings
 
 [LF and CRLF line endings](https://www.jetbrains.com/help/pycharm/2017.1/handling-lf-and-crlf-line-endings.html)
