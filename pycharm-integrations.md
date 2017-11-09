@@ -36,6 +36,9 @@ and point it to qed/ubertool_ecorest/flask_cgi.py
 
     redis-server #mac/linux 
 
+* on my mac I had to pip install rather than conda install redis
+* pip install recommended on [pypi](https://pypi.python.org/pypi/redis)
+
 ### 5) Create a celery configuration
 
 ## Miscellaneous pycharm settings
