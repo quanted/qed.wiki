@@ -1,4 +1,5 @@
 # Creating a qed local development environment
+This page is intended to describe the basic setup process for a development machine, either an EPA Windows or Mac.
 
 ## 1) github 
 
