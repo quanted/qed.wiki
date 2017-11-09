@@ -1,6 +1,6 @@
 # Creating a qed local development environment
 
-## github 
+## 1) github 
 
 ### get a github account if you do not have one 
 * create a github account if you do not have one
@@ -19,20 +19,16 @@
 
     git config --global credential.helper wincred
 
-## Install python
-os and 32 and 64-bit dependent installation files
-install python 2.7.x and/or 3.X via anaconda at https://www.continuum.io/downloads  
-default location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (or2) (hidden on epa machines)  
-default location on mac @ ~/anaconda/bin/python
+## 2) Install python via anaconda
+* get os 64-bit dependent installation files
+* install python 3.X via anaconda at [anaconda](https://www.continuum.io/downloads)  
+* default location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (or2) (hidden on epa machines)  
+* default location on mac @ ~/anaconda/bin/python
 
 ### Set windows path (for Windows)
 Select Start, select Control Panel. double click System, and select the Advanced tab.
 Click Environment Variables. ...
 In the Edit System Variable (or New System Variable) window, specify the value of the PATH environment variable for pythonpath to C:\Users\lan___id\AppData\Local\Continuum\Anaconda3
-
-### Install cygwin (optional for Windows 7)
-
-[cygwin installation](https://cygwin.com/faq.html#faq.setup.setup)
 
 ## Install pycharm
 
@@ -173,9 +169,8 @@ ___
 * preferences -> appearance -> show tab even when there is only one
 * preferences -> profiles -> general -> working directory and send text at start ls -al
 
-## windows extras
-
 ### cygwin configuration (probably will be killed by windows 10)
+* [cygwin installation](https://cygwin.com/faq.html#faq.setup.setup)
 * [minnty](https://github.com/mintty/mintty/wiki/Tips)
 * [minnty color scheme](http://www.rosipov.com/blog/mintty-color-scheme-cygwin/)
 * [solarized colors](https://github.com/seebi/dircolors-solarized)
