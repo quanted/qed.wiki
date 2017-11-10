@@ -41,6 +41,10 @@ and point it to qed/ubertool_ecorest/flask_cgi.py
 
 ### 5) Create a celery configuration
 
+    # anaconda prompt (command line alternative to a pycharm configuration)
+    cd ...ubertool_ecorest
+    celery -A celery_qed.tasks worker -Q sam -c 1 --loglevel=DEBUG -n sam_worker
+
 ## Miscellaneous pycharm settings
 
 [LF and CRLF line endings](https://www.jetbrains.com/help/pycharm/2017.1/handling-lf-and-crlf-line-endings.html)
