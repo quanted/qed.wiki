@@ -29,9 +29,11 @@ to run flask back end create a second pycharm configuration as a python script
 and point it to qed/ubertool_ecorest/flask_cgi.py
 
 ### 3) Create a mongo configuration
+* [intellij mongo plugin installation](https://www.youtube.com/watch?v=2Cd8rznMOho)
+* needs write access to c:/data/db # right click directory, Properties, Security, Full Control
+* run mongod from install directory c:\\Program Files\MongoDB\Server\3.4\bin\mongod # or wherever
 
 ### 4) Create a redis configuration
-* prerequisites: download and compile [redis](https://redis.io/download)
 * be able to run redis from the src subdirectory from where it was unzipped after compilation:
 
     redis-server #mac/linux 
