@@ -44,13 +44,15 @@ the root drive of your machine, for example c:\git
 ## 5) Sideload supplemental data
 * SAM data available from dropbox...
 
-### manual configuration
-to run manually from the command line (not necessary in pycharm)
+## 6) Database support
 
-     python manage.py
+### install mongodb
+* [mongodb](https://docs.mongodb.com/manual/administration/install-community/)
 
-you can then visit your browser in (for example):  
-<http://127.0.0.1:5000/>
+### install redis
+* prerequisites: download and compile [redis](https://redis.io/download)
+
+## extras
 
 ## bash configuration
 
@@ -60,26 +62,6 @@ you can then visit your browser in (for example):
 ### modify prompt 
 
     export PS1="\A \w \\$ \[$(tput sgr0)\]"
-
-## install databases
-
-### install mongodb
-
-* [mongodb](https://docs.mongodb.com/manual/administration/install-community/)
-
-### install mongo pycharm plugin
-
-* [intellij mongo plugin installation](https://www.youtube.com/watch?v=2Cd8rznMOho)
-
-### run mongo
-
-* needs write access to c:/data/db # right click directory, Properties, Security, Full Control
-* run mongod from install directory c:\\Program Files\MongoDB\Server\3.4\bin\mongod # or wherever
-
-### celery and redis setup   
-   
-#### celery is pip or conda installed via requirements.txt  
- * WINDOWS: install celery 3.1.4 (Current version 4.1.0 does not support windows)  
 
 #### using redis as broker: 
  * windows: [download redis](https://github.com/rgl/redis/downloads)   
