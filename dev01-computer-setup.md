@@ -52,9 +52,7 @@ the root drive of your machine, for example c:\git
 ### install redis
 * prerequisites: download and compile [redis](https://redis.io/download)
 
-## extras
-
-## bash configuration
+## 7) bash configuration
 
 ### modify .bashrc in home directory
 * [bashrc generator](http://bashrcgenerator.com/)
@@ -62,18 +60,8 @@ the root drive of your machine, for example c:\git
 ### modify prompt 
 
     export PS1="\A \w \\$ \[$(tput sgr0)\]"
-
-#### using redis as broker: 
- * windows: [download redis](https://github.com/rgl/redis/downloads)   
- * linux/mac
- * WINDOWS: install celery 3.1.4 (Current version 4.1.0 does not support windows)   
-	* use updated windows [requirements.txt](https://docs.google.com/document/d/1FRtBtGwng4xgTNudT0OMNyLbRhMuy9V0DRT0a-TWgpg/edit?usp=sharing)   
-   
-#### Redis Server:   
- * Install redis for the appropriate operating system.   
- * Execute redis-server.exe   
     
- #### PyCharm Setup:   
+#### PyCharm Setup:   
  * Create new 'Run/Debug Configuration' using 'Python'   
  * Set script to 'C:\PATHTO celery.exe in env'   
 	* example: 'C:\Program Files\Anaconda3\env\py36_qed\Scripts\Celery.exe'   
