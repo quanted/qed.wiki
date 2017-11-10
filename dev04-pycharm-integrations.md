@@ -24,6 +24,11 @@ to the qed_*** icon
 or you may have to configure by selecting Edit Configurations in the title bar  
 and associating python with manage.py
 
+pycharm alternative- run django manually from the command line
+     python manage.py
+     # you can then visit your browser in (for example):  
+     # <http://127.0.0.1:5000/>
+
 ### 2) Create a flask configuration
 to run flask back end create a second pycharm configuration as a python script
 and point it to qed/ubertool_ecorest/flask_cgi.py
