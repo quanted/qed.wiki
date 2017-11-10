@@ -41,6 +41,8 @@ the root drive of your machine, for example c:\git
     git clone https://github.com/quanted/qed.git
     git checkout current_dev_branch # (usually dev)
 
+## 5) Sideload supplemental data
+* SAM data available from dropbox...
 
 ### manual configuration
 to run manually from the command line (not necessary in pycharm)
