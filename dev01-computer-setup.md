@@ -50,7 +50,9 @@ the root drive of your machine, for example c:\git
 * [mongodb](https://docs.mongodb.com/manual/administration/install-community/)
 
 ### install redis
-* prerequisites: download and compile [redis](https://redis.io/download)
+* prerequisites: download and compile [redis](https://redis.io/download) for mac/linux
+* windows: [download redis](https://github.com/rgl/redis/downloads)   
+* celery conda/pip install described in pycharm integration 
 
 ## 7) bash configuration
 
