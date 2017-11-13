@@ -41,8 +41,8 @@ and point it to qed/ubertool_ecorest/flask_cgi.py
 ### 4) Create a redis configuration
 * be able to run redis from the src subdirectory from where it was unzipped after compilation:
 
-    redis-server #mac/linux 
-    redis-server.exe windows-config-something # windows
+     redis-server #mac/linux 
+     redis-server.exe windows-config-something # windows
  
 * on my mac I had to pip install rather than conda install redis
 * pip install recommended on [pypi](https://pypi.python.org/pypi/redis)
