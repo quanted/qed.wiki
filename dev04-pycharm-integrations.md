@@ -50,7 +50,7 @@ and point it to qed/ubertool_ecorest/flask_cgi.py
 ### 5) Create a celery configuration
 * celery should already be installed in python/conda
 * but needs to be downgraded for windows
-* windows: install celery 3.1.4 (Current version 4.1.0 does not support windows)   
+* for windows install celery 3.1.4 since current version (as of 4.1.0) does not support windows   
    
     # anaconda prompt (command line alternative to a pycharm configuration)
     cd ...ubertool_ecorest
