@@ -39,8 +39,8 @@ and point it to qed/ubertool_ecorest/flask_cgi.py
 * run mongod from install directory c:\\Program Files\MongoDB\Server\3.4\bin\mongod # or wherever
 
 ### 4) Create a redis configuration
-* be able to run redis from the src subdirectory from where it was unzipped after compilation:
 
+     #run redis from the src subdirectory from where it was unzipped after compilation:
      redis-server #mac/linux 
      redis-server.exe windows-config-something # windows
  
