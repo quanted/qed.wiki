@@ -52,7 +52,7 @@ and point it to qed/ubertool_ecorest/flask_cgi.py
 * but needs to be downgraded for windows
 * for windows install celery 3.1.4 since current version (as of 4.1.0) does not support windows   
    
-    # anaconda prompt (command line alternative to a pycharm configuration)
+    # using the anaconda prompt instead of pycharm
     cd ...ubertool_ecorest
     celery -A celery_qed.tasks worker -Q sam -c 1 --loglevel=DEBUG -n sam_worker
 
