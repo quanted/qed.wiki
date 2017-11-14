@@ -6,11 +6,9 @@
 
 ## DOIs for repositories
 
-github provides dois as a service for their repositories
-<https://guides.github.com/activities/citable-code/>
-
-register at zenodo with your github account
-<https://zenodo.org/>
+* github provides dois as a service for their repositories [github guide to dois](https://guides.github.com/activities/citable-code/)
+* register at zenodo with your github account [zenodo](https://zenodo.org/)
+* then go here and flip the repo on: [zenodo github](https://zenodo.org/account/settings/github/)
 
 ## creating an OEI-owned EPA github repository
 Putting the code up to github is pretty straightforward. You can request that it be public when you do so:
