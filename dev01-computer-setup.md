@@ -54,8 +54,8 @@ the root drive of your machine, for example c:\git
 * windows: [download redis](https://github.com/rgl/redis/downloads)   
 * celery conda/pip install described in pycharm integration 
 
-## 7) install docker
-* [docker](https://docs.docker.com/engine/installation/)
+## 7) install docker (community edition)
+* [docker ce](https://docs.docker.com/engine/installation/)
 
 ## 8) bash configuration
 
