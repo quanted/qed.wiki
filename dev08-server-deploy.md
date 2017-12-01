@@ -49,6 +49,10 @@
     exit
     python manage.py runserver #look for errors
 
+### docker-compose log to a local file
+
+    sudo docker-compose up --build > docker_compose_20171201.log
+
 ### check the docker log to see what is going on
     sudo docker-compose logs
 
