@@ -54,9 +54,10 @@
 
 ### check disk space
 
-    $ df -h #disk free in human readable format
-    [cleanup](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
+[cleanup](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
 
+    $ df -h #disk free in human readable format
+  
     #List images
     sudo docker images -a
     #remove specific images
