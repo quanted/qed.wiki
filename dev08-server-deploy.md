@@ -14,8 +14,14 @@
     git submodule foreach --recursive git pull origin dev
     git submodule foreach --recursive git status
     sudo docker-compose down
+    sudo docker rmi $(sudo docker images -f dangling=true -q) # kill dangling images
+    # stand up in detached mode
     sudo docker-compose up -d
-    #or to rebuild
+    # rebuild in detached mode
+    sudo docker-compose up --build -d
+    # stand up in log mode
+    sudo docker-compose up
+    # rebuild in log mode
     sudo docker-compose up --build -d
 
 ### cgi deploy to server .3 from /var/www/qed
@@ -31,8 +37,14 @@
     git submodule foreach --recursive git pull origin master
     git submodule foreach --recursive git status
     sudo docker-compose down
+    sudo docker rmi $(sudo docker images -f dangling=true -q) # kill dangling images
+    # stand up in detached mode
     sudo docker-compose up -d
-    #or to rebuild
+    # rebuild in detached mode
+    sudo docker-compose up --build -d
+    # stand up in log mode
+    sudo docker-compose up
+    # rebuild in log mode
     sudo docker-compose up --build -d
 
 ### checking docker configuration
