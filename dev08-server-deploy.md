@@ -85,6 +85,12 @@
     sudo docker-compose up --build > docker_compose_20171201.log
 
 ### check the docker log to see what is going on
+
+    #network
+    sudo docker network ls
+    sudo docker inspect qed_default
+
+    #containers
     sudo docker-compose logs
     sudo docker logs qed_qed_nginx_1
     sudo docker logs qed_cts_nodejs_1
