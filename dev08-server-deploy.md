@@ -22,7 +22,9 @@
     # stand up in log mode
     sudo docker-compose up
     # rebuild in log mode
-    sudo docker-compose up --build -d
+    sudo docker-compose up --build
+    # to pipe to a log file append and push
+     > docker_compose_yyyymmdd.log
 
 ### cgi deploy to server .3 from /var/www/qed
     cd /var/www/qed
@@ -45,7 +47,7 @@
     # stand up in log mode
     sudo docker-compose up
     # rebuild in log mode
-    sudo docker-compose up --build -d
+    sudo docker-compose up --build
 
 ### checking docker configuration
 
