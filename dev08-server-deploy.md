@@ -86,6 +86,19 @@
 
 ### check the docker log to see what is going on
     sudo docker-compose logs
+    sudo docker logs qed_qed_nginx_1
+    sudo docker logs qed_cts_nodejs_1
+    sudo docker logs qed_worker_chemaxon_1
+    sudo docker logs qed_worker_test_1
+    sudo docker logs qed_worker_measured_1
+    sudo docker logs qed_worker_manager_1
+    sudo docker logs qed_worker_metabolizer_1
+    sudo docker logs qed_worker_sparc_1
+    sudo docker logs qed_ecorest_1
+    sudo docker logs qed_worker_cheminfo_1
+    sudo docker logs qed_qed_django_1
+    sudo docker logs qed_worker_epi_1
+    sudo docker logs qed_redis_1
 
 ### check disk space
 
