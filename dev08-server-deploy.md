@@ -1,7 +1,24 @@
 
 ## cgi docker deploy
 
-### cgi deploy from /var/www/qed
+### cgi deploy to server .1 from /var/www/qed
+    cd /var/www/qed
+    git checkout master
+    git pull    
+    #the first time after cloning repo or whenever a new submod is added
+    git submodule foreach --recursive git status
+    git submodule update --init --recursive
+    #everytime
+    git submodule foreach --recursive git checkout dev
+    git submodule foreach --recursive git fetch
+    git submodule foreach --recursive git pull origin dev
+    git submodule foreach --recursive git status
+    sudo docker-compose down
+    sudo docker-compose up -d
+    #or to rebuild
+    sudo docker-compose up --build -d
+
+### cgi deploy to server .3 from /var/www/qed
     cd /var/www/qed
     git checkout master
     git pull    
