@@ -90,6 +90,7 @@
     sudo docker network ls
     sudo docker inspect qed_default
     sudo docker network inspect bridge
+    sudo docker network inspect host
 
     #containers
     sudo docker-compose logs
