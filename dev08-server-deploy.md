@@ -87,6 +87,7 @@
 ### check the docker log to see what is going on
 
     #network
+    sudo docker ps -a #list containers and port mappings
     sudo docker network ls
     sudo docker inspect qed_default
     sudo docker network inspect bridge
