@@ -15,6 +15,7 @@
     git submodule foreach --recursive git status
     sudo docker-compose down
     sudo docker rmi $(sudo docker images -f dangling=true -q) # kill dangling images
+    sudo docker update #update and dependent images from dockerhub
     # stand up in detached mode
     sudo docker-compose up -d
     # rebuild in detached mode
@@ -40,6 +41,7 @@
     git submodule foreach --recursive git status
     sudo docker-compose down
     sudo docker rmi $(sudo docker images -f dangling=true -q) # kill dangling images
+    sudo docker update #update and dependent images from dockerhub
     # stand up in detached mode
     sudo docker-compose up -d
     # rebuild in detached mode
