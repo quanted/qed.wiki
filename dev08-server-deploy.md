@@ -78,6 +78,7 @@
     sudo docker exec -it qed_cts_nodejs_1 /bin/bash
     sudo docker exec -it qed_ecorest_1 /bin/bash
     sudo docker exec -it qed_qed_nginx_1 /bin/bash
+    sudo docker exec -it qed_redis_1 /bin/bash
     # you can only run what docker has installed
     exit
     python manage.py runserver #look for errors
