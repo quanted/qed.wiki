@@ -106,6 +106,7 @@
     sudo docker logs qed_worker_manager_1
     sudo docker logs qed_worker_metabolizer_1
     sudo docker logs qed_worker_sparc_1
+    sudo docker logs qed_sam_worker_1
     sudo docker logs qed_ecorest_1
     sudo docker logs qed_worker_cheminfo_1
     sudo docker logs qed_qed_django_1
