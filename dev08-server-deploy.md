@@ -99,6 +99,7 @@
 
     #data volumes
     sudo docker volume ls #qed_collected_static
+    sudo docker volume inspect qed_collected_static
 
     #containers
     sudo docker-compose logs
