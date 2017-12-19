@@ -97,6 +97,9 @@
     sudo docker network inspect bridge
     sudo docker network inspect host
 
+    #data volumes
+    sudo docker volume ls #qed_collected_static
+
     #containers
     sudo docker-compose logs
     sudo docker logs qed_qed_nginx_1
