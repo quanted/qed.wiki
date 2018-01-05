@@ -33,6 +33,7 @@ In the Edit System Variable (or New System Variable) window, specify the value o
 
 ## 3) Install pycharm
 
+
 ## 4) Clone qed project (aor some qed_* subproject) from git
 clone from git from parent of where you want to have source  
 you may want to use your elevated privileges to create a git directory on  
