@@ -47,11 +47,11 @@ the root drive of your machine, for example c:\git
 
 * also from aws
 
-     # download sam inputs from aws s3
-     http://sampreprocessed.s3-website-us-east-1.amazonaws.com/
-     pip install awscli
-     aws configure
-     aws s3 sync s3://preprocessed .
+    # download sam inputs from aws s3
+    http://sampreprocessed.s3-website-us-east-1.amazonaws.com/
+    pip install awscli
+    aws configure
+    aws s3 sync s3://preprocessed .
 
 ## 6) Database support
 
