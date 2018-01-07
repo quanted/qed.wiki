@@ -43,7 +43,8 @@ the root drive of your machine, for example c:\git
     git checkout current_dev_branch # (usually dev)
 
 ## 5) Sideload supplemental data
-SAM data available from dropbox...
+
+SAM data available from dropbox https://www.dropbox.com/home/Preprocessed
 
 also from aws
 
