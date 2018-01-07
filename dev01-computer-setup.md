@@ -45,6 +45,13 @@ the root drive of your machine, for example c:\git
 ## 5) Sideload supplemental data
 * SAM data available from dropbox...
 
+* also from aws
+
+     # download sam inputs from aws s3
+     pip install awscli
+     aws configure
+     aws s3 sync s3://preprocessed .
+
 ## 6) Database support
 
 ### install mongodb
