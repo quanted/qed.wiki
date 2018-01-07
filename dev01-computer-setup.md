@@ -46,12 +46,13 @@ the root drive of your machine, for example c:\git
 
 SAM data available from dropbox https://www.dropbox.com/home/Preprocessed
 
-also from aws https://s3.console.aws.amazon.com/s3/buckets/sampreprocessed/?region=us-east-1&tab=overview
+also from aws 
+console: https://s3.console.aws.amazon.com/s3/buckets/sampreprocessed/?region=us-east-1&tab=overview
+view data: http://sampreprocessed.s3-website-us-east-1.amazonaws.com/
 
     pip install awscli
     aws configure
-    # download sam inputs from aws s3
-    http://sampreprocessed.s3-website-us-east-1.amazonaws.com/
+    # download sam inputs from aws s3    
     aws s3 sync s3://preprocessed .
 
 ## 6) Database support
