@@ -43,9 +43,9 @@ the root drive of your machine, for example c:\git
     git checkout current_dev_branch # (usually dev)
 
 ## 5) Sideload supplemental data
-* SAM data available from dropbox...
+SAM data available from dropbox...
 
-* also from aws
+also from aws
 
     pip install awscli
     aws configure
