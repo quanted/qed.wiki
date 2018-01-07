@@ -46,7 +46,7 @@ the root drive of your machine, for example c:\git
 
 SAM data available from dropbox https://www.dropbox.com/home/Preprocessed
 
-also from aws
+also from aws https://s3.console.aws.amazon.com/s3/buckets/sampreprocessed/?region=us-east-1&tab=overview
 
     pip install awscli
     aws configure
