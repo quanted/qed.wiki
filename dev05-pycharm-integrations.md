@@ -8,7 +8,11 @@ This page documents how to run the web application server and various dependenci
 ### set python interpreter
 select the anaconda python 3.X in pycharm   
 interpreter to see pycharm choices  
-with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor  
+with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor
+
+to set custom requirements file
+Settings _ Tools - Python Integrated Tools
+set Package requirements file to wherever\requirements_qed\requirements.txt  
 
 ## Create pycharm configurations
 Within the qed project, you can now create a number of configurations that simulate the services that are used on a server when deployed. These include the django front end that shows web content, the flask back end which provides model and data services, two running databases (mongo and redis) and a job queue (celery) to handle work loads as they scale.
