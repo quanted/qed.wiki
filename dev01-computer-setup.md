@@ -9,7 +9,7 @@ This page is intended to describe the basic setup process for a development mach
 
 ### Install github for desktop
 
-* [github for desktop](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
+* [github for desktop (windows)](https://desktop.github.com/)
 * [install xcode (macs)](https://developer.apple.com/xcode/)
 
 ### Install git for command line
