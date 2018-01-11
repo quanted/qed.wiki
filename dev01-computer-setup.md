@@ -16,9 +16,13 @@ This page is intended to describe the basic setup process for a development mach
 * windows command line git commands install git-scm  
 * [git-scm](https://git-scm.com/downloads/)
 
-### Caching git hub credentials on windows
+### Caching git credentials on windows
 
     git config --global credential.helper wincred
+
+### Caching git credentials on linux (9000 sec = 2.5 hours)
+
+    git config credential.helper 'cache --timeout=9000'
 
 ## 2) Install python via anaconda
 * get os 64-bit dependent installation files
