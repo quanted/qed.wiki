@@ -16,6 +16,8 @@
     sudo docker-compose down
     sudo docker rmi $(sudo docker images -f dangling=true -q) # kill dangling images
     sudo docker update #update and dependent images from dockerhub
+    # build with qed_py3:dev image*
+    sudo docker-compose build --build-arg version=dev qed_django
     # stand up in detached mode
     sudo docker-compose up -d
     # rebuild in detached mode
@@ -26,6 +28,8 @@
     sudo docker-compose up --build
     # to pipe to a log file append and push
      > docker_compose_yyyymmdd.log
+
+    *Default is to load the latest image from qed_py3, which is set to master
 
 ### cgi deploy to server .3 from /var/www/qed
     cd /var/www/qed
