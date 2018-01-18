@@ -100,3 +100,8 @@ A writeup on setting up a login for deploying QED on server 3, which hopefully m
         else:
             # Return an 'invalid login' error message.
             return redirect('/login?next={}'.format(next_page))
+
+9. To ensure the database is properly migrated when spinning this all up with Docker, the following lines were added to the docker_start.sh file:
+
+        django-admin.py migrate auth --noinput  # used for login
+        django-admin.py migrate sessions --noinput   # used for login
