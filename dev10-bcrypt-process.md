@@ -105,3 +105,5 @@ A writeup on setting up a login for deploying QED on server 3, which hopefully m
 
         django-admin.py migrate auth --noinput  # used for login
         django-admin.py migrate sessions --noinput   # used for login
+
+    **NOTE:** When changing passwords, the db.sqlite3 file had to be deleted in order to sync the updated encrypted password with django's reference of it. To automate this, docker_start.sh could try and remove the file before running the above migration statements, or a remigrate (perhaps django's makemigrations) function could do the trick.
