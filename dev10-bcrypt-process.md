@@ -1,6 +1,6 @@
 # Process for Site-Wide Login for QED
 
-A writeup on setting up a login for deploying QED on server 3, which hopefully makes sense. I’ve added the secret_key_login.txt to google drive and added it to cgi-qed config sheet also on google drive. It should already be shared and viewable by the group.
+A writeup on setting up a login for QED on the public server. I’ve added the key to ubertool_keys folder on dropbox, and added it to cgi-qed config sheet on google drive. It should already be shared and viewable by the group.
 
 1. First, a plaintext password was hashed and salted (mmm..) to prevent having any plaintext password files floating around the repo or server. A bit overkill for this, maybe, but could be useful in the future. In the python shell:
 
