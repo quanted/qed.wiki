@@ -2,3 +2,12 @@
 ### creating a new branch
     git checkout -b new_branch
     git push origin new_branch
+
+### deleting a submodule
+    # delete the relevant section from the .gitmodules file [submodule "submodule_name"]
+    git add .gitmodules
+    # delete the relevant section from .git/config [submodule "submodule_name"]
+    git rm --cached submodule_name
+    rm -rf .git/modules/submodule_name
+    # commit the change
+    rm -rf submodule_name
