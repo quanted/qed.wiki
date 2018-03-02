@@ -1,6 +1,6 @@
 ## qed web applications
 qed exposes science apps via a public server and a server the internally-faces the EPA.
-* [qed public server](https://qed.epa.gov)
+* [qed public server (qeduser : EcoDom18!PubServ3)](https://qed.epa.gov)
 * [qed epa internal server](https://qedinternal.epa.gov)
 
 ## the qed github repo
