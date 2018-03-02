@@ -1,3 +1,4 @@
+[old google doc](https://docs.google.com/document/d/1Zhn0DZnuwYumuMyEMWjpgeAYI223Fcw1G7KnEWBHfuI/edit)
 
 ### creating a new branch
     git checkout -b new_branch
