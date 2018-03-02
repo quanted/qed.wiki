@@ -1,3 +1,8 @@
+## qed web applications
+qed exposes science apps via a public server and a server the internally-faces the EPA.
+* [qed public server](https://qed.epa.gov)
+* [qed epa internal server](https://qedinternal.epa.gov)
+
 ## the qed github repo
 qed contains the source code for a number of EPA software applications that are integrated into a web deployment. The [qed](https://github.com/quanted/qed) repository is the most critical repository in this deployment. It contains over 20 [git submodules](https://github.com/blog/2104-working-with-submodules) that control the networking setup, the container deployment, the front end web applications, the back end science services deployed within our virtual machine environment as well as connections to a number of other publicly available services. Details on how to deploy qed on the server and locally for development are provided on the [dev workflows](https://github.com/quanted/qed/wiki/dev-workflows) link.
 
