@@ -3,6 +3,8 @@
     git checkout -b new_branch
     git push origin new_branch
 
+### adding a submodule
+
 ### deleting a submodule
     # delete the relevant section from the .gitmodules file [submodule "submodule_name"]
     git add .gitmodules
