@@ -15,6 +15,7 @@ This page is intended to describe the basic setup process for a development mach
 ### Install git for command line
 * windows command line git commands install git-scm  
 * [git-scm](https://git-scm.com/downloads/)
+* git comes with xcode command line tools additional install
 
 ### Caching git credentials on windows
 
@@ -136,7 +137,9 @@ ___
 * [iterm2 for mac](https://www.iterm2.com/)
 * [git clone https://github.com/mbadolato/iTerm2-Color-Schemes.git](http://iterm2colorschemes.com/)
 * create new: preferences -> profile -> ubuntu
+* add github
 * linked to iterm2 color scheme
+* link colors from github pull
 * preferences -> general -> native full screen
 * preferences -> appearance -> show tab even when there is only one
 * preferences -> profiles -> general -> working directory and send text at start ls -al
