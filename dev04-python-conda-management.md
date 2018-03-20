@@ -21,8 +21,8 @@ This page is designed to give some basics on managing the python environment wit
 ## managing environments and python versions
 
     conda update -n base conda # update conda itself
-    conda create -n py36 python=3.6 anaconda
     conda update python #update subversion
+    conda create -n py36 python=3.6 anaconda
     pip install --upgrade pip # for when using the shell script
 
 ## create virtualenv if you do not have one (optional with anaconda)  
