@@ -5,6 +5,7 @@
     git push origin new_branch
 
 ### adding a submodule
+    git submodule add https://github.com/quanted/some_submod_name
 
 ### deleting a submodule
     # delete the relevant section from the .gitmodules file [submodule "submodule_name"]
