@@ -22,7 +22,7 @@ This page is designed to give some basics on managing the python environment wit
 
     conda update -n base conda # update conda itself
     conda update python #update subversion
-    conda create -n py35 python=3.5 anaconda
+    conda create -n py36 python=3.6 anaconda
 
 ## create virtualenv if you do not have one (optional with anaconda)  
 also can be done from pycharm  
