@@ -5,7 +5,7 @@ This page documents how to run the web application server and various dependenci
 
 ### open git directory as a project in pycharm
 
-### set python interpreter
+### 1) set python interpreter
 select the anaconda python 3.X in pycharm   
 interpreter to see pycharm choices  
 with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor
@@ -17,7 +17,7 @@ set Package requirements file to wherever\requirements_qed\requirements.txt
 ## Create pycharm configurations
 Within the qed project, you can now create a number of configurations that simulate the services that are used on a server when deployed. These include the django front end that shows web content, the flask back end which provides model and data services, two running databases (mongo and redis) and a job queue (celery) to handle work loads as they scale.
 
-### 1) Create a django configuration
+### 2) Create a django configuration
 you should already have a django run configuration icon in the upper right  
 select Edit Configurations from the dj drop-down list
 under Environment: Environment Variables add django settings file (..., then +)
@@ -33,16 +33,16 @@ pycharm alternative- run django manually from the command line
      # you can then visit your browser in (for example):  
      # <http://127.0.0.1:5000/>
 
-### 2) Create a flask configuration
+### 3) Create a flask configuration
 to run flask back end create a second pycharm configuration as a python script
 and point it to qed/ubertool_ecorest/flask_cgi.py
 
-### 3) Create a mongo configuration
+### 4) Create a mongo configuration
 * [intellij mongo plugin installation](https://www.youtube.com/watch?v=2Cd8rznMOho)
 * needs write access to c:/data/db # right click directory, Properties, Security, Full Control
 * run mongod from install directory c:\\Program Files\MongoDB\Server\3.4\bin\mongod # or wherever
 
-### 4) Create a redis configuration
+### 5) Create a redis configuration
 
      #run redis from the src subdirectory from where it was unzipped after compilation:
      redis-server #mac/linux 
@@ -51,7 +51,7 @@ and point it to qed/ubertool_ecorest/flask_cgi.py
 * on my mac I had to pip install rather than conda install redis
 * pip install recommended on [pypi](https://pypi.python.org/pypi/redis)
    
-### 5) Create a celery configuration
+### 6) Create a celery configuration
 
     cd ...ubertool_ecorest
     # using the anaconda prompt instead of pycharm
