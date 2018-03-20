@@ -20,6 +20,7 @@ This page is designed to give some basics on managing the python environment wit
 
 ## managing environments and python versions
 
+    conda update -n base conda # update conda itself
     conda update python #update subversion
     conda create -n py35 python=3.5 anaconda
 
