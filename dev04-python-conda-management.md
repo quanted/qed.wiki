@@ -24,6 +24,8 @@ This page is designed to give some basics on managing the python environment wit
     conda update python #update subversion
     conda create -n py36 python=3.6 anaconda
     pip install --upgrade pip # for when using the shell script
+    # navigate to a requirements_qed directory in qed_*
+    bash ./install_conda_packages.sh# this conda or pip installs all dependencies
 
 ## create virtualenv if you do not have one (optional with anaconda)  
 also can be done from pycharm  
