@@ -44,7 +44,7 @@ This page is designed to give some basics on managing the python environment wit
 
 ## install gdal and gdal dependencies (fiona) if they fail on epa windows
     # download relevant wheel files from https://www.lfd.uci.edu/~gohlke/pythonlibs/
-    # currently: 
+    # to wherever you want to pip intall them from, currently: 
     # https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal
     pip install GDAL-2.2.3-cp36-cp36m-win_amd64.whl
     # https://www.lfd.uci.edu/~gohlke/pythonlibs/#fiona
