@@ -42,48 +42,5 @@ This page is designed to give some basics on managing the python environment wit
     # check to see if gdal was installed ok
     gdalinfo --version
 
-## create virtualenv if you do not have one (optional with anaconda)  
-also can be done from pycharm  
-with Project:qed_*** selected; Files-> (Default) Settings ->Project Interpretor  
-click gear and then create conda env or virtualenv  
-name: env; dir ~/git/qed/ubertool_eco (where you cloned the repo)  
-conda python version 3.6  
-this directory is already git ignored in the repo
-
-## adding packages to python in pycharm
-with Project:qed_*** selected; Files-> (Default) Settings ->Project Interpretor  
-select the + at the bottom left
-we need to find the right channels and set that up here
-
-## manual addition of packages to python
-if you need to run a configuration addition for conda env  
-for a conda env you may have to use the command line and  
-activate the virtual environment from the repo directory  
-
-     ./env/Scripts/activate
-
-and then
-
-    conda install something
-    # if conda does not natively find it, google to see if
-    # another conda channel has it, for example:
-    conda install -c conda-forge tabulate
-    conda install -c conda-forge flask-restful
-    # only then resort to a pip install
-    pip install whatever_package_conda_didnt_install
-    
-## use windows power shell with conda (but anaconda prompt installed with anaconda is better)
-
-Settings - Tools - Terminal - Application Settings Shell Path
-change to:
-C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
-
-    # change your python version for powershell
-    # Browse to the PowerShell executable, right-click, run as administrator.
-    # in powershell
-    Set-ExecutionPolicy Unrestricted
-    # restart powershell as administrator
-    (Get-ItemProperty -Path 'Registry::HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\Environment' -Name PATH).Path
-    # let powershell know which python version you want to use
-    $newPath=’C:\Users\epa_lan_id\AppData\Local\Continuum\Anaconda3\python.exe’
-    Set-ItemProperty -Path 'Registry::HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\Environment' -Name PATH –Value $newPath
+## install gdal and gdal dependencies (fiona) if they fail on epa windows
+    deron
