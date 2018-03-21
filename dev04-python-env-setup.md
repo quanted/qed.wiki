@@ -16,11 +16,11 @@ This page is designed to give some basics on managing the python environment wit
     conda info --envs
     conda list
     python -V
-    #conda channels are controlled in the .condarc file
+    # conda channels are controlled in the .condarc file
 
 ## managing environments and python versions
     # epa win10 should use anaconda prompt, not bash, for pycharm compatibility
-    #anaconda prompt is windows prompt with stuff prepended to path
+    # anaconda prompt is windows prompt with stuff prepended to path
     conda info --envs
     conda update -n base conda # update conda itself
     conda update -n root conda # update conda itself on win10
@@ -45,7 +45,7 @@ This page is designed to give some basics on managing the python environment wit
 ## install gdal and gdal dependencies (fiona) if they fail on epa windows
     # download relevant wheel files from https://www.lfd.uci.edu/~gohlke/pythonlibs/
     # currently: 
-    https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal
+    # https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal
     pip install GDAL-2.2.3-cp36-cp36m-win_amd64.whl
-    https://www.lfd.uci.edu/~gohlke/pythonlibs/#fiona
+    # https://www.lfd.uci.edu/~gohlke/pythonlibs/#fiona
     pip install Fiona‑1.7.11.post1‑cp36‑cp36m‑win_amd64.whl
