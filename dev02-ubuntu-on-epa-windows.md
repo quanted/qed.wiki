@@ -7,3 +7,5 @@ download https://www.anaconda.com/download/#linux
 
      sudo apt-get install git
      sudo apt-get install docker
+
+the python that is in your bash windows is not used by pycharm
