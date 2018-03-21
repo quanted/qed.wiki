@@ -18,7 +18,7 @@ This page is designed to give some basics on managing the python environment wit
     python -V
     # conda channels are controlled in the .condarc file
 
-## managing environments and python versions
+## create conda environment for python
     # epa win10 should use anaconda prompt, not bash, for pycharm compatibility
     # anaconda prompt is windows prompt with stuff prepended to path
     conda info --envs
@@ -29,7 +29,7 @@ This page is designed to give some basics on managing the python environment wit
     activate py36
     pip install --upgrade pip # for when using the shell script
 
-## install all qed dependencies
+## install all qed dependencies into conda env
     # windows machines must have c++ build tools installed, macs xcode, linux dev tools:
     # http://landinghub.visualstudio.com/visual-cpp-build-tools
     # with py36 activated
@@ -42,7 +42,7 @@ This page is designed to give some basics on managing the python environment wit
     # check to see if gdal was installed ok
     gdalinfo --version
 
-## install gdal and gdal dependencies (fiona) if they fail on epa windows
+## install gdal and gdal dependencies (fiona) to env if they fail on epa windows
     # download relevant wheel files from https://www.lfd.uci.edu/~gohlke/pythonlibs/
     # to wherever you want to pip install them from, currently: 
     # https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal
