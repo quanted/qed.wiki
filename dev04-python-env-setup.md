@@ -26,6 +26,7 @@ This page is designed to give some basics on managing the python environment wit
     conda update -n root conda # update conda itself on win10
     conda update python #update subversion
     conda create -n py36 python=3.6 anaconda
+    activate py36
     pip install --upgrade pip # for when using the shell script
     # navigate to a requirements_qed directory in qed_*, 
     # then run our bash script that conda or pip installs all our dependencies
@@ -34,7 +35,7 @@ This page is designed to give some basics on managing the python environment wit
     # windows from virtual env on anaconda prompt, may need to have git-scm installed
     install_conda_packages.sh 
     # check to see if gdal was installed ok
-     gdalinfo --version
+    gdalinfo --version
 
 ## create virtualenv if you do not have one (optional with anaconda)  
 also can be done from pycharm  
