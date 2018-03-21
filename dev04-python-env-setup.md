@@ -33,6 +33,8 @@ This page is designed to give some basics on managing the python environment wit
     bash ./install_conda_packages.sh# this conda or pip installs all dependencies
     # windows from virtual env on anaconda prompt, may need to have git-scm installed
     install_conda_packages.sh 
+    # check to see if gdal was installed ok
+     gdalinfo --version
 
 ## create virtualenv if you do not have one (optional with anaconda)  
 also can be done from pycharm  
