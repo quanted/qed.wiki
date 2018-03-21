@@ -20,7 +20,9 @@ This page is designed to give some basics on managing the python environment wit
 
 ## managing environments and python versions
     #epa win10 must use anaconda prompt, not bash
+    conda info --envs
     conda update -n base conda # update conda itself
+    conda update -n root conda # update conda itself on win10
     conda update python #update subversion
     conda create -n py36 python=3.6 anaconda
     pip install --upgrade pip # for when using the shell script
