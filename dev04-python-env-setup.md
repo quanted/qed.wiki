@@ -10,7 +10,7 @@ This page is designed to give some basics on managing the python environment wit
 # conda management
 
 ## general conda info and configuration
-
+    #epa win10 must use anaconda prompt, not bash
     conda --version
     conda info
     conda info --envs
@@ -19,7 +19,7 @@ This page is designed to give some basics on managing the python environment wit
     #conda channels are controlled in the .condarc file
 
 ## managing environments and python versions
-
+    #epa win10 must use anaconda prompt, not bash
     conda update -n base conda # update conda itself
     conda update python #update subversion
     conda create -n py36 python=3.6 anaconda
