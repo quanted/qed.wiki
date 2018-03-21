@@ -10,7 +10,7 @@ This page is designed to give some basics on managing the python environment wit
 # conda management
 
 ## general conda info and configuration
-    #epa win10 must use anaconda prompt, not bash
+    # epa win10 should use anaconda prompt, not bash, for pycharm compatibility
     conda --version
     conda info
     conda info --envs
@@ -19,7 +19,7 @@ This page is designed to give some basics on managing the python environment wit
     #conda channels are controlled in the .condarc file
 
 ## managing environments and python versions
-    #epa win10 must use anaconda prompt, not bash
+    # epa win10 should use anaconda prompt, not bash, for pycharm compatibility
     #anaconda prompt is windows prompt with stuff prepended to path
     conda info --envs
     conda update -n base conda # update conda itself
@@ -30,7 +30,7 @@ This page is designed to give some basics on managing the python environment wit
     pip install --upgrade pip # for when using the shell script
 
 ## install all qed dependencies
-    # windows machines must have c++ build tools installed:
+    # windows machines must have c++ build tools installed, macs xcode, linux dev tools:
     # http://landinghub.visualstudio.com/visual-cpp-build-tools
     # with py36 activated
     # navigate to a requirements_qed directory in qed_*, 
