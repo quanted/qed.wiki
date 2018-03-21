@@ -28,7 +28,8 @@ This page is designed to give some basics on managing the python environment wit
     conda create -n py36 python=3.6 anaconda
     pip install --upgrade pip # for when using the shell script
     # navigate to a requirements_qed directory in qed_*
-    bash ./install_conda_packages.sh# this conda or pip installs all dependencies
+    bash ./install_conda_packages.sh# this conda or pip installs all dependencies on linux/mac
+    install_conda_packages.sh# this conda or pip installs all dependencies on windows (anaconda prompt)
 
 ## create virtualenv if you do not have one (optional with anaconda)  
 also can be done from pycharm  
