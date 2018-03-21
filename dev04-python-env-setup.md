@@ -28,6 +28,11 @@ This page is designed to give some basics on managing the python environment wit
     conda create -n py36 python=3.6 anaconda
     activate py36
     pip install --upgrade pip # for when using the shell script
+
+## install all qed dependencies
+    # windows machines must have c++ build tools installed:
+    # http://landinghub.visualstudio.com/visual-cpp-build-tools
+    # with py36 activated
     # navigate to a requirements_qed directory in qed_*, 
     # then run our bash script that conda or pip installs all our dependencies
     # linux/mac
