@@ -36,7 +36,7 @@ This page is designed to give some basics on managing the python environment wit
     # navigate to a requirements_qed directory in qed_*, 
     # then run our bash script that conda or pip installs all our dependencies
     # linux/mac
-    bash ./install_conda_packages.sh# this conda or pip installs all dependencies
+    bash ./install_conda_packages.sh
     # windows from virtual env on anaconda prompt, may need to have git-scm installed
     install_conda_packages.sh 
     # check to see if gdal was installed ok
