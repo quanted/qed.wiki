@@ -43,4 +43,5 @@ This page is designed to give some basics on managing the python environment wit
     gdalinfo --version
 
 ## install gdal and gdal dependencies (fiona) if they fail on epa windows
-    deron
+    # download relevant wheel files from https://www.lfd.uci.edu/~gohlke/pythonlibs/
+    # currently: 
