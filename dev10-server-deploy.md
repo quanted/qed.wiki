@@ -3,7 +3,7 @@
 
 ### cgi deploy to server .1 from /var/www/qed  - qedinternal - dev branch
     cd /var/www/qed
-    git checkout master
+    git checkout dev
     git pull    
     #the first time after cloning repo or whenever a new submod is added
     git submodule foreach --recursive git status
