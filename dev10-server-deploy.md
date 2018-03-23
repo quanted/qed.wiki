@@ -31,7 +31,7 @@
 
     *Default is to load the latest image from qed_py3, which is set to master
 
-### cgi deploy to server .3 from /var/www/qed
+### cgi deploy to server .3 from /var/www/qed - qed master branch
     cd /var/www/qed
     git checkout master
     git pull    
