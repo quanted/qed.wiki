@@ -1,7 +1,7 @@
 
 ## cgi docker deploy
 
-### cgi deploy to server .1 from /var/www/qed
+### cgi deploy to server .1 from /var/www/qed  - qedinternal - dev branch
     cd /var/www/qed
     git checkout master
     git pull    
