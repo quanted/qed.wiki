@@ -1,7 +1,7 @@
 
 ## cgi docker deploy
 
-# if there are submod issues/changes
+## if there are submod issues/changes
     git submodule update --init --recursive
     git submodule foreach --recursive git status # make sure nothing detached, etc
 
