@@ -1,6 +1,10 @@
 
 ## cgi docker deploy
 
+# if there are submod issues/changes
+    git submodule update --init --recursive
+    git submodule foreach --recursive git status # make sure nothing detached, etc
+
 ### cgi deploy to server .1 from /var/www/qed  - qedinternal - dev branch
     cd /var/www/qed
     git checkout dev
