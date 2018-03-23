@@ -8,6 +8,8 @@ Resolve dev/master branch status by checking the branches github pages for each 
     git clone --recursive https://github.com/quanted/qed_project.git # e.g project = ubertool
     cd qed_project
     git submodule foreach --recursive git status # make sure nothing detached, etc
+
+### if there are submodule issues
     # sometimes you may have to use git submodule commands
     # if you did not clone --recursive (but only the first time after cloning repo)
     # or if the git clone --recursive was not fully successful 
