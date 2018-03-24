@@ -4,7 +4,7 @@ This page is designed to give some basics on managing the python environment wit
 * [Anaconda cheat sheet](http://conda.pydata.org/docs/_downloads/conda-cheatsheet.pdf)
 
 ## Install locations
-* default install location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (or2) (hidden on epa machines)  
+* default install location on windows @ C:\Users\lan___id\AppData\Local\Continuum\Anaconda3 (hidden on epa machines)  
 * default install location on mac @ ~/anaconda/bin/python
 
 # conda management
