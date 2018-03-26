@@ -15,14 +15,12 @@
 
 ## upgrading docker
     # stop the docker service
-    $ sudo service docker stop
-
-    # download the latest docker binary and replace the current outdated docker
-    # DEPRECATED WAY TO UPGRADE DOCKER: $ sudo wget https://get.docker.com/builds/Linux/x86_64/docker-latest -O /usr/bin/docker
-    $ sudo yum update docker-engine
-
-    # start the docker service
-    $ sudo service docker start
-
+    systemctl stop docker
+    # update
+    sudo yum update docker-engine
+    # restart
+    sudo systemctl restart docker.service
     # check the version
-    $ sudo docker version
+    sudo docker version
+    # status
+    sudo systemctl status docker.service
