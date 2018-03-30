@@ -6,6 +6,8 @@ This page documents how to run the web application server and various dependenci
 ### open git directory as a project in pycharm
 
 ### 1) set python interpreter
+If you have docker installed you can use our dockerized python image this way: https://www.jetbrains.com/help/pycharm/using-docker-as-a-remote-interpreter.html
+
 select the anaconda python 3.X in pycharm   
 interpreter to see pycharm choices  
 with Project:ubertool_eco selected; Files-> (Default) Settings ->Project Interpretor
