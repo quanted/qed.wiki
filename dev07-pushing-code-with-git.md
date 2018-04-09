@@ -15,3 +15,6 @@
     rm -rf .git/modules/submodule_name
     # commit the change
     rm -rf submodule_name
+
+### removing a file from the entire git history of commits
+    git filter-branch --force --index-filter 'git rm --cached --ignore-unmatch io/przmout.RData' --prune-empty --tag-name-filter cat -- --all
