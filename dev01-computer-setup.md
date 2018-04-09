@@ -58,7 +58,7 @@ view data: http://sampreprocessed.s3-website-us-east-1.amazonaws.com/
     pip install awscli
     aws configure
     # download sam inputs from aws s3    
-    aws s3 sync s3://preprocessed .
+    aws s3 sync s3://sampreprocessed .
 
 ## 6) Database support
 
