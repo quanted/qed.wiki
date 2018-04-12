@@ -106,7 +106,7 @@
     sudo docker volume inspect qed_collected_static
 
     #containers
-    sudo docker-compose logs
+    sudo docker-compose logs --tail=100
     sudo docker logs qed_qed_nginx_1
     sudo docker logs qed_cts_nodejs_1
     sudo docker logs qed_worker_chemaxon_1
