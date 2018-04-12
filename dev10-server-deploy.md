@@ -44,7 +44,9 @@
     git submodule foreach --recursive git pull origin master
     git submodule foreach --recursive git status
     sudo docker-compose down
-    sudo docker rmi $(sudo docker images -f dangling=true -q) # kill dangling images
+    sudo docker system df
+    sudo docker system prune
+    # sudo docker rmi $(sudo docker images -f dangling=true -q) # kill dangling images
     sudo docker-compose rm -f # remove stopped containers
     sudo docker update #update and dependent images from dockerhub
     # stand up in detached mode
