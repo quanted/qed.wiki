@@ -14,7 +14,9 @@
     git submodule foreach --recursive git pull origin dev
     git submodule foreach --recursive git status
     sudo docker-compose down
-    sudo docker rmi $(sudo docker images -f dangling=true -q) # kill dangling images
+    sudo docker system df
+    sudo docker system prune
+    # sudo docker rmi $(sudo docker images -f dangling=true -q) # kill dangling images
     sudo docker update #update and dependent images from dockerhub
     # build with qed_py3:dev image*
     sudo docker-compose build --build-arg version=dev qed_django
