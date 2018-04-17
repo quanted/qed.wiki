@@ -92,6 +92,9 @@
     exit
     python manage.py runserver #look for errors
 
+    # red hat docker errors
+    sudo service docker status -l
+
 ### docker-compose log to a local file
 
     sudo docker-compose up --build > docker_compose_20171201.log
