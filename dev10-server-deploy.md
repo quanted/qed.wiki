@@ -62,6 +62,7 @@
 
 ### checking docker configuration
 
+    sudo docker stats
     #log docker-compose initiation
     sudo docker-compose up > docker-compose.log
 
