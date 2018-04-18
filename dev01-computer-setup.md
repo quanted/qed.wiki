@@ -58,7 +58,10 @@ Data can be browsed here: http://sampreprocessed.s3-website-us-east-1.amazonaws.
     pip install awscli
     aws configure
     # download sam inputs from aws s3    
+    # to the directory /qed/flask_qed/pram_flask/ubertool/ubertool/sam/bin/Preprocessed
+    # the data in this directory is .gitignored
     aws s3 sync s3://sampreprocessed .
+    # where . assumes you are running from /qed/flask_qed/pram_flask/ubertool/ubertool/sam/bin/Preprocessed
 
 ## 6) Database support
 
