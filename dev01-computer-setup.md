@@ -73,10 +73,12 @@ Data can be browsed here: http://sampreprocessed.s3-website-us-east-1.amazonaws.
 * windows: [download redis](https://github.com/rgl/redis/downloads)   
 * celery conda/pip install described in pycharm integration 
 
-## 7) install docker (community edition)
+## 7) celery
+
+## 8) install docker (community edition)
 * [docker ce](https://docs.docker.com/engine/installation/)
 
-## 8) bash configuration
+## 9) bash configuration
 
 ### modify .bashrc in home directory
 * [bashrc generator](http://bashrcgenerator.com/)
