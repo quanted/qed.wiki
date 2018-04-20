@@ -65,15 +65,46 @@ Data can be browsed here: http://sampreprocessed.s3-website-us-east-1.amazonaws.
 
 ## 6) Database support
 
-### install mongodb
+### mongoDB
+#### Install mongoDB
 * [mongodb](https://docs.mongodb.com/manual/administration/install-community/)
+#### Running mongoDB
+* Open preferred console/bash terminal
+* Go to program directory, on windows it may be found here C:\Program Files\MongoDB\Server\3.4\bin
+* Run './mongod.exe --dbpath PATH/TO/FILE', where the --dbpath specifies a directory for data storage, or retrieval if data files exist in directory.
+* The mongoDB database is now accessible through localhost:27017
 
-### install redis
+### Redis
+#### Install Redis
 * prerequisites: download and compile [redis](https://redis.io/download) for mac/linux
 * windows: [download redis](https://github.com/rgl/redis/downloads)   
-* celery conda/pip install described in pycharm integration 
+* celery conda/pip install described in pycharm integration
+#### Running Redis
+* Open preferred console/bash terminal
+* Go to program directory, on windows it may be found here C:\Program Files\Redis
+* Inside the conf directory, open redis.conf and verify that the port specified is 6379
+  * If it is not, create a new conf file and change the port number to 6379
+* Run './redis-server.exe ./conf/redis.conf', change the config file if necessary
+* The redis database is now accessible through localhost:6379
+#### Troubleshooting Redis
+* Issue: Running the command starts but then stops.
+  * Open up the task manager and check if redis-server.exe is already running, if it is kill the process (assuming you aren't actively using it somewhere else). Retry starting redis.
 
 ## 7) celery
+#### Install celery
+* From the command line, activate your python virtual envir you wish to run celery in.
+* On windows, run 'pip install celery==3.1.24' this is the last version of celery to support windows.
+* On mac/linux, run 'pip install celery'
+#### Running celery
+* Go to the root directory of the application you wish to run, for the qed project if you are wanting to run flask this would be ./qed/flask_qed/
+* Run 'celery worker -A PROJ -Q QUEUE --loglevel=DEBUG -c CONCURRENCY -n NAME'
+  * -A is the celery application file, for flask this is celery_cgi
+  * -Q is the list of celery queues to enable for this worker
+  * --loglevel specifies the type of logs to receive in stdout
+  * -c sets the max concurrency, default if not used is all available threads on the machine
+  * -n is the Name of the celery worker
+* Celery worker documentation can be found [here](http://docs.celeryproject.org/en/latest/reference/celery.bin.worker.html#cmdoption-celery-worker-q) for celery 4.1.0
+* To run the celery worker for flask_qed, execute 'celery worker -A celery_cgi -Q qed --loglevel=DEBUG' -n qed_worker', concurrency can be specified if you wish to restrict the threads available to celery. 
 
 ## 8) install docker (community edition)
 * [docker ce](https://docs.docker.com/engine/installation/)
