@@ -62,6 +62,8 @@ Data can be browsed here: http://sampreprocessed.s3-website-us-east-1.amazonaws.
     # the data in this directory is .gitignored
     aws s3 sync s3://sampreprocessed .
     # where . assumes you are running from /qed/flask_qed/pram_flask/ubertool/ubertool/sam/bin/Preprocessed
+    aws s3 sync s3://qed-basins .
+    # where . assumes you are running from /qed/flask_qed/hms_flask/need to create a .gitignored dir for localdev
 
 ## 6) Database support
 
