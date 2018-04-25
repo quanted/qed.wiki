@@ -7,6 +7,7 @@
     # if you did not clone --recursive (but only the first time after cloning repo)
     # or if the git clone --recursive was not fully successful 
     # or whenever a new submod is added
+    git submodule foreach --recursive git checkout dev
     git submodule update --init --recursive
     git submodule foreach --recursive git status # make sure nothing detached, etc
     
