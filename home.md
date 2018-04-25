@@ -3,7 +3,7 @@ qed exposes science apps via a public server and a server that internally faces 
 * [qed public server (qeduser : EcoDom18!PubServ3)](https://qed.epa.gov)
 * [qed epa internal server](https://qedinternal.epa.gov)
 
-These federal servers use the [Trusted Internet Connection (TIC)](https://www.dhs.gov/trusted-internet-connections) reference architecture. This repository is hosted at the [USEPA github repository](https://github.com/USEPA) as a submodule at [USEPA QED github repo](https://github.com/USEPA/QED).
+These federal servers use the [Trusted Internet Connection (TIC)](https://www.dhs.gov/trusted-internet-connections) reference architecture. The parent repository for this project is hosted at the [USEPA github repository](https://github.com/USEPA); this repo is a submodule to the [USEPA QED github repo](https://github.com/USEPA/QED).
 
 ## the qed github repo
 qed contains the source code for a number of EPA software applications that are integrated into a web deployment. The [qed](https://github.com/quanted/qed) repository is the most critical repository in this deployment. It contains over 20 [git submodules](https://github.com/blog/2104-working-with-submodules) that control the networking setup, the container deployment, the front end web applications, the back end science services deployed within our virtual machine environment as well as connections to a number of other publicly available services. Details on how to deploy qed on the server and locally for development are provided on the [dev workflows](https://github.com/quanted/qed/wiki/dev-workflows) link.
