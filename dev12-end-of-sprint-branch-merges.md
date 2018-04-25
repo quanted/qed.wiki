@@ -1,4 +1,4 @@
-### parent branch pull
+### parent branch pull (repeat for master and staging)
     get checkout dev
     git pull
 
