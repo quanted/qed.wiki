@@ -1,3 +1,7 @@
+### parent branch pull
+    get checkout dev
+    git pull
+
 ### if there are submodule issues
     # sometimes you may have to use git submodule commands
     # if you did not clone --recursive (but only the first time after cloning repo)
