@@ -2,6 +2,9 @@
 
 ## dockerhub
 
+    https://docs.docker.com/docker-hub/github/
+    https://docs.docker.com/docker-hub/github/#creating-an-automated-build
+
 ## pyup
 Join pyup with your github account: https://pyup.io/ and give it access to your public quanted repos.
 
