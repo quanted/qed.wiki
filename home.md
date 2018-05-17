@@ -73,6 +73,7 @@ The [django apps](https://www.djangoproject.com/) represent the different scienc
 | [wqt_app](https://github.com/quanted/wqt_app) | [wqt_app](https://github.com/quanted/wqt_app/branches) | NA | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/7591813dcb804ec1990b8a9ed75228e5)](https://www.codacy.com/app/puruckertom/wqt_app?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=quanted/wqt_app&amp;utm_campaign=Badge_Grade) | [![wqt_app](https://codeclimate.com/github/quanted/wqt_app/badges/gpa.svg)](https://codeclimate.com/github/quanted/wqt_app) | [![Code Health](https://landscape.io/github/quanted/wqt_app/master/landscape.svg?style=flat)](https://landscape.io/github/quanted/wqt_app/master) |
 
 ## science repos
+Some of the science capabilities are embedded in the above django apps, but for more substantial calculations, especially those that are going to be exposed as a REST API, they are deployed as a separate repository and exposed via flask.
 
 | repo  | branches | travis | codacy | code climate |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
