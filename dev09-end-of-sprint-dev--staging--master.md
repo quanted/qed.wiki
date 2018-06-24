@@ -2,7 +2,7 @@
     # everyone
     new development should be on a feature branch 
     feature branches should be checked locally within the dev development before being pushed to dev
-    only dev/owners push to staging and master
+    only devs/owners push to staging and master
     # devs/owners
     server deploys on dev, staging, master should not mix branches
     server deploys should always be recursive pull (don't trust submod refs)
