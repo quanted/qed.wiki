@@ -1,5 +1,7 @@
 ### general flow
-    new development should be on a feature branch and checked within the dev development before being pushed to dev
+    new development should be on a feature branch 
+    feature branches should be checked within the dev development before being pushed to dev
+    server deploys on dev, staging, master should not mix branches
     staging should never be ahead of dev in commits
     master should only ever be 1 commit ahead of dev (the end of sprint staging -> master commit)
     staging and master deploys ideally only occur at the end of a sprint
