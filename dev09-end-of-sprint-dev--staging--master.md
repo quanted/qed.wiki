@@ -1,4 +1,5 @@
 ### general flow
+    new development should be on a feature branch and checked within the dev development before being pushed to dev
     staging should never be ahead of dev in commits
     master should only ever be 1 commit ahead of dev (the end of sprint staging -> master commit)
     careful the status of requirements_qed when pushing to qed_py3 due to the docker build taking hash literally
