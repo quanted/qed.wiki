@@ -5,8 +5,8 @@ Resolve dev/master branch status by checking the branches github pages for each 
 ### initial cloning and setting up the qed repo
     # to create a qed_project repo (where _project = _blank (for everything), _cts, _cyan, 
     #_hem, _hms, _hwbi, _pisces, or _uber)
-    git clone --recursive https://github.com/quanted/qed_project.git # e.g project = ubertool
-    cd qed_project
+    git clone --recursive https://github.com/quanted/qed.git # e.g project = ubertool
+    cd qed
     git submodule foreach --recursive git status # make sure nothing detached, etc
 
 ### if there are submodule issues
