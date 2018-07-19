@@ -38,6 +38,8 @@ This page is designed to give some basics on managing the python environment wit
     # linux/mac
     bash ./install_conda_packages.sh
     # windows from virtual env on anaconda prompt, may need to have git-scm installed
+    # Need to install unix extension for command prompt when installing git-scm in order
+    # to run bash script 
     install_conda_packages.sh 
     # check to see if gdal was installed ok
     gdalinfo --version
