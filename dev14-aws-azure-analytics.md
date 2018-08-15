@@ -8,8 +8,8 @@ A brief run down of what was done is listed below:
 
 1.	Created Cloudformation scripts to automate the stand up of:
 *	Subnets
-i.	2 public subnets
-ii.	2 private subunets
+1.	2 public subnets
+2.	2 private subunets
 *	EFS (network attached storage)
 *	Application Load balancer
 *	ECS instance (Elastic Container Service, Docker)
