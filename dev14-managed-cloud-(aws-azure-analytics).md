@@ -55,7 +55,7 @@ SAIC can do more to make this app run better and more cost effective in AWS.  Th
 
 ### azure 
 
-This is intended to be the home of non-dockerized services and also test environments.
+This is intended to be the home of non-dockerized (windows) services and also linux/docker/etc test environments.
 
 working on access, 1 linux and 1 windows box in the environment
 
