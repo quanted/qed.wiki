@@ -1,4 +1,15 @@
-### aws cloud
+### aws saic deploy
+
+serving on 
+
+### azure 
+
+This is intended to be the home of non-dockerized services and also test environments.
+
+working on access, 1 linux and 1 windows box in the environment
+
+
+### aws analytics
 
 aws could access requires EPA PIV card or LAN ID with 2-factor authentication.
 
