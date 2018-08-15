@@ -1,15 +1,15 @@
 ### aws saic deploy
 
-Deployed at  [edap-cluster](https://qed-internal.edap-cluster.com)  
+Deployed at  [edap-cluster](https://qedinternal.edap-cluster.com)  
 
 For Pram, most of the Terrestrial Models run (all but AgDrift), both Aquatic Models run and some of the Beta Models run.  There still seems to be some dependencies from how SAM was running and now SAM2 is trying to run. 
 
 A brief run down of what was done is listed below:
 
 1.	Created Cloudformation scripts to automate the stand up of:
-*	Subnets
-1.	2 public subnets
-2.	2 private subunets
+   *	Subnets
+      1.	2 public subnets
+      2.	2 private subunets
 *	EFS (network attached storage)
 *	Application Load balancer
 *	ECS instance (Elastic Container Service, Docker)
