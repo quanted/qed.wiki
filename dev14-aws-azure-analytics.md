@@ -7,14 +7,14 @@ For Pram, most of the Terrestrial Models run (all but AgDrift), both Aquatic Mod
 A brief run down of what was done is listed below:
 
 1.	Created Cloudformation scripts to automate the stand up of:
-a.	Subnets
+*	Subnets
 i.	2 public subnets
 ii.	2 private subunets
-b.	EFS (network attached storage)
-c.	Application Load balancer
-d.	ECS instance (Elastic Container Service, Docker)
-e.	Container stack of the 6 docker instances
-f.	DNS entry is created for qedinternal.edap-cluster.com 
+*	EFS (network attached storage)
+*	Application Load balancer
+*	ECS instance (Elastic Container Service, Docker)
+*	Container stack of the 6 docker instances
+*	DNS entry is created for qedinternal.edap-cluster.com 
 2.	On creation of the ECS instance the following is boot strapped in
 a.	Mounts the EFS share to the ECS instance
 b.	Copies the following files for replacement.
