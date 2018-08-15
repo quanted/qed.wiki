@@ -7,25 +7,25 @@ For Pram, most of the Terrestrial Models run (all but AgDrift), both Aquatic Mod
 A brief run down of what was done is listed below:
 
 1.	Created Cloudformation scripts to automate the stand up of:
-   *	Subnets
-      1.	2 public subnets
-      2.	2 private subunets
-*	EFS (network attached storage)
-*	Application Load balancer
-*	ECS instance (Elastic Container Service, Docker)
-*	Container stack of the 6 docker instances
-*	DNS entry is created for qedinternal.edap-cluster.com 
+    *	Subnets
+        1. 2 public subnets
+        2. 2 private subunets
+    *	EFS (network attached storage)
+    *	Application Load balancer
+    *	ECS instance (Elastic Container Service, Docker)
+    *	Container stack of the 6 docker instances
+    *	DNS entry is created for qedinternal.edap-cluster.com 
 2.	On creation of the ECS instance the following is boot strapped in
-a.	Mounts the EFS share to the ECS instance
-b.	Copies the following files for replacement.
-i.	Nginx.conf
-ii.	Parameters.py
-iii.	Sam_exe.py
-iv.	Secret_key_django_dropbox.txt
-c.	If we flag the build out to include a full rebuild
-i.	It issues the git clone command on the qed_pram.git repo
-ii.	Runs through the submodule build out process for the dev submodules
-iii.	Replaces the files from 2.b above
+    *	Mounts the EFS share to the ECS instance
+    *	Copies the following files for replacement.
+        *	Nginx.conf
+        *	Parameters.py
+        *	Sam_exe.py
+        *	Secret_key_django_dropbox.txt
+    *	If we flag the build out to include a full rebuild
+        *	It issues the git clone command on the qed_pram.git repo
+        *	Runs through the submodule build out process for the dev submodules
+    iii.	Replaces the files from 2.b above
 iv.	Finds and replaces all qedinternal.epa.gov with qedinternal.edap-cluster.com
 v.	Finds and replaces all qed.epa.gov with qed.edap-cluster.com
 vi.	Builds the qed_dejango app and pushes it to ECR (Elastic Container Repository)
