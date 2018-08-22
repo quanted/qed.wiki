@@ -47,7 +47,11 @@ the root drive of your machine, for example c:\git
     git clone https://github.com/quanted/qed.git
     git checkout current_dev_branch # (usually dev)
 
-## 5) Sideload supplemental data
+## 5) Add secrets
+
+Add dropbox-based secret txt files with passwords to a subdirectory called /secrets.
+
+## 6) Sideload supplemental data
 
 SAM data available from dropbox https://www.dropbox.com/home/Preprocessed
 
@@ -65,7 +69,7 @@ Data can be browsed here: http://sampreprocessed.s3-website-us-east-1.amazonaws.
     aws s3 sync s3://qed-basins .
     # where . assumes you are running from /qed/flask_qed/hms_flask/need to create a .gitignored dir for localdev
 
-## 6) Database support
+## 7) Database support
 
 ### mongoDB
 #### Install mongoDB
@@ -92,7 +96,7 @@ Data can be browsed here: http://sampreprocessed.s3-website-us-east-1.amazonaws.
 * Issue: Running the command starts but then stops.
   * Open up the task manager and check if redis-server.exe is already running, if it is kill the process (assuming you aren't actively using it somewhere else). Retry starting redis.
 
-## 7) celery
+## 8) celery
 #### Install celery
 * From the command line, activate your python virtual envir you wish to run celery in.
 * On windows, run 'pip install celery==3.1.24' this is the last version of celery to support windows.
@@ -108,10 +112,10 @@ Data can be browsed here: http://sampreprocessed.s3-website-us-east-1.amazonaws.
 * Celery worker documentation can be found [here](http://docs.celeryproject.org/en/latest/reference/celery.bin.worker.html#cmdoption-celery-worker-q) for celery 4.1.0
 * To run the celery worker for flask_qed, execute 'celery worker -A celery_cgi -Q qed --loglevel=DEBUG' -n qed_worker', concurrency can be specified if you wish to restrict the threads available to celery. 
 
-## 8) install docker (community edition)
+## 9) install docker (community edition)
 * [docker ce](https://docs.docker.com/engine/installation/)
 
-## 9) bash configuration
+## 10) bash configuration
 
 ### modify .bashrc in home directory
 * [bashrc generator](http://bashrcgenerator.com/)
