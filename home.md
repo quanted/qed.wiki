@@ -1,6 +1,6 @@
 ## qed web applications
 qed exposes science apps via a public server and a server that internally faces the EPA.
-* [qed public server (qeduser : EcoDom18!PubServ3)](https://qed.epa.gov)
+* [qed public server (qeduser : ecologyDomain^18)](https://qed.epa.gov)
 * [qed epa internal server](https://qedinternal.epa.gov)
 
 These federal servers use the [Trusted Internet Connection (TIC)](https://www.dhs.gov/trusted-internet-connections) reference architecture. The parent repository for this project is hosted at the [USEPA github repository](https://github.com/USEPA); this repo is a submodule to the [USEPA QED github repo](https://github.com/USEPA/QED).
