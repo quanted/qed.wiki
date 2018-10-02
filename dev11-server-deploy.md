@@ -1,4 +1,8 @@
 
+## aws deploy
+
+ssh -L 10022:10.1.12.8:22 -i C:/Users/admin/documents/qed-gateway-key.pem ec2-user@18.209.24.204
+
 ## cgi docker deploy
 
 ### cgi deploy to server .1 from /var/www/qed  - qedinternal - dev branch
