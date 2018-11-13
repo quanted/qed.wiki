@@ -1,5 +1,6 @@
 ## qed web applications
 qed exposes science apps via a public server and a server that internally faces the EPA.
+* [qed public server via aws](https://edap-cluster)
 * [qed public server (qeduser : ecologyDomain^18)](https://qed.epa.gov)
 * [qed epa internal server](https://qedinternal.epa.gov)
 
