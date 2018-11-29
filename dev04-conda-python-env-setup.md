@@ -25,8 +25,8 @@ This page is designed to give some basics on managing the python environment wit
     conda update -n base conda # update conda itself
     conda update -n root conda # update conda itself on win10
     conda update python #update subversion
-    conda create -n py36 python=3.6 anaconda
-    activate py36
+    conda create -n py37 python=3.7 anaconda
+    activate py37
     pip install --upgrade pip # for when using the shell script
 
 ## install all qed dependencies into conda env
