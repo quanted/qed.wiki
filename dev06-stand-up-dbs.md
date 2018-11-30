@@ -1,2 +1,2 @@
 
-    service mongod start
+    service mongod start #linux
