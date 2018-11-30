@@ -1,1 +1,2 @@
-asdf
+
+    service mongod start
