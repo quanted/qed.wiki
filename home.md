@@ -1,6 +1,7 @@
 ## qed web applications
 qed exposes science apps via a public server and a server that internally faces the EPA.
 * [qed public server via aws](https://qedinternal.edap-cluster.com/) - https://qedinternal.edap-cluster.com/
+* [qed public server via azure (qeduser: ecoDomain2019)](https://qed.epacdx.net/) - https://qed.epacdx.net/
 * [qed public server (qeduser : ecologyDomain^18)](https://qed.epa.gov) - https://qed.epa.gov
 * [qed epa internal server](https://qedinternal.epa.gov) - https://qedinternal.epa.gov
 * [qed epa internal dev server](https://134.67.114.5) - https://134.67.114.5
