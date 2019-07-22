@@ -37,7 +37,7 @@ Once the build process is complete, the [qed docker file](https://github.com/qua
 ## server requests
 Once the docker environment is created on the server, requests are handled by nginx and routed to either django or flask depending on the call. The [nginx configuration file](https://github.com/quanted/qed_nginx/blob/master/nginx.conf) specifies how this traffic is initially routed when requests hit the server.
 
-## django project (web application) repositories
+## host project repositories
 The qed repository contains the main django web application and a number of science-based apps. The sequence of python code and service that run in django include
 * [manage.py](https://github.com/quanted/qed/blob/master/manage.py)
 * [settings_docker.py](https://github.com/quanted/qed/blob/master/settings_docker.py) 
