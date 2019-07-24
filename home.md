@@ -1,6 +1,8 @@
 ## qed web applications
 qed exposes science apps via a public server and a server that internally faces the EPA.
 * [qed public server via aws (qeduser: ecoDomain2019)](https://qed.edap-cluster.com/) - https://qed.edap-cluster.com/
+* [qed blue dev server via aws (qeduser: ecoDomain2019)](https://qedblue.edap-cluster.com/) - https://qedblue.edap-cluster.com/
+* [qed green dev server via aws (qeduser: ecoDomain2019)](https://qedgreen.edap-cluster.com/) - https://qedgreen.edap-cluster.com/
 * [qed public server via azure (qeduser: ecoDomain2019)](https://qed.epacdx.net/) - https://qed.epacdx.net/
 
 These federal servers use the [Trusted Internet Connection (TIC)](https://www.dhs.gov/trusted-internet-connections) reference architecture. The parent repository for this project is hosted at the [USEPA github repository](https://github.com/USEPA); this repo is a submodule to the [USEPA QED github repo](https://github.com/USEPA/QED).
